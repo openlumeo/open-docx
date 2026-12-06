@@ -766,8 +766,8 @@ pub(super) fn copy_headers_footers(
     }
     let old: Vec<Option<String>> = {
         let mut v = vec![];
-        for k in 0..2 {
-            v.push(part_text(engine, before.shown[targets[0]][k][0].as_ref())?);
+        for slot in before.shown[targets[0]].iter().take(2) {
+            v.push(part_text(engine, slot[0].as_ref())?);
         }
         v
     };
