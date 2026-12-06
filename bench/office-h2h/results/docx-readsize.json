@@ -1,0 +1,173 @@
+{
+  "docs": {
+    "comments": {
+      "lumeo": {
+        "outline": {
+          "command_chars": 34,
+          "exit": 0,
+          "output_chars": 6177
+        },
+        "read comments": {
+          "command_chars": 40,
+          "exit": 0,
+          "output_chars": 10107
+        },
+        "read p1-p20": {
+          "command_chars": 38,
+          "exit": 0,
+          "output_chars": 4384
+        },
+        "read revisions": {
+          "command_chars": 41,
+          "exit": 0,
+          "output_chars": 27
+        }
+      },
+      "lumeo_equivalent": {
+        "read_chars": 16311,
+        "written_chars": 115
+      },
+      "paper": {
+        "outline_to_dict_chars": 1771689,
+        "script": {
+          "exit": 0,
+          "output_chars": 6717,
+          "output_head": "paragraphs 2041\nHeading 2 | 1. Provider Position\nHeading 2 | 2. Operator Business\nHeading 2 | 3. Condition Unit\nHeading 2 | 4. Carrier Value Unit Expense\nHeading 2 | 5. Sector Series Target\nHeading 2 | 6. Contract Sector Item Course\nHeading 2 | 7. Register Test\nHeading 2 | 8. Owner Limit Exchange\nHeading 2 | 9. Office Total\nHeading 2 | 10. Hour Library House\nHeading 2 | 11. Year Design\nHeading 2 |",
+          "stderr_tail": ""
+        }
+      },
+      "paper_equivalent": {
+        "read_chars": 6717,
+        "written_chars": 524
+      }
+    },
+    "paras": {
+      "lumeo": {
+        "outline": {
+          "command_chars": 31,
+          "exit": 0,
+          "output_chars": 6784
+        },
+        "read comments": {
+          "command_chars": 37,
+          "exit": 0,
+          "output_chars": 26
+        },
+        "read p1-p20": {
+          "command_chars": 35,
+          "exit": 0,
+          "output_chars": 2913
+        },
+        "read revisions": {
+          "command_chars": 38,
+          "exit": 0,
+          "output_chars": 27
+        }
+      },
+      "lumeo_equivalent": {
+        "read_chars": 6837,
+        "written_chars": 106
+      },
+      "paper": {
+        "outline_to_dict_chars": 2170057,
+        "script": {
+          "exit": 0,
+          "output_chars": 8422,
+          "output_head": "paragraphs 5000\nHeading 1 | Part 1: Product Traffic\nHeading 2 | 1. Finance Cost\nHeading 2 | 2. Parcel Schedule Market Position\nHeading 2 | 3. Unit Sector Number Route\nHeading 2 | 4. Training Level\nHeading 2 | 5. Date Question Form Motion\nHeading 2 | 6. Course Right\nHeading 2 | 7. Material Industry Supply\nHeading 2 | 8. Judge Week\nHeading 2 | 9. Person Ticket\nHeading 2 | 10. Future Structure Route\n",
+          "stderr_tail": ""
+        }
+      },
+      "paper_equivalent": {
+        "read_chars": 8422,
+        "written_chars": 521
+      }
+    },
+    "revisions": {
+      "lumeo": {
+        "outline": {
+          "command_chars": 35,
+          "exit": 0,
+          "output_chars": 2091
+        },
+        "read comments": {
+          "command_chars": 41,
+          "exit": 0,
+          "output_chars": 26
+        },
+        "read p1-p20": {
+          "command_chars": 39,
+          "exit": 0,
+          "output_chars": 5838
+        },
+        "read revisions": {
+          "command_chars": 42,
+          "exit": 0,
+          "output_chars": 6290
+        }
+      },
+      "lumeo_equivalent": {
+        "read_chars": 8407,
+        "written_chars": 118
+      },
+      "paper": {
+        "outline_to_dict_chars": 717724,
+        "script": {
+          "exit": 0,
+          "output_chars": 3501,
+          "output_head": "paragraphs 1531\nHeading 2 | 1. Harbour Contact\nHeading 2 | 2. Customer Record Board Credit\nHeading 2 | 3. Purpose Carrier Stage Policy\nHeading 2 | 4. Water Subject District Health\nHeading 2 | 5. Track Voucher Meeting Energy\nHeading 2 | 6. Premium Status Usage Holder\nHeading 2 | 7. Panel Source Equipment\nHeading 2 | 8. Income Theme Practice Usage\nHeading 2 | 9. Check Update Sample\nHeading 2 | 10. P",
+          "stderr_tail": ""
+        }
+      },
+      "paper_equivalent": {
+        "read_chars": 3501,
+        "written_chars": 525
+      }
+    },
+    "tables": {
+      "lumeo": {
+        "outline": {
+          "command_chars": 32,
+          "exit": 0,
+          "output_chars": 6079
+        },
+        "read comments": {
+          "command_chars": 38,
+          "exit": 0,
+          "output_chars": 26
+        },
+        "read p1-p20": {
+          "command_chars": 36,
+          "exit": 0,
+          "output_chars": 1292
+        },
+        "read revisions": {
+          "command_chars": 39,
+          "exit": 0,
+          "output_chars": 27
+        }
+      },
+      "lumeo_equivalent": {
+        "read_chars": 6132,
+        "written_chars": 109
+      },
+      "paper": {
+        "outline_to_dict_chars": 557127,
+        "script": {
+          "exit": 0,
+          "output_chars": 8843,
+          "output_head": "paragraphs 401\nHeading 2 | Table 1: Committee Client\nHeading 2 | Table 2: Amount Project Provider Business\nHeading 2 | Table 3: Operator Sector\nHeading 2 | Table 4: Material Data Market\nHeading 2 | Table 5: Season Week Community\nHeading 2 | Table 6: Source Record Evidence Entry\nHeading 2 | Table 7: Term Finance Product\nHeading 2 | Table 8: Test Condition Policy Director\nHeading 2 | Table 9: Carrie",
+          "stderr_tail": ""
+        }
+      },
+      "paper_equivalent": {
+        "read_chars": 8843,
+        "written_chars": 522
+      }
+    }
+  },
+  "guides_chars": {
+    "lumeo docs/docx/SKILL.md": 6118,
+    "paper SKILL.md + references/paper-api.md": 15991
+  },
+  "paper_script_chars": 493
+}

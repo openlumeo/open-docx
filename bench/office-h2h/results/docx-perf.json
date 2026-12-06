@@ -1,0 +1,3967 @@
+{
+  "inputs": {
+    "comments": {
+      "bytes": 144338,
+      "comments": 2000,
+      "paragraphs": 2041,
+      "repeat": 203
+    },
+    "paras": {
+      "bytes": 136092,
+      "paragraphs": 5000,
+      "repeat": 278
+    },
+    "revisions": {
+      "bytes": 88552,
+      "paragraphs": 1531,
+      "per_author": {
+        "Ana Ferreira": 1000,
+        "Bo Lindqvist": 1000,
+        "Chidi Okafor": 1000
+      },
+      "repeat": 153,
+      "revisions": 3000
+    },
+    "tables": {
+      "bytes": 155239,
+      "paragraphs": 16401,
+      "repeat": 200,
+      "tables": 200
+    }
+  },
+  "load_average_end": [
+    7.23193359375,
+    7.439453125,
+    6.39990234375
+  ],
+  "load_average_start": [
+    6.83251953125,
+    7.2294921875,
+    6.20361328125
+  ],
+  "note": "other agents shared the machine during the run; see load averages",
+  "ops": {
+    "comments/add_comment": {
+      "lumeo": {
+        "check": {
+          "comments_after": 2001,
+          "comments_before": 2000,
+          "pass": true,
+          "ranges_after": 2001,
+          "ranges_before": 2000
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 593,
+          "bytes_total_in": 1403132,
+          "changed": [
+            "word/comments.xml",
+            "word/document.xml"
+          ],
+          "file_bytes_in": 144338,
+          "file_bytes_out": 143616,
+          "parts_changed": 2,
+          "parts_total_in": 10,
+          "removed": []
+        },
+        "median_peak_rss_mb": 41.1,
+        "median_wall_s": 0.08,
+        "peak_rss_bytes": [
+          43089920,
+          43155456,
+          43040768,
+          43089920,
+          43384832
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.08,
+          0.09,
+          0.08,
+          0.08,
+          0.08
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "comments_after": 2001,
+          "comments_before": 2000,
+          "pass": true,
+          "ranges_after": 2001,
+          "ranges_before": 2000
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 593,
+          "bytes_total_in": 1403132,
+          "changed": [
+            "word/comments.xml",
+            "word/document.xml"
+          ],
+          "file_bytes_in": 144338,
+          "file_bytes_out": 143616,
+          "parts_changed": 2,
+          "parts_total_in": 10,
+          "removed": []
+        },
+        "median_peak_rss_mb": 40.7,
+        "median_wall_s": 0.05,
+        "peak_rss_bytes": [
+          42762240,
+          42614784,
+          42696704,
+          42631168,
+          42762240
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.06,
+          0.06,
+          0.05,
+          0.05,
+          0.05
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "comments_after": 2001,
+          "comments_before": 2000,
+          "pass": true,
+          "ranges_after": 2001,
+          "ranges_before": 2000
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [
+            "word/commentsExtensible.xml",
+            "word/commentsIds.xml"
+          ],
+          "bytes_changed": 3364,
+          "bytes_total_in": 1403132,
+          "changed": [
+            "[Content_Types].xml",
+            "word/_rels/document.xml.rels",
+            "word/comments.xml",
+            "word/document.xml"
+          ],
+          "file_bytes_in": 144338,
+          "file_bytes_out": 145149,
+          "parts_changed": 6,
+          "parts_total_in": 10,
+          "removed": []
+        },
+        "median_peak_rss_mb": 102.9,
+        "median_wall_s": 0.54,
+        "peak_rss_bytes": [
+          107905024,
+          110002176,
+          107872256,
+          108544000,
+          107921408
+        ],
+        "result": {
+          "detail": {
+            "comment_id": 2000
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.36,
+            "import": 0.05,
+            "open": 0.01,
+            "save": 0.075
+          },
+          "save": {
+            "added_parts": [
+              "word/commentsExtensible.xml",
+              "word/commentsIds.xml"
+            ],
+            "changed_parts": [
+              "[Content_Types].xml",
+              "word/_rels/document.xml.rels",
+              "word/comments.xml",
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.54,
+          0.64,
+          0.53,
+          0.56,
+          0.53
+        ]
+      }
+    },
+    "comments/insert_after": {
+      "lumeo": {
+        "check": {
+          "inserted_style": null,
+          "paragraphs_after": 2042,
+          "paragraphs_before": 2041,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 70,
+          "bytes_total_in": 1403132,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 144338,
+          "file_bytes_out": 143861,
+          "parts_changed": 1,
+          "parts_total_in": 10,
+          "removed": []
+        },
+        "median_peak_rss_mb": 40.8,
+        "median_wall_s": 0.07,
+        "peak_rss_bytes": [
+          42680320,
+          42778624,
+          42942464,
+          42795008,
+          42614784
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.07,
+          0.08,
+          0.07,
+          0.07,
+          0.07
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "inserted_style": null,
+          "paragraphs_after": 2042,
+          "paragraphs_before": 2041,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 70,
+          "bytes_total_in": 1403132,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 144338,
+          "file_bytes_out": 143861,
+          "parts_changed": 1,
+          "parts_total_in": 10,
+          "removed": []
+        },
+        "median_peak_rss_mb": 40.3,
+        "median_wall_s": 0.05,
+        "peak_rss_bytes": [
+          41975808,
+          42172416,
+          42221568,
+          42352640,
+          42270720
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.05,
+          0.05,
+          0.04,
+          0.05,
+          0.05
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "inserted_style": null,
+          "paragraphs_after": 2042,
+          "paragraphs_before": 2041,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 287,
+          "bytes_total_in": 1403132,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 144338,
+          "file_bytes_out": 144377,
+          "parts_changed": 1,
+          "parts_total_in": 10,
+          "removed": []
+        },
+        "median_peak_rss_mb": 99.4,
+        "median_wall_s": 0.44,
+        "peak_rss_bytes": [
+          104267776,
+          104218624,
+          104235008,
+          104185856,
+          104759296
+        ],
+        "result": {
+          "detail": {
+            "deleted_blocks": 0,
+            "deleted_text": [],
+            "inserted_blocks": 1,
+            "revision_ids": [],
+            "schema": "paper_block_edit",
+            "story": "word/document.xml",
+            "version": 1
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.373,
+            "import": 0.062,
+            "open": 0.01,
+            "save": 0.092
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/comments.xml",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.42,
+          0.42,
+          0.44,
+          0.45,
+          0.58
+        ]
+      }
+    },
+    "comments/replace_all": {
+      "lumeo": {
+        "check": {
+          "before": 203,
+          "left": 0,
+          "new_count": 203,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 20963,
+          "bytes_total_in": 1403132,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 144338,
+          "file_bytes_out": 143853,
+          "parts_changed": 1,
+          "parts_total_in": 10,
+          "removed": []
+        },
+        "median_peak_rss_mb": 41.1,
+        "median_wall_s": 0.08,
+        "peak_rss_bytes": [
+          43368448,
+          43139072,
+          43057152,
+          43761664,
+          42926080
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.08,
+          0.08,
+          0.08,
+          0.07,
+          0.07
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "before": 203,
+          "left": 0,
+          "new_count": 203,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 20963,
+          "bytes_total_in": 1403132,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 144338,
+          "file_bytes_out": 143853,
+          "parts_changed": 1,
+          "parts_total_in": 10,
+          "removed": []
+        },
+        "median_peak_rss_mb": 40.4,
+        "median_wall_s": 0.05,
+        "peak_rss_bytes": [
+          42385408,
+          42385408,
+          42483712,
+          42942464,
+          42303488
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.04,
+          0.05,
+          0.05,
+          0.05,
+          0.04
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "before": 203,
+          "left": 0,
+          "new_count": 203,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 21180,
+          "bytes_total_in": 1403132,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 144338,
+          "file_bytes_out": 144373,
+          "parts_changed": 1,
+          "parts_total_in": 10,
+          "removed": []
+        },
+        "median_peak_rss_mb": 104.5,
+        "median_wall_s": 0.45,
+        "peak_rss_bytes": [
+          110051328,
+          109346816,
+          109838336,
+          107773952,
+          109527040
+        ],
+        "result": {
+          "detail": {
+            "refused": 0,
+            "refused_first": [],
+            "replaced_count": 203
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.262,
+            "import": 0.055,
+            "open": 0.011,
+            "save": 0.089
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/comments.xml",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.45,
+          0.43,
+          0.46,
+          0.47,
+          0.45
+        ]
+      }
+    },
+    "comments/replace_one": {
+      "lumeo": {
+        "check": {
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 93,
+          "bytes_total_in": 1403132,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 144338,
+          "file_bytes_out": 143817,
+          "parts_changed": 1,
+          "parts_total_in": 10,
+          "removed": []
+        },
+        "median_peak_rss_mb": 40.9,
+        "median_wall_s": 0.08,
+        "peak_rss_bytes": [
+          42876928,
+          43401216,
+          42713088,
+          42860544,
+          42549248
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.07
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 93,
+          "bytes_total_in": 1403132,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 144338,
+          "file_bytes_out": 143817,
+          "parts_changed": 1,
+          "parts_total_in": 10,
+          "removed": []
+        },
+        "median_peak_rss_mb": 40.4,
+        "median_wall_s": 0.05,
+        "peak_rss_bytes": [
+          41992192,
+          41140224,
+          42893312,
+          42352640,
+          42647552
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 311,
+          "bytes_total_in": 1403132,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 144338,
+          "file_bytes_out": 144333,
+          "parts_changed": 1,
+          "parts_total_in": 10,
+          "removed": []
+        },
+        "median_peak_rss_mb": 100.0,
+        "median_wall_s": 0.46,
+        "peak_rss_bytes": [
+          105824256,
+          104022016,
+          105922560,
+          104857600,
+          104710144
+        ],
+        "result": {
+          "detail": {
+            "deleted_text": "the Halvorsen clause",
+            "inserted_text": "the Marlowe clause",
+            "preserved_formatting_regions": true,
+            "preserved_revision_ids": [],
+            "revision_ids": [],
+            "schema": "paper_replace",
+            "story": "word/document.xml",
+            "tracked": false,
+            "version": 3
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.267,
+            "import": 0.063,
+            "open": 0.011,
+            "save": 0.116
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/comments.xml",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.62,
+          0.45,
+          0.46,
+          0.46,
+          0.49
+        ]
+      }
+    },
+    "comments/tracked_replace": {
+      "lumeo": {
+        "check": {
+          "del_by_reviewer": 1,
+          "ins_by_reviewer": 1,
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 318,
+          "bytes_total_in": 1403132,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 144338,
+          "file_bytes_out": 143912,
+          "parts_changed": 1,
+          "parts_total_in": 10,
+          "removed": []
+        },
+        "median_peak_rss_mb": 40.7,
+        "median_wall_s": 0.07,
+        "peak_rss_bytes": [
+          42975232,
+          41664512,
+          42582016,
+          43253760,
+          42647552
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.1,
+          0.08,
+          0.07,
+          0.07,
+          0.07
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "del_by_reviewer": 1,
+          "ins_by_reviewer": 1,
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 318,
+          "bytes_total_in": 1403132,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 144338,
+          "file_bytes_out": 143912,
+          "parts_changed": 1,
+          "parts_total_in": 10,
+          "removed": []
+        },
+        "median_peak_rss_mb": 40.2,
+        "median_wall_s": 0.05,
+        "peak_rss_bytes": [
+          42106880,
+          42106880,
+          42205184,
+          42369024,
+          42287104
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "del_by_reviewer": 1,
+          "ins_by_reviewer": 1,
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 574,
+          "bytes_total_in": 1403132,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 144338,
+          "file_bytes_out": 144453,
+          "parts_changed": 1,
+          "parts_total_in": 10,
+          "removed": []
+        },
+        "median_peak_rss_mb": 101.2,
+        "median_wall_s": 0.47,
+        "peak_rss_bytes": [
+          106184704,
+          106725376,
+          106004480,
+          106151936,
+          106135552
+        ],
+        "result": {
+          "detail": {
+            "deleted_text": "Halvorsen",
+            "inserted_text": "Marlowe",
+            "preserved_formatting_regions": false,
+            "preserved_revision_ids": [],
+            "revision_ids": [
+              1,
+              2
+            ],
+            "schema": "paper_replace",
+            "story": "word/document.xml",
+            "tracked": true,
+            "version": 3
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.272,
+            "import": 0.049,
+            "open": 0.01,
+            "save": 0.14
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/comments.xml",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.48,
+          0.47,
+          0.46,
+          0.46,
+          0.5
+        ]
+      }
+    },
+    "paras/add_comment": {
+      "lumeo": {
+        "check": {
+          "comments_after": 1,
+          "comments_before": 0,
+          "pass": true,
+          "ranges_after": 1,
+          "ranges_before": 0
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [
+            "word/comments.xml"
+          ],
+          "bytes_changed": 1177,
+          "bytes_total_in": 982059,
+          "changed": [
+            "[Content_Types].xml",
+            "word/_rels/document.xml.rels",
+            "word/document.xml"
+          ],
+          "file_bytes_in": 136092,
+          "file_bytes_out": 135570,
+          "parts_changed": 4,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 36.0,
+        "median_wall_s": 0.06,
+        "peak_rss_bytes": [
+          37978112,
+          37978112,
+          37748736,
+          37666816,
+          37732352
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.06,
+          0.06,
+          0.06,
+          0.06,
+          0.05
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "comments_after": 1,
+          "comments_before": 0,
+          "pass": true,
+          "ranges_after": 1,
+          "ranges_before": 0
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [
+            "word/comments.xml"
+          ],
+          "bytes_changed": 1177,
+          "bytes_total_in": 982059,
+          "changed": [
+            "[Content_Types].xml",
+            "word/_rels/document.xml.rels",
+            "word/document.xml"
+          ],
+          "file_bytes_in": 136092,
+          "file_bytes_out": 135570,
+          "parts_changed": 4,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 35.9,
+        "median_wall_s": 0.04,
+        "peak_rss_bytes": [
+          37748736,
+          37584896,
+          37601280,
+          37519360,
+          37748736
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.04,
+          0.04,
+          0.04,
+          0.04,
+          0.04
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "comments_after": 1,
+          "comments_before": 0,
+          "pass": true,
+          "ranges_after": 1,
+          "ranges_before": 0
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [
+            "word/comments.xml",
+            "word/commentsExtensible.xml",
+            "word/commentsIds.xml"
+          ],
+          "bytes_changed": 3843,
+          "bytes_total_in": 982059,
+          "changed": [
+            "[Content_Types].xml",
+            "word/_rels/document.xml.rels",
+            "word/document.xml"
+          ],
+          "file_bytes_in": 136092,
+          "file_bytes_out": 137358,
+          "parts_changed": 6,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 92.3,
+        "median_wall_s": 0.6,
+        "peak_rss_bytes": [
+          95993856,
+          96813056,
+          97927168,
+          96796672,
+          97681408
+        ],
+        "result": {
+          "detail": {
+            "comment_id": 0
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.335,
+            "import": 0.059,
+            "open": 0.01,
+            "save": 0.069
+          },
+          "save": {
+            "added_parts": [
+              "word/comments.xml",
+              "word/commentsExtensible.xml",
+              "word/commentsIds.xml"
+            ],
+            "changed_parts": [
+              "[Content_Types].xml",
+              "word/_rels/document.xml.rels",
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.59,
+          0.96,
+          0.6,
+          0.63,
+          0.5
+        ]
+      }
+    },
+    "paras/insert_after": {
+      "lumeo": {
+        "check": {
+          "inserted_style": null,
+          "paragraphs_after": 5001,
+          "paragraphs_before": 5000,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 70,
+          "bytes_total_in": 982059,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 136092,
+          "file_bytes_out": 135080,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 35.9,
+        "median_wall_s": 0.06,
+        "peak_rss_bytes": [
+          37912576,
+          37617664,
+          37437440,
+          37535744,
+          37666816
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.06,
+          0.06,
+          0.06,
+          0.06,
+          0.06
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "inserted_style": null,
+          "paragraphs_after": 5001,
+          "paragraphs_before": 5000,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 70,
+          "bytes_total_in": 982059,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 136092,
+          "file_bytes_out": 135080,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 36.0,
+        "median_wall_s": 0.05,
+        "peak_rss_bytes": [
+          37699584,
+          37552128,
+          37699584,
+          37961728,
+          37879808
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.05,
+          0.06,
+          0.05,
+          0.05,
+          0.06
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "inserted_style": null,
+          "paragraphs_after": 5001,
+          "paragraphs_before": 5000,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 287,
+          "bytes_total_in": 982059,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 136092,
+          "file_bytes_out": 136127,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 88.5,
+        "median_wall_s": 0.41,
+        "peak_rss_bytes": [
+          94633984,
+          92635136,
+          92667904,
+          92848128,
+          93028352
+        ],
+        "result": {
+          "detail": {
+            "deleted_blocks": 0,
+            "deleted_text": [],
+            "inserted_blocks": 1,
+            "revision_ids": [],
+            "schema": "paper_block_edit",
+            "story": "word/document.xml",
+            "version": 1
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.27,
+            "import": 0.053,
+            "open": 0.007,
+            "save": 0.047
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.44,
+          0.41,
+          0.4,
+          0.4,
+          0.41
+        ]
+      }
+    },
+    "paras/replace_all": {
+      "lumeo": {
+        "check": {
+          "before": 278,
+          "left": 0,
+          "new_count": 278,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 32828,
+          "bytes_total_in": 982059,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 136092,
+          "file_bytes_out": 135143,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 37.1,
+        "median_wall_s": 0.1,
+        "peak_rss_bytes": [
+          39780352,
+          39993344,
+          38780928,
+          38584320,
+          38928384
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.12,
+          0.14,
+          0.09,
+          0.09,
+          0.1
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "before": 278,
+          "left": 0,
+          "new_count": 278,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 32828,
+          "bytes_total_in": 982059,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 136092,
+          "file_bytes_out": 135143,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 37.5,
+        "median_wall_s": 0.06,
+        "peak_rss_bytes": [
+          39485440,
+          38354944,
+          39518208,
+          37863424,
+          39305216
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.06,
+          0.06,
+          0.06,
+          0.05,
+          0.06
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "before": 278,
+          "left": 0,
+          "new_count": 278,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 33045,
+          "bytes_total_in": 982059,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 136092,
+          "file_bytes_out": 136196,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 100.9,
+        "median_wall_s": 0.48,
+        "peak_rss_bytes": [
+          105299968,
+          105021440,
+          106643456,
+          105807872,
+          107364352
+        ],
+        "result": {
+          "detail": {
+            "refused": 0,
+            "refused_first": [],
+            "replaced_count": 278
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.599,
+            "import": 0.067,
+            "open": 0.01,
+            "save": 0.099
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.48,
+          0.43,
+          0.77,
+          0.44,
+          0.83
+        ]
+      }
+    },
+    "paras/replace_one": {
+      "lumeo": {
+        "check": {
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 120,
+          "bytes_total_in": 982059,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 136092,
+          "file_bytes_out": 135041,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 35.8,
+        "median_wall_s": 0.06,
+        "peak_rss_bytes": [
+          37584896,
+          37437440,
+          37584896,
+          37453824,
+          37617664
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.06,
+          0.05,
+          0.05,
+          0.06,
+          0.06
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 120,
+          "bytes_total_in": 982059,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 136092,
+          "file_bytes_out": 135041,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 35.8,
+        "median_wall_s": 0.04,
+        "peak_rss_bytes": [
+          37519360,
+          37568512,
+          37404672,
+          37388288,
+          37568512
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.04,
+          0.03,
+          0.04,
+          0.03,
+          0.04
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 338,
+          "bytes_total_in": 982059,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 136092,
+          "file_bytes_out": 136089,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 88.3,
+        "median_wall_s": 0.41,
+        "peak_rss_bytes": [
+          92553216,
+          92291072,
+          92504064,
+          92569600,
+          94273536
+        ],
+        "result": {
+          "detail": {
+            "deleted_text": "the Halvorsen clause",
+            "inserted_text": "the Marlowe clause",
+            "preserved_formatting_regions": true,
+            "preserved_revision_ids": [],
+            "revision_ids": [],
+            "schema": "paper_replace",
+            "story": "word/document.xml",
+            "tracked": false,
+            "version": 3
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.244,
+            "import": 0.049,
+            "open": 0.008,
+            "save": 0.069
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.41,
+          0.4,
+          0.41,
+          0.41,
+          0.4
+        ]
+      }
+    },
+    "paras/tracked_replace": {
+      "lumeo": {
+        "check": {
+          "del_by_reviewer": 1,
+          "ins_by_reviewer": 1,
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 345,
+          "bytes_total_in": 982059,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 136092,
+          "file_bytes_out": 135138,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 36.0,
+        "median_wall_s": 0.06,
+        "peak_rss_bytes": [
+          38502400,
+          37928960,
+          37732352,
+          37535744,
+          37650432
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.07,
+          0.07,
+          0.06,
+          0.06,
+          0.06
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "del_by_reviewer": 1,
+          "ins_by_reviewer": 1,
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 345,
+          "bytes_total_in": 982059,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 136092,
+          "file_bytes_out": 135138,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 35.9,
+        "median_wall_s": 0.04,
+        "peak_rss_bytes": [
+          37601280,
+          37683200,
+          37584896,
+          39075840,
+          37617664
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.04,
+          0.04,
+          0.04,
+          0.04,
+          0.05
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "del_by_reviewer": 1,
+          "ins_by_reviewer": 1,
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 601,
+          "bytes_total_in": 982059,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 136092,
+          "file_bytes_out": 136209,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 88.4,
+        "median_wall_s": 0.62,
+        "peak_rss_bytes": [
+          95010816,
+          92651520,
+          97763328,
+          92569600,
+          92635136
+        ],
+        "result": {
+          "detail": {
+            "deleted_text": "Halvorsen",
+            "inserted_text": "Marlowe",
+            "preserved_formatting_regions": false,
+            "preserved_revision_ids": [],
+            "revision_ids": [
+              1,
+              2
+            ],
+            "schema": "paper_replace",
+            "story": "word/document.xml",
+            "tracked": true,
+            "version": 3
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.389,
+            "import": 0.095,
+            "open": 0.009,
+            "save": 0.074
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          1.11,
+          0.89,
+          0.51,
+          0.46,
+          0.62
+        ]
+      }
+    },
+    "revisions/accept_author": {
+      "lumeo": {
+        "check": {
+          "after": {
+            "del:Ana Ferreira": 500,
+            "del:Chidi Okafor": 500,
+            "ins:Ana Ferreira": 500,
+            "ins:Chidi Okafor": 500
+          },
+          "before": {
+            "del:Ana Ferreira": 500,
+            "del:Bo Lindqvist": 500,
+            "del:Chidi Okafor": 500,
+            "ins:Ana Ferreira": 500,
+            "ins:Bo Lindqvist": 500,
+            "ins:Chidi Okafor": 500
+          },
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 118658,
+          "bytes_total_in": 685457,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 82819,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 28.7,
+        "median_wall_s": 0.05,
+        "peak_rss_bytes": [
+          29933568,
+          30097408,
+          29851648,
+          30621696,
+          30343168
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.05,
+          0.04,
+          0.04,
+          0.06,
+          0.05
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "after": {
+            "del:Ana Ferreira": 500,
+            "del:Chidi Okafor": 500,
+            "ins:Ana Ferreira": 500,
+            "ins:Chidi Okafor": 500
+          },
+          "before": {
+            "del:Ana Ferreira": 500,
+            "del:Bo Lindqvist": 500,
+            "del:Chidi Okafor": 500,
+            "ins:Ana Ferreira": 500,
+            "ins:Bo Lindqvist": 500,
+            "ins:Chidi Okafor": 500
+          },
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 118658,
+          "bytes_total_in": 685457,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 82819,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 28.9,
+        "median_wall_s": 0.03,
+        "peak_rss_bytes": [
+          31014912,
+          30130176,
+          30113792,
+          30425088,
+          30310400
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.04,
+          0.03,
+          0.03,
+          0.03,
+          0.04
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "after": {
+            "del:Ana Ferreira": 500,
+            "del:Chidi Okafor": 500,
+            "ins:Ana Ferreira": 500,
+            "ins:Chidi Okafor": 500
+          },
+          "before": {
+            "del:Ana Ferreira": 500,
+            "del:Bo Lindqvist": 500,
+            "del:Chidi Okafor": 500,
+            "ins:Ana Ferreira": 500,
+            "ins:Bo Lindqvist": 500,
+            "ins:Chidi Okafor": 500
+          },
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 118876,
+          "bytes_total_in": 685457,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 82311,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 64.4,
+        "median_wall_s": 0.35,
+        "peak_rss_bytes": [
+          67371008,
+          67600384,
+          67485696,
+          67485696,
+          67485696
+        ],
+        "result": {
+          "detail": {
+            "accepted": 1000
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.255,
+            "import": 0.047,
+            "open": 0.005,
+            "save": 0.027
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.35,
+          0.35,
+          0.35,
+          0.35,
+          0.36
+        ]
+      }
+    },
+    "revisions/add_comment": {
+      "lumeo": {
+        "check": {
+          "comments_after": 1,
+          "comments_before": 0,
+          "pass": true,
+          "ranges_after": 1,
+          "ranges_before": 0
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [
+            "word/comments.xml"
+          ],
+          "bytes_changed": 1159,
+          "bytes_total_in": 685457,
+          "changed": [
+            "[Content_Types].xml",
+            "word/_rels/document.xml.rels",
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 90704,
+          "parts_changed": 4,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 26.2,
+        "median_wall_s": 0.04,
+        "peak_rss_bytes": [
+          27344896,
+          27475968,
+          27525120,
+          27443200,
+          27459584
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.05,
+          0.04,
+          0.04,
+          0.04,
+          0.03
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "comments_after": 1,
+          "comments_before": 0,
+          "pass": true,
+          "ranges_after": 1,
+          "ranges_before": 0
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [
+            "word/comments.xml"
+          ],
+          "bytes_changed": 1159,
+          "bytes_total_in": 685457,
+          "changed": [
+            "[Content_Types].xml",
+            "word/_rels/document.xml.rels",
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 90704,
+          "parts_changed": 4,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 26.1,
+        "median_wall_s": 0.02,
+        "peak_rss_bytes": [
+          27344896,
+          27328512,
+          27082752,
+          27181056,
+          27377664
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.02,
+          0.02,
+          0.02,
+          0.02,
+          0.02
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "comments_after": 1,
+          "comments_before": 0,
+          "pass": true,
+          "ranges_after": 1,
+          "ranges_before": 0
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [
+            "word/comments.xml",
+            "word/commentsExtensible.xml",
+            "word/commentsIds.xml"
+          ],
+          "bytes_changed": 3804,
+          "bytes_total_in": 685457,
+          "changed": [
+            "[Content_Types].xml",
+            "word/_rels/document.xml.rels",
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 89817,
+          "parts_changed": 6,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 66.4,
+        "median_wall_s": 0.25,
+        "peak_rss_bytes": [
+          69681152,
+          69533696,
+          69681152,
+          69632000,
+          69664768
+        ],
+        "result": {
+          "detail": {
+            "comment_id": 0
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.131,
+            "import": 0.044,
+            "open": 0.005,
+            "save": 0.041
+          },
+          "save": {
+            "added_parts": [
+              "word/comments.xml",
+              "word/commentsExtensible.xml",
+              "word/commentsIds.xml"
+            ],
+            "changed_parts": [
+              "[Content_Types].xml",
+              "word/_rels/document.xml.rels",
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.27,
+          0.27,
+          0.25,
+          0.25,
+          0.25
+        ]
+      }
+    },
+    "revisions/insert_after": {
+      "lumeo": {
+        "check": {
+          "inserted_style": null,
+          "paragraphs_after": 1532,
+          "paragraphs_before": 1531,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 70,
+          "bytes_total_in": 685457,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 90222,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 26.4,
+        "median_wall_s": 0.04,
+        "peak_rss_bytes": [
+          27410432,
+          28426240,
+          27787264,
+          27213824,
+          27656192
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.04,
+          0.04,
+          0.04,
+          0.04,
+          0.04
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "inserted_style": null,
+          "paragraphs_after": 1532,
+          "paragraphs_before": 1531,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 70,
+          "bytes_total_in": 685457,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 90222,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 25.8,
+        "median_wall_s": 0.03,
+        "peak_rss_bytes": [
+          26886144,
+          27181056,
+          26902528,
+          27148288,
+          27033600
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.03,
+          0.03,
+          0.03,
+          0.03,
+          0.03
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "inserted_style": null,
+          "paragraphs_after": 1532,
+          "paragraphs_before": 1531,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 287,
+          "bytes_total_in": 685457,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 88590,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 66.6,
+        "median_wall_s": 0.24,
+        "peak_rss_bytes": [
+          69828608,
+          69533696,
+          69664768,
+          69795840,
+          70205440
+        ],
+        "result": {
+          "detail": {
+            "deleted_blocks": 0,
+            "deleted_text": [],
+            "inserted_blocks": 1,
+            "revision_ids": [],
+            "schema": "paper_block_edit",
+            "story": "word/document.xml",
+            "version": 1
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.129,
+            "import": 0.054,
+            "open": 0.005,
+            "save": 0.032
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.24,
+          0.24,
+          0.24,
+          0.23,
+          0.26
+        ]
+      }
+    },
+    "revisions/replace_all": {
+      "lumeo": {
+        "check": {
+          "before": 153,
+          "left": 0,
+          "new_count": 153,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 19204,
+          "bytes_total_in": 685457,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 90211,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 26.1,
+        "median_wall_s": 0.04,
+        "peak_rss_bytes": [
+          27197440,
+          27279360,
+          27328512,
+          27508736,
+          27508736
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.04,
+          0.03,
+          0.04,
+          0.03,
+          0.04
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "before": 153,
+          "left": 0,
+          "new_count": 153,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 19204,
+          "bytes_total_in": 685457,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 90211,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 26.2,
+        "median_wall_s": 0.02,
+        "peak_rss_bytes": [
+          27426816,
+          27213824,
+          27459584,
+          27459584,
+          27410432
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.02,
+          0.02,
+          0.02,
+          0.03,
+          0.02
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "before": 153,
+          "left": 0,
+          "new_count": 153,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 19421,
+          "bytes_total_in": 685457,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 88581,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 68.8,
+        "median_wall_s": 0.22,
+        "peak_rss_bytes": [
+          72171520,
+          72024064,
+          72663040,
+          72105984,
+          71991296
+        ],
+        "result": {
+          "detail": {
+            "refused": 0,
+            "refused_first": [],
+            "replaced_count": 153
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.108,
+            "import": 0.052,
+            "open": 0.005,
+            "save": 0.029
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.22,
+          0.22,
+          0.24,
+          0.23,
+          0.22
+        ]
+      }
+    },
+    "revisions/replace_one": {
+      "lumeo": {
+        "check": {
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 102,
+          "bytes_total_in": 685457,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 90174,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 25.8,
+        "median_wall_s": 0.03,
+        "peak_rss_bytes": [
+          27033600,
+          27017216,
+          27279360,
+          27066368,
+          27262976
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.04,
+          0.04,
+          0.03,
+          0.03,
+          0.03
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 102,
+          "bytes_total_in": 685457,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 90174,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 25.9,
+        "median_wall_s": 0.02,
+        "peak_rss_bytes": [
+          26968064,
+          27148288,
+          27181056,
+          27246592,
+          27246592
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.02,
+          0.02,
+          0.02,
+          0.03,
+          0.02
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 320,
+          "bytes_total_in": 685457,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 88550,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 66.6,
+        "median_wall_s": 0.24,
+        "peak_rss_bytes": [
+          69844992,
+          69795840,
+          69861376,
+          69763072,
+          70991872
+        ],
+        "result": {
+          "detail": {
+            "deleted_text": "the Halvorsen clause",
+            "inserted_text": "the Marlowe clause",
+            "preserved_formatting_regions": true,
+            "preserved_revision_ids": [],
+            "revision_ids": [],
+            "schema": "paper_replace",
+            "story": "word/document.xml",
+            "tracked": false,
+            "version": 3
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.111,
+            "import": 0.051,
+            "open": 0.005,
+            "save": 0.048
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.25,
+          0.22,
+          0.23,
+          0.24,
+          0.25
+        ]
+      }
+    },
+    "revisions/tracked_replace": {
+      "lumeo": {
+        "check": {
+          "del_by_reviewer": 1,
+          "ins_by_reviewer": 1,
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 333,
+          "bytes_total_in": 685457,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 90237,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 26.1,
+        "median_wall_s": 0.05,
+        "peak_rss_bytes": [
+          27000832,
+          27279360,
+          27738112,
+          28639232,
+          27377664
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.05,
+          0.04,
+          0.08,
+          0.05,
+          0.04
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "del_by_reviewer": 1,
+          "ins_by_reviewer": 1,
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 333,
+          "bytes_total_in": 685457,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 90237,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 25.9,
+        "median_wall_s": 0.03,
+        "peak_rss_bytes": [
+          26984448,
+          27197440,
+          26968064,
+          27197440,
+          27148288
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.03,
+          0.03,
+          0.03,
+          0.02,
+          0.02
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "del_by_reviewer": 1,
+          "ins_by_reviewer": 1,
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 589,
+          "bytes_total_in": 685457,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 88552,
+          "file_bytes_out": 88629,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 68.7,
+        "median_wall_s": 0.25,
+        "peak_rss_bytes": [
+          71041024,
+          72269824,
+          72105984,
+          72073216,
+          71188480
+        ],
+        "result": {
+          "detail": {
+            "deleted_text": "Halvorsen",
+            "inserted_text": "Marlowe",
+            "preserved_formatting_regions": false,
+            "preserved_revision_ids": [],
+            "revision_ids": [
+              3001,
+              3002
+            ],
+            "schema": "paper_replace",
+            "story": "word/document.xml",
+            "tracked": true,
+            "version": 3
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.131,
+            "import": 0.049,
+            "open": 0.005,
+            "save": 0.043
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.25,
+          0.25,
+          0.25,
+          0.24,
+          0.26
+        ]
+      }
+    },
+    "tables/add_comment": {
+      "lumeo": {
+        "check": {
+          "comments_after": 1,
+          "comments_before": 0,
+          "pass": true,
+          "ranges_after": 1,
+          "ranges_before": 0
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [
+            "word/comments.xml"
+          ],
+          "bytes_changed": 1157,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "[Content_Types].xml",
+            "word/_rels/document.xml.rels",
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 154777,
+          "parts_changed": 4,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 81.3,
+        "median_wall_s": 0.16,
+        "peak_rss_bytes": [
+          85213184,
+          85458944,
+          85262336,
+          85196800,
+          85164032
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.16,
+          0.16,
+          0.16,
+          0.16,
+          0.16
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "comments_after": 1,
+          "comments_before": 0,
+          "pass": true,
+          "ranges_after": 1,
+          "ranges_before": 0
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [
+            "word/comments.xml"
+          ],
+          "bytes_changed": 1157,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "[Content_Types].xml",
+            "word/_rels/document.xml.rels",
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 154777,
+          "parts_changed": 4,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 80.7,
+        "median_wall_s": 0.1,
+        "peak_rss_bytes": [
+          85164032,
+          84541440,
+          84656128,
+          84475904,
+          84738048
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.1,
+          0.1,
+          0.1,
+          0.11,
+          0.12
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "comments_after": 1,
+          "comments_before": 0,
+          "pass": true,
+          "ranges_after": 1,
+          "ranges_before": 0
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [
+            "word/comments.xml",
+            "word/commentsExtensible.xml",
+            "word/commentsIds.xml"
+          ],
+          "bytes_changed": 3802,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "[Content_Types].xml",
+            "word/_rels/document.xml.rels",
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 156511,
+          "parts_changed": 6,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 263.0,
+        "median_wall_s": 1.28,
+        "peak_rss_bytes": [
+          274055168,
+          275759104,
+          275873792,
+          274038784,
+          276054016
+        ],
+        "result": {
+          "detail": {
+            "comment_id": 0
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.985,
+            "import": 0.051,
+            "open": 0.019,
+            "save": 0.193
+          },
+          "save": {
+            "added_parts": [
+              "word/comments.xml",
+              "word/commentsExtensible.xml",
+              "word/commentsIds.xml"
+            ],
+            "changed_parts": [
+              "[Content_Types].xml",
+              "word/_rels/document.xml.rels",
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          1.22,
+          1.36,
+          1.51,
+          1.27,
+          1.28
+        ]
+      }
+    },
+    "tables/fill_cell": {
+      "lumeo": {
+        "check": {
+          "cell": "filled",
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 13,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 154158,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 81.2,
+        "median_wall_s": 0.17,
+        "peak_rss_bytes": [
+          84721664,
+          85098496,
+          85196800,
+          84672512,
+          85180416
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.18,
+          0.17,
+          0.17,
+          0.17,
+          0.18
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "cell": "filled",
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 13,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 154158,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 80.7,
+        "median_wall_s": 0.11,
+        "peak_rss_bytes": [
+          84688896,
+          84623360,
+          84639744,
+          85016576,
+          84623360
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.12,
+          0.11,
+          0.11,
+          0.11,
+          0.11
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "cell": "filled",
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 231,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 155242,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 218.8,
+        "median_wall_s": 0.84,
+        "peak_rss_bytes": [
+          229605376,
+          229294080,
+          229474304,
+          229670912,
+          229457920
+        ],
+        "result": {
+          "detail": {
+            "deleted_text": "pending",
+            "inserted_text": "filled",
+            "preserved_formatting_regions": true,
+            "preserved_revision_ids": [],
+            "revision_ids": [],
+            "schema": "paper_replace",
+            "story": "word/document.xml",
+            "tracked": false,
+            "version": 3
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.459,
+            "import": 0.058,
+            "open": 0.022,
+            "save": 0.208
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.84,
+          0.8,
+          0.95,
+          0.84,
+          0.78
+        ]
+      }
+    },
+    "tables/insert_after": {
+      "lumeo": {
+        "check": {
+          "inserted_style": null,
+          "paragraphs_after": 16402,
+          "paragraphs_before": 16401,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 70,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 154191,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 80.9,
+        "median_wall_s": 0.15,
+        "peak_rss_bytes": [
+          85049344,
+          84819968,
+          85196800,
+          84426752,
+          84525056
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.17,
+          0.16,
+          0.15,
+          0.15,
+          0.15
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "inserted_style": null,
+          "paragraphs_after": 16402,
+          "paragraphs_before": 16401,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 70,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 154191,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 80.7,
+        "median_wall_s": 0.1,
+        "peak_rss_bytes": [
+          84574208,
+          85049344,
+          84279296,
+          85032960,
+          84361216
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.1,
+          0.13,
+          0.1,
+          0.11,
+          0.09
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "inserted_style": null,
+          "paragraphs_after": 16402,
+          "paragraphs_before": 16401,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 287,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 155277,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 219.1,
+        "median_wall_s": 1.1,
+        "peak_rss_bytes": [
+          229752832,
+          231309312,
+          231227392,
+          229638144,
+          229621760
+        ],
+        "result": {
+          "detail": {
+            "deleted_blocks": 0,
+            "deleted_text": [],
+            "inserted_blocks": 1,
+            "revision_ids": [],
+            "schema": "paper_block_edit",
+            "story": "word/document.xml",
+            "version": 1
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.706,
+            "import": 0.053,
+            "open": 0.022,
+            "save": 0.099
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          1.81,
+          1.86,
+          1.1,
+          1.02,
+          0.92
+        ]
+      }
+    },
+    "tables/replace_all": {
+      "lumeo": {
+        "check": {
+          "before": 200,
+          "left": 0,
+          "new_count": 200,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 8200,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 154341,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 81.1,
+        "median_wall_s": 0.15,
+        "peak_rss_bytes": [
+          85671936,
+          84951040,
+          84869120,
+          85032960,
+          85377024
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.15,
+          0.15,
+          0.15,
+          0.16,
+          0.18
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "before": 200,
+          "left": 0,
+          "new_count": 200,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 8200,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 154341,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 81.2,
+        "median_wall_s": 0.11,
+        "peak_rss_bytes": [
+          85819392,
+          85032960,
+          84672512,
+          85901312,
+          85131264
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.11,
+          0.11,
+          0.11,
+          0.11,
+          0.1
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "before": 200,
+          "left": 0,
+          "new_count": 200,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 8417,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 155384,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 216.0,
+        "median_wall_s": 0.77,
+        "peak_rss_bytes": [
+          226525184,
+          226852864,
+          226525184,
+          226508800,
+          226410496
+        ],
+        "result": {
+          "detail": {
+            "refused": 0,
+            "refused_first": [],
+            "replaced_count": 200
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.575,
+            "import": 0.049,
+            "open": 0.019,
+            "save": 0.09
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          0.78,
+          0.78,
+          0.76,
+          0.76,
+          0.77
+        ]
+      }
+    },
+    "tables/replace_one": {
+      "lumeo": {
+        "check": {
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 100,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 154156,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 80.6,
+        "median_wall_s": 0.15,
+        "peak_rss_bytes": [
+          84557824,
+          84410368,
+          85278720,
+          84590592,
+          84475904
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.16,
+          0.15,
+          0.15,
+          0.15,
+          0.15
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 100,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 154156,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 80.6,
+        "median_wall_s": 0.1,
+        "peak_rss_bytes": [
+          84623360,
+          84541440,
+          86278144,
+          84508672,
+          84344832
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.1,
+          0.1,
+          0.1,
+          0.09,
+          0.1
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 318,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 155238,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 218.5,
+        "median_wall_s": 0.94,
+        "peak_rss_bytes": [
+          229294080,
+          229146624,
+          232226816,
+          229146624,
+          229130240
+        ],
+        "result": {
+          "detail": {
+            "deleted_text": "the Halvorsen clause",
+            "inserted_text": "the Marlowe clause",
+            "preserved_formatting_regions": true,
+            "preserved_revision_ids": [],
+            "revision_ids": [],
+            "schema": "paper_replace",
+            "story": "word/document.xml",
+            "tracked": false,
+            "version": 3
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.619,
+            "import": 0.048,
+            "open": 0.02,
+            "save": 0.187
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          1.0,
+          0.94,
+          0.94,
+          0.91,
+          0.91
+        ]
+      }
+    },
+    "tables/tracked_replace": {
+      "lumeo": {
+        "check": {
+          "del_by_reviewer": 1,
+          "ins_by_reviewer": 1,
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 325,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 154236,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 81.0,
+        "median_wall_s": 0.16,
+        "peak_rss_bytes": [
+          84918272,
+          85114880,
+          85311488,
+          84836352,
+          84688896
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.16,
+          0.16,
+          0.16,
+          0.16,
+          0.15
+        ],
+        "warnings": null
+      },
+      "lumeo-nv": {
+        "check": {
+          "del_by_reviewer": 1,
+          "ins_by_reviewer": 1,
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 325,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 154236,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 81.2,
+        "median_wall_s": 0.21,
+        "peak_rss_bytes": [
+          85164032,
+          84557824,
+          85147648,
+          85049344,
+          85786624
+        ],
+        "status": "ok",
+        "wall_s": [
+          0.16,
+          0.18,
+          0.21,
+          0.37,
+          0.28
+        ],
+        "warnings": null
+      },
+      "paper": {
+        "check": {
+          "del_by_reviewer": 1,
+          "ins_by_reviewer": 1,
+          "new_count": 1,
+          "old_count": 0,
+          "pass": true
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 581,
+          "bytes_total_in": 2325463,
+          "changed": [
+            "word/document.xml"
+          ],
+          "file_bytes_in": 155239,
+          "file_bytes_out": 155358,
+          "parts_changed": 1,
+          "parts_total_in": 9,
+          "removed": []
+        },
+        "median_peak_rss_mb": 221.0,
+        "median_wall_s": 1.04,
+        "peak_rss_bytes": [
+          232062976,
+          231686144,
+          234536960,
+          231587840,
+          231751680
+        ],
+        "result": {
+          "detail": {
+            "deleted_text": "Halvorsen",
+            "inserted_text": "Marlowe",
+            "preserved_formatting_regions": false,
+            "preserved_revision_ids": [],
+            "revision_ids": [
+              1,
+              2
+            ],
+            "schema": "paper_replace",
+            "story": "word/document.xml",
+            "tracked": true,
+            "version": 3
+          },
+          "ok": true,
+          "phases_s": {
+            "edit": 0.718,
+            "import": 0.052,
+            "open": 0.02,
+            "save": 0.194
+          },
+          "save": {
+            "added_parts": [],
+            "changed_parts": [
+              "word/document.xml"
+            ],
+            "removed_parts": [],
+            "restored_parts": [
+              "[Content_Types].xml",
+              "_rels/.rels",
+              "docProps/core.xml",
+              "word/_rels/document.xml.rels",
+              "word/numbering.xml",
+              "word/settings.xml",
+              "word/styles.xml"
+            ],
+            "verbatim_copy": false
+          }
+        },
+        "status": "ok",
+        "wall_s": [
+          1.04,
+          1.0,
+          1.11,
+          1.05,
+          1.02
+        ]
+      }
+    }
+  },
+  "runs": 5
+}

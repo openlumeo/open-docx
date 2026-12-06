@@ -1,0 +1,21 @@
+{
+  "ops": [
+    {
+      "op": "edit_comment",
+      "comment": 0,
+      "append": "The fee includes weekday support; weekend cover is billed separately."
+    },
+    {
+      "op": "reply_comment",
+      "comment": 0,
+      "text": "Finance has approved the payment schedule.",
+      "author": "Casey Approver",
+      "initials": "CA",
+      "date": "2026-07-13T09:00:00Z"
+    },
+    {
+      "op": "resolve_comment",
+      "comment": 0
+    }
+  ]
+}

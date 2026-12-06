@@ -1,0 +1,14 @@
+{
+  "ops": [
+    {
+      "op": "replace_text",
+      "target": {"text": "the renewal price is provisional", "in": "Pending amendments"},
+      "with": "the renewal price is final",
+      "track": {
+        "author": "Alice Editor",
+        "date": "2026-07-13T09:00:00Z",
+        "separate_revision": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "ops": [
+    {
+      "op": "replace_text",
+      "target": {"text": "advance payment terms current", "in": "Proposed revisions"},
+      "with": "advance settlement terms current"
+    }
+  ]
+}

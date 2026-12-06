@@ -1,0 +1,30 @@
+{
+  "ops": [
+    {
+      "op": "add_caption",
+      "target": {
+        "text": "Current supplier badge:"
+      },
+      "label": "Figure",
+      "text": "Supplier badge"
+    },
+    {
+      "op": "insert_paragraph",
+      "after": {
+        "text": "Figure 1: Supplier badge"
+      },
+      "text": "See dependent term: ",
+      "style": "Normal"
+    },
+    {
+      "op": "insert_cross_reference",
+      "after": {
+        "text": "See dependent term:"
+      },
+      "to": "EvalDependent"
+    },
+    {
+      "op": "update_fields_on_open"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ops": [
+    {
+      "op": "reject_revisions",
+      "author": "Morgan Finance"
+    },
+    {
+      "op": "accept_revisions",
+      "author": "Alice Editor"
+    }
+  ]
+}

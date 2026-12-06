@@ -1,0 +1,11 @@
+{
+  "ops": [
+    {
+      "op": "set_hyperlink_target",
+      "target": {
+        "text": "current travel policy"
+      },
+      "url": "https://example.org/policies/travel-2026"
+    }
+  ]
+}

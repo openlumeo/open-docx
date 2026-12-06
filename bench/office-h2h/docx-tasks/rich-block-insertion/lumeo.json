@@ -1,0 +1,30 @@
+{
+  "ops": [
+    {
+      "op": "insert_blocks",
+      "after": {"text": "Implementation plan"},
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 3,
+          "runs": [
+            {"text": "Implementation", "bold": true},
+            {"text": " overview", "italic": true}
+          ]
+        },
+        {
+          "type": "list",
+          "kind": "number",
+          "items": [
+            "Confirm the scope",
+            {
+              "text": "Assign the owners",
+              "sublist": {"kind": "bullet", "items": ["Legal review", "Finance review"]}
+            }
+          ]
+        },
+        {"type": "table", "rows": [["Metric", "Value"], ["Coverage", "Complete"]]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# open-docx (Lumeo Office for Word)
+
+> Edits existing Word (.docx) files for AI agents without breaking them: JSON ops, all-or-nothing apply, a report of every consequence, refusals with ready-to-run fixes. No network.
+
+- Command line: SKILL.md (next to this file) is the whole guide.
+- `open-docx --help`: every command and read target on one screen.
+- `open-docx schema`: one line per op. `open-docx schema OP`: one op with an example and its rules.
+- Output is compact JSON; add `--full` for the complete report.
+- Not needed for the command line: the MCP server (`open-docx-mcp`), the Python package (`open_docx`) and the Rust crates take the same ops and give the same refusals; their reference is docs/API.md in the source repository.

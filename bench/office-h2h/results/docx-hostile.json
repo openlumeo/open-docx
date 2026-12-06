@@ -1,0 +1,1077 @@
+{
+  "bases": {
+    "wrapped_gen": {
+      "file": "generated",
+      "word": "fifty"
+    },
+    "wrapped_paper": {
+      "file": "append-source-letterhead--letterhead-destination.docx",
+      "word": "Renewal"
+    }
+  },
+  "corpus": {
+    "duplicate_part_name": {
+      "input_bytes": 692,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 11010048,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entries 'xl/Sheet.xml' and 'xl/sheet.xml' collide (OOXML part names are case-insensitive)"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 10977280,
+        "verdict": "refused",
+        "wall_s": 0.01,
+        "why": "entries 'xl/Sheet.xml' and 'xl/sheet.xml' collide (OOXML part names are case-insensitive)"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33636352,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "MalformedPackageError: ZIP contains case-ambiguous member name 'xl/sheet.xml'"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: ZIP contains case-ambiguous member name 'xl/sheet.xml'",
+        "opened": false,
+        "peak_rss_bytes": 33357824,
+        "saved": false,
+        "seconds": 0.084,
+        "verdict": "refused",
+        "wall_s": 0.16
+      }
+    },
+    "duplicate_part_name_exact": {
+      "input_bytes": 692,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 10993664,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entry 'xl/sheet.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 10960896,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entry 'xl/sheet.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33652736,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "MalformedPackageError: ZIP contains duplicate member name 'xl/sheet.xml'"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: ZIP contains duplicate member name 'xl/sheet.xml'",
+        "opened": false,
+        "peak_rss_bytes": 33275904,
+        "saved": false,
+        "seconds": 0.045,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "not_a_zip": {
+      "input_bytes": 83,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 10928128,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 10960896,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33816576,
+        "verdict": "refused",
+        "wall_s": 0.06,
+        "why": "PackageNotFoundError: Package not found at 'WORK/hostile/corpus/not_a_zip.docx'"
+      },
+      "paper_open": {
+        "error": "PackageNotFoundError: Package not found at 'WORK/hostile/corpus/not_a_zip.docx'",
+        "opened": false,
+        "peak_rss_bytes": 33521664,
+        "saved": false,
+        "seconds": 0.046,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "suspicious_compression_ratio": {
+      "input_bytes": 306339,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11042816,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 10977280,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 744161280,
+        "verdict": "refused",
+        "wall_s": 0.31,
+        "why": "KeyError: \"no relationship of type 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument' in collection\""
+      },
+      "paper_open": {
+        "error": "KeyError: \"no relationship of type 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument' in collection\"",
+        "opened": false,
+        "peak_rss_bytes": 744259584,
+        "saved": false,
+        "seconds": 0.292,
+        "verdict": "refused",
+        "wall_s": 0.35
+      }
+    },
+    "trailing_or_leading_bytes": {
+      "input_bytes": 487,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "trailing_or_leading_bytes",
+        "peak_rss_bytes": 10960896,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "trailing_or_leading_bytes",
+        "peak_rss_bytes": 11304960,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33685504,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "MalformedPackageError: the file does not end with an archive footer, so nothing marks where the package stops: usually bytes were appended after the archive, or the file was truncated in transfer. Word cannot open a .docx unless the archive is exactly the file. Re-saving the document fixes an append"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: the file does not end with an archive footer, so nothing marks where the package stops: usually bytes were appended after the archive, or the file was truncated in transfer. Word cannot open a .docx unless the archive is exactly the file. Re-saving the document fixes an appended tail; a truncated fi",
+        "opened": false,
+        "peak_rss_bytes": 33390592,
+        "saved": false,
+        "seconds": 0.046,
+        "verdict": "refused",
+        "wall_s": 0.08
+      }
+    },
+    "unsafe_part_name": {
+      "input_bytes": 584,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 10944512,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part name has an empty, '.' or '..' segment"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 10928128,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part name has an empty, '.' or '..' segment"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33816576,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "MalformedPackageError: ZIP member name '../evil.xml' has a noncanonical path segment"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: ZIP member name '../evil.xml' has a noncanonical path segment",
+        "opened": false,
+        "peak_rss_bytes": 33292288,
+        "saved": false,
+        "seconds": 0.044,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "unsafe_part_name_absolute": {
+      "input_bytes": 588,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 10960896,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part names must be relative, use forward slashes and contain no NUL"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 10960896,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part names must be relative, use forward slashes and contain no NUL"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33816576,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "MalformedPackageError: ZIP member name '/etc/evil.xml' is noncanonical"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: ZIP member name '/etc/evil.xml' is noncanonical",
+        "opened": false,
+        "peak_rss_bytes": 33210368,
+        "saved": false,
+        "seconds": 0.042,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "valid_minimal": {
+      "input_bytes": 480,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "missing_part",
+        "peak_rss_bytes": 11026432,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "the package has no main document relationship"
+      },
+      "lumeo_check": {
+        "exit": 0,
+        "peak_rss_bytes": 10944512,
+        "verdict": "accepted",
+        "wall_s": 0.0
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 34324480,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "KeyError: \"no relationship of type 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument' in collection\""
+      },
+      "paper_open": {
+        "error": "KeyError: \"no relationship of type 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument' in collection\"",
+        "opened": false,
+        "peak_rss_bytes": 33685504,
+        "saved": false,
+        "seconds": 0.044,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    }
+  },
+  "wrapped_gen": {
+    "absolute_part_name": {
+      "input_bytes": 4013,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 11010048,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part names must be relative, use forward slashes and contain no NUL"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 10928128,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part names must be relative, use forward slashes and contain no NUL"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33718272,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "MalformedPackageError: ZIP member name '/etc/evil.xml' is noncanonical"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: ZIP member name '/etc/evil.xml' is noncanonical",
+        "opened": false,
+        "peak_rss_bytes": 33406976,
+        "saved": false,
+        "seconds": 0.042,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "bomb_inside_main_part_300MB": {
+      "input_bytes": 309712,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11042816,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1027:1 (306105 -> 314573315 bytes), which looks like a zip bomb"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 10960896,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1027:1 (306105 -> 314573315 bytes), which looks like a zip bomb"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 754434048,
+        "verdict": "refused",
+        "wall_s": 0.53,
+        "why": "XMLSyntaxError: Resource limit exceeded: Text node too long, try XML_PARSE_HUGE, line 2, column 10003944 (<string>, line 2)"
+      },
+      "paper_open": {
+        "error": "XMLSyntaxError: Resource limit exceeded: Text node too long, try XML_PARSE_HUGE, line 2, column 10003944 (<string>, line 2)",
+        "opened": false,
+        "peak_rss_bytes": 754434048,
+        "saved": false,
+        "seconds": 0.49,
+        "verdict": "refused",
+        "wall_s": 0.53
+      }
+    },
+    "bomb_unreferenced_part_300MB": {
+      "input_bytes": 309768,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11026432,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 10977280,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+      },
+      "paper_edit": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "peak_rss_bytes": 745832448,
+        "verdict": "accepted",
+        "wall_s": 0.38
+      },
+      "paper_open": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "opened": true,
+        "peak_rss_bytes": 744620032,
+        "saved": true,
+        "saved_part_count": 9,
+        "seconds": 0.222,
+        "verdict": "accepted",
+        "wall_s": 0.26
+      }
+    },
+    "case_colliding_parts": {
+      "input_bytes": 4021,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 10960896,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entries 'word/document.xml' and 'WORD/DOCUMENT.XML' collide (OOXML part names are case-insensitive)"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 10960896,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entries 'word/document.xml' and 'WORD/DOCUMENT.XML' collide (OOXML part names are case-insensitive)"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33718272,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "MalformedPackageError: ZIP contains case-ambiguous member name 'WORD/DOCUMENT.XML'"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: ZIP contains case-ambiguous member name 'WORD/DOCUMENT.XML'",
+        "opened": false,
+        "peak_rss_bytes": 33325056,
+        "saved": false,
+        "seconds": 0.046,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "control_valid": {
+      "input_bytes": 3905,
+      "lumeo_apply": {
+        "etc_passwd_leaked": false,
+        "exit": 0,
+        "hostile_parts_in_saved_output": [],
+        "peak_rss_bytes": 11943936,
+        "verdict": "accepted",
+        "wall_s": 0.01
+      },
+      "lumeo_check": {
+        "exit": 0,
+        "peak_rss_bytes": 10960896,
+        "verdict": "accepted",
+        "wall_s": 0.0
+      },
+      "paper_edit": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "peak_rss_bytes": 35487744,
+        "verdict": "accepted",
+        "wall_s": 0.08
+      },
+      "paper_open": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "opened": true,
+        "peak_rss_bytes": 34226176,
+        "saved": true,
+        "saved_part_count": 9,
+        "seconds": 0.045,
+        "verdict": "accepted",
+        "wall_s": 0.07
+      }
+    },
+    "exact_duplicate_part": {
+      "input_bytes": 4313,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 11010048,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entry 'word/document.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 10928128,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entry 'word/document.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33832960,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "MalformedPackageError: ZIP contains duplicate member name 'word/document.xml'"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: ZIP contains duplicate member name 'word/document.xml'",
+        "opened": false,
+        "peak_rss_bytes": 33357824,
+        "saved": false,
+        "seconds": 0.044,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "leading_bytes": {
+      "input_bytes": 3969,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 10944512,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 10977280,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33865728,
+        "verdict": "refused",
+        "wall_s": 0.08,
+        "why": "MalformedPackageError: ZIP central-directory offset and size do not identify one unambiguous region"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: ZIP central-directory offset and size do not identify one unambiguous region",
+        "opened": false,
+        "peak_rss_bytes": 33472512,
+        "saved": false,
+        "seconds": 0.047,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "ole_not_a_zip": {
+      "input_bytes": 512,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 10977280,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 10895360,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33652736,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "PackageNotFoundError: Package not found at 'WORK/hostile/wrapped_gen/ole_not_a_zip.docx'"
+      },
+      "paper_open": {
+        "error": "PackageNotFoundError: Package not found at 'WORK/hostile/wrapped_gen/ole_not_a_zip.docx'",
+        "opened": false,
+        "peak_rss_bytes": 33439744,
+        "saved": false,
+        "seconds": 0.044,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "path_traversal_part": {
+      "input_bytes": 4009,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 11010048,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part name has an empty, '.' or '..' segment"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 10928128,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part name has an empty, '.' or '..' segment"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33685504,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "MalformedPackageError: ZIP member name '../evil.xml' has a noncanonical path segment"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: ZIP member name '../evil.xml' has a noncanonical path segment",
+        "opened": false,
+        "peak_rss_bytes": 33341440,
+        "saved": false,
+        "seconds": 0.043,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "trailing_bytes": {
+      "input_bytes": 3961,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "trailing_or_leading_bytes",
+        "peak_rss_bytes": 10977280,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "trailing_or_leading_bytes",
+        "peak_rss_bytes": 10993664,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33832960,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "MalformedPackageError: the file does not end with an archive footer, so nothing marks where the package stops: usually bytes were appended after the archive, or the file was truncated in transfer. Word cannot open a .docx unless the archive is exactly the file. Re-saving the document fixes an append"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: the file does not end with an archive footer, so nothing marks where the package stops: usually bytes were appended after the archive, or the file was truncated in transfer. Word cannot open a .docx unless the archive is exactly the file. Re-saving the document fixes an appended tail; a truncated fi",
+        "opened": false,
+        "peak_rss_bytes": 33275904,
+        "saved": false,
+        "seconds": 0.042,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    }
+  },
+  "wrapped_paper": {
+    "absolute_part_name": {
+      "input_bytes": 37321,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 10960896,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part names must be relative, use forward slashes and contain no NUL"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 10928128,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part names must be relative, use forward slashes and contain no NUL"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33898496,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "MalformedPackageError: ZIP member name '/etc/evil.xml' is noncanonical"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: ZIP member name '/etc/evil.xml' is noncanonical",
+        "opened": false,
+        "peak_rss_bytes": 33472512,
+        "saved": false,
+        "seconds": 0.041,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "bomb_inside_main_part_300MB": {
+      "input_bytes": 343063,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11026432,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1026:1 (306455 -> 314574536 bytes), which looks like a zip bomb"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 10993664,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1026:1 (306455 -> 314574536 bytes), which looks like a zip bomb"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 754925568,
+        "verdict": "refused",
+        "wall_s": 0.54,
+        "why": "XMLSyntaxError: Resource limit exceeded: Text node too long, try XML_PARSE_HUGE, line 2, column 10003945 (<string>, line 2)"
+      },
+      "paper_open": {
+        "error": "XMLSyntaxError: Resource limit exceeded: Text node too long, try XML_PARSE_HUGE, line 2, column 10003945 (<string>, line 2)",
+        "opened": false,
+        "peak_rss_bytes": 754401280,
+        "saved": false,
+        "seconds": 0.495,
+        "verdict": "refused",
+        "wall_s": 0.53
+      }
+    },
+    "bomb_unreferenced_part_300MB": {
+      "input_bytes": 343076,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 11042816,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "suspicious_compression_ratio",
+        "peak_rss_bytes": 10993664,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+      },
+      "paper_edit": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "peak_rss_bytes": 760561664,
+        "verdict": "accepted",
+        "wall_s": 0.42
+      },
+      "paper_open": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "opened": true,
+        "peak_rss_bytes": 749895680,
+        "saved": true,
+        "saved_part_count": 18,
+        "seconds": 0.217,
+        "verdict": "accepted",
+        "wall_s": 0.25
+      }
+    },
+    "case_colliding_parts": {
+      "input_bytes": 37329,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 10960896,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entries 'word/document.xml' and 'WORD/DOCUMENT.XML' collide (OOXML part names are case-insensitive)"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 10960896,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entries 'word/document.xml' and 'WORD/DOCUMENT.XML' collide (OOXML part names are case-insensitive)"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33849344,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "MalformedPackageError: ZIP contains case-ambiguous member name 'WORD/DOCUMENT.XML'"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: ZIP contains case-ambiguous member name 'WORD/DOCUMENT.XML'",
+        "opened": false,
+        "peak_rss_bytes": 33325056,
+        "saved": false,
+        "seconds": 0.044,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "control_valid": {
+      "input_bytes": 37213,
+      "lumeo_apply": {
+        "etc_passwd_leaked": false,
+        "exit": 0,
+        "hostile_parts_in_saved_output": [],
+        "peak_rss_bytes": 17563648,
+        "verdict": "accepted",
+        "wall_s": 0.02
+      },
+      "lumeo_check": {
+        "exit": 0,
+        "peak_rss_bytes": 10911744,
+        "verdict": "accepted",
+        "wall_s": 0.0
+      },
+      "paper_edit": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "peak_rss_bytes": 51937280,
+        "verdict": "accepted",
+        "wall_s": 0.12
+      },
+      "paper_open": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "opened": true,
+        "peak_rss_bytes": 40681472,
+        "saved": true,
+        "saved_part_count": 18,
+        "seconds": 0.057,
+        "verdict": "accepted",
+        "wall_s": 0.09
+      }
+    },
+    "exact_duplicate_part": {
+      "input_bytes": 37928,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 10993664,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entry 'word/document.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "duplicate_part_name",
+        "peak_rss_bytes": 10944512,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "entry 'word/document.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33636352,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "MalformedPackageError: ZIP contains duplicate member name 'word/document.xml'"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: ZIP contains duplicate member name 'word/document.xml'",
+        "opened": false,
+        "peak_rss_bytes": 33488896,
+        "saved": false,
+        "seconds": 0.042,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "leading_bytes": {
+      "input_bytes": 37277,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 10960896,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 10928128,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33816576,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "MalformedPackageError: ZIP central-directory offset and size do not identify one unambiguous region"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: ZIP central-directory offset and size do not identify one unambiguous region",
+        "opened": false,
+        "peak_rss_bytes": 33243136,
+        "saved": false,
+        "seconds": 0.043,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "ole_not_a_zip": {
+      "input_bytes": 512,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 10977280,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "not_a_zip",
+        "peak_rss_bytes": 10895360,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33636352,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "PackageNotFoundError: Package not found at 'WORK/hostile/wrapped_paper/ole_not_a_zip.docx'"
+      },
+      "paper_open": {
+        "error": "PackageNotFoundError: Package not found at 'WORK/hostile/wrapped_paper/ole_not_a_zip.docx'",
+        "opened": false,
+        "peak_rss_bytes": 33439744,
+        "saved": false,
+        "seconds": 0.042,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "path_traversal_part": {
+      "input_bytes": 37317,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 10993664,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part name has an empty, '.' or '..' segment"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "unsafe_part_name",
+        "peak_rss_bytes": 10944512,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "part name has an empty, '.' or '..' segment"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33767424,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "MalformedPackageError: ZIP member name '../evil.xml' has a noncanonical path segment"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: ZIP member name '../evil.xml' has a noncanonical path segment",
+        "opened": false,
+        "peak_rss_bytes": 33226752,
+        "saved": false,
+        "seconds": 0.045,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "trailing_bytes": {
+      "input_bytes": 37269,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "trailing_or_leading_bytes",
+        "peak_rss_bytes": 10993664,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+      },
+      "lumeo_check": {
+        "exit": 2,
+        "kind": "trailing_or_leading_bytes",
+        "peak_rss_bytes": 10944512,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 33865728,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "MalformedPackageError: the file does not end with an archive footer, so nothing marks where the package stops: usually bytes were appended after the archive, or the file was truncated in transfer. Word cannot open a .docx unless the archive is exactly the file. Re-saving the document fixes an append"
+      },
+      "paper_open": {
+        "error": "MalformedPackageError: the file does not end with an archive footer, so nothing marks where the package stops: usually bytes were appended after the archive, or the file was truncated in transfer. Word cannot open a .docx unless the archive is exactly the file. Re-saving the document fixes an appended tail; a truncated fi",
+        "opened": false,
+        "peak_rss_bytes": 33243136,
+        "saved": false,
+        "seconds": 0.043,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    }
+  },
+  "xml": {
+    "deep_nesting": {
+      "input_bytes": 6126,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "invalid_xml",
+        "peak_rss_bytes": 12713984,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "could not parse XML: elements nested deeper than 512"
+      },
+      "lumeo_check": {
+        "exit": 0,
+        "peak_rss_bytes": 10878976,
+        "verdict": "accepted",
+        "wall_s": 0.0
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 36225024,
+        "verdict": "refused",
+        "wall_s": 0.12,
+        "why": "XMLSyntaxError: Excessive depth in document: 256, use XML_PARSE_HUGE option, line 2, column 2843 (<string>, line 2)"
+      },
+      "paper_open": {
+        "error": "XMLSyntaxError: Excessive depth in document: 256, use XML_PARSE_HUGE option, line 2, column 2843 (<string>, line 2)",
+        "opened": false,
+        "peak_rss_bytes": 35766272,
+        "saved": false,
+        "seconds": 0.047,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "dtd_entity_expansion": {
+      "input_bytes": 4027,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "invalid_xml",
+        "peak_rss_bytes": 10977280,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "could not parse XML: DTD or entity declaration at byte 55: not allowed in Office parts"
+      },
+      "lumeo_check": {
+        "exit": 0,
+        "peak_rss_bytes": 10878976,
+        "verdict": "accepted",
+        "wall_s": 0.0
+      },
+      "paper_edit": {
+        "peak_rss_bytes": 34340864,
+        "verdict": "refused",
+        "wall_s": 0.07,
+        "why": "XMLSyntaxError: Maximum entity amplification factor exceeded, see xmlCtxtSetMaxAmplification., line 1, column 7 (<string>, line 1)"
+      },
+      "paper_open": {
+        "error": "XMLSyntaxError: Maximum entity amplification factor exceeded, see xmlCtxtSetMaxAmplification., line 1, column 7 (<string>, line 1)",
+        "opened": false,
+        "peak_rss_bytes": 34078720,
+        "saved": false,
+        "seconds": 0.043,
+        "verdict": "refused",
+        "wall_s": 0.07
+      }
+    },
+    "external_entity": {
+      "input_bytes": 3962,
+      "lumeo_apply": {
+        "exit": 2,
+        "kind": "invalid_xml",
+        "peak_rss_bytes": 11059200,
+        "verdict": "refused",
+        "wall_s": 0.0,
+        "why": "could not parse XML: DTD or entity declaration at byte 55: not allowed in Office parts"
+      },
+      "lumeo_check": {
+        "exit": 0,
+        "peak_rss_bytes": 10960896,
+        "verdict": "accepted",
+        "wall_s": 0.0
+      },
+      "paper_edit": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "peak_rss_bytes": 35487744,
+        "verdict": "accepted",
+        "wall_s": 0.09
+      },
+      "paper_open": {
+        "etc_passwd_leaked": false,
+        "hostile_parts_in_saved_output": [],
+        "opened": true,
+        "peak_rss_bytes": 34209792,
+        "saved": true,
+        "saved_part_count": 9,
+        "seconds": 0.046,
+        "verdict": "accepted",
+        "wall_s": 0.07
+      }
+    }
+  }
+}

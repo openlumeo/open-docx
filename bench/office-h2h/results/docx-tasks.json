@@ -1,0 +1,1405 @@
+{
+  "append-source-letterhead": {
+    "lumeo": {
+      "grade": {
+        "checks": 43,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "45ba17d396ff8107b27855f7de2e7e88424047f7e40acc41868d018cf0be456a",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "copied_from": [
+                    "body blocks=7 range=the whole body source=WORK/docx-tasks/append-source-letterhead/lumeo/app/eval_fixtures/docx/letterhead-source.docx"
+                  ],
+                  "footer": [
+                    "footer1 from=section 1 of the source sections=all text=Northstar Legal | Page 1 type=default",
+                    "footer2 from=section 1 of the source sections=all text=Northstar Legal | Page 1 type=first",
+                    "footer3 from=section 1 of the source sections=all text=Northstar Legal | Page 1 type=even"
+                  ],
+                  "header": [
+                    "header2 OLD DESTINATION HEADER -> from=section 1 of the source sections=all text=NORTHSTAR LEGAL | CONFIDENTIAL Legal office type=default",
+                    "header3 from=section 1 of the source sections=all text=NORTHSTAR LEGAL | RENEWAL PACKET type=first",
+                    "header4 from=section 1 of the source sections=all text=NORTHSTAR LEGAL | CLIENT COPY type=even"
+                  ],
+                  "page_break": [
+                    "body/p3 "
+                  ],
+                  "paragraph": [
+                    "body/p4 SOURCE APPEND BODY",
+                    "body/p5 The attached schedule forms part of the agreement.",
+                    "body/p6 Authorized signatory: Northstar Legal",
+                    "body/p7 ",
+                    "body/p8 Supplier delivery schedule: support is available Monday to Friday.",
+                    "body/p9 ",
+                    "body/p10 Supplier escalation contacts: the account manager coordinates service reviews."
+                  ]
+                },
+                "side_effects": [
+                  "copied_from source section=1 source=WORK/docx-tasks/append-source-letterhead/lumeo/app/eval_fixtures/docx/letterhead-source.docx",
+                  "style word/styles.xml Legal Running Header imported from the source",
+                  "part word/media/image1.jpeg copied from the source (word/media/image1.jpeg)",
+                  "different_odd_and_even_pages settings/evenAndOddHeaders switched on for the whole document: even pages show the even header and footer of their section",
+                  "different_first_page section 1 switched on, as in the source: the first page shows the first-page header and footer",
+                  "part word/header1.xml removed: no section uses it any more"
+                ]
+              },
+              "saved": "WORK/docx-tasks/append-source-letterhead/lumeo/app/evals/append-source-letterhead/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 43,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "b521578a167e6d5f5c6dd744dd33c259490604f32010c80738f29d241dcff1ce",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "atomic-block-track-delete": {
+    "lumeo": {
+      "grade": {
+        "checks": 41,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "fb39122a6a4fb84a10f34fc21108ac258007306ae580861bf943d6f79763b238",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "tracked_paragraph_deletion": [
+                    "body/p23 The pilot includes two training sessions. -> revisions=521,522",
+                    "body/p24 Pilot support ends after the initial review. -> revisions=523,524"
+                  ]
+                }
+              },
+              "saved": "WORK/docx-tasks/atomic-block-track-delete/lumeo/app/evals/atomic-block-track-delete/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 41,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "c0ac71c0fc2cfe52e4cb74dcc12fe1b00911c8cf0d6af4934f434cf22ab45938",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "caption-cross-reference": {
+    "lumeo": {
+      "grade": {
+        "checks": 11,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "08a781e229944ad0f838c07de304bcba230304d37f09e25281b53311cf264c5e",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "caption": [
+                    "body/p75 label=Figure number=1 text=Figure 1: Supplier badge"
+                  ],
+                  "cross_reference": [
+                    "body/p76 field=REF EvalDependent \\h result=dependent master term"
+                  ],
+                  "paragraph": [
+                    "body/p76 See dependent term: "
+                  ],
+                  "update_fields_on_open": [
+                    "settings/updateFields false -> true"
+                  ]
+                },
+                "shifted": [
+                  "paragraph_ids body/p76-p92 p75-p91 -> p76-p92",
+                  "paragraph_ids body/p77-p93 p76-p92 -> p77-p93"
+                ]
+              },
+              "saved": "WORK/docx-tasks/caption-cross-reference/lumeo/app/evals/caption-cross-reference/output.docx",
+              "verify": "passed",
+              "warnings": [
+                "Track Changes is switched on in this document, but this edit was written without a revision record. Add \"track\": {\"author\": \"Name\", \"date\": \"...Z\"} to record it as a tracked change",
+                "1 field(s) point at a bookmark that does not exist: f1 at body/p14 (REF BatchResult, now showing 'batch omega token'). When Word updates the fields it shows an error there in place of the stored text"
+              ]
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 11,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "34f1ba8d188b7950efa826b55979af4a87f500729d7abd95d44a65418b1c385d",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "comment-thread-deletion": {
+    "lumeo": {
+      "grade": {
+        "checks": 9,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "58fbc932a9d727b00f467a79fc47c43fff843ddfd447ea1d2ea634574090a2a7",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "comment": [
+                    "comment:0 author=Alice Editor id=0 text=Please confirm the renewal price. -> removed"
+                  ],
+                  "comment_reply": [
+                    "comment:1 author=Bob Reviewer id=1 text=Finance has approved this price. -> removed"
+                  ]
+                }
+              },
+              "saved": "WORK/docx-tasks/comment-thread-deletion/lumeo/app/evals/comment-thread-deletion/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 9,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "cc8a92a15afc61ca013baefc74a956b55e81eb1eddf62151f770983390e2a8c4",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "comment-thread-lifecycle": {
+    "lumeo": {
+      "grade": {
+        "checks": 52,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "72f6804469b4b59327b553a5fbdb6def157945285b43232da8fb2ed37f9c3813",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "comment_reply": [
+                    "comment:3 author=Casey Approver id=3 reply_to=0 text=Finance has approved the payment schedule."
+                  ],
+                  "comment_resolved": [
+                    "comment:0 false -> true"
+                  ],
+                  "comment_text": [
+                    "comment:0 Please confirm the fee and payment schedule. -> Please confirm the fee and payment schedule.\nThe fee includes weekday support; weekend cover is billed separately."
+                  ]
+                }
+              },
+              "saved": "WORK/docx-tasks/comment-thread-lifecycle/lumeo/app/evals/comment-thread-lifecycle/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 52,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "66d1d4bc5c42d9462ce49c43d04fe8fdd965f9b69595643d84f67027ada6220f",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "compare-redline-algebra": {
+    "lumeo": {
+      "grade": {
+        "checks": 68,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "ca0ffb7f194d86fa90d962a9b81b3a9579b3b20da98bb1328fee93e0aa9cc273",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "redline": [
+                    "body original=WORK/docx-tasks/compare-redline-algebra/lumeo/app/eval_fixtures/docx/eval_fixture_compare_original.docx -> author=Review Lead changes=[-standard-][+premium+],deleted: Paragraph scheduled for deletion.,inserted: The supplier will provide a quarterly service review.,deleted row: Row A | delete,inserted row: Row C | insert,[-30-][+45+],[-Support-][+Monitoring+],[-2,000-][+1,500+],[-Training-][+Review+],[-800-][+600+],[--][+now +] deletions=6 formatting_changes=0 insertions=7 paragraphs_deleted=3 paragraphs_inserted=3 revisions=27 rows_deleted=1 rows_inserted=1"
+                  ]
+                }
+              },
+              "saved": "WORK/docx-tasks/compare-redline-algebra/lumeo/app/evals/compare-redline-algebra/redline.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 68,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "1aa544baa22fd5f71def2984a86653f8ad6a7161a2b222e237deaefbef3ca145",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "create-review-ready-document": {
+    "lumeo": {
+      "grade": {
+        "checks": 12,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "9220d6e2fbec381d7db53b8049a3c695736d7c5220adbbf7067d58719c822821",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "footer": [
+                    "footer1 sections=all text=Page  type=default"
+                  ],
+                  "heading": [
+                    "body/p2 Decision"
+                  ],
+                  "paragraph": [
+                    "body/p3 Approve the renewal on revised terms.",
+                    "body/p4 Policy portal"
+                  ],
+                  "protection": [
+                    "settings/documentProtection comments (enforced)"
+                  ],
+                  "table": [
+                    "body/p5-p8 Owner | Status / Legal | Pending"
+                  ],
+                  "title": [
+                    "body/p1 Quarterly Review Memo"
+                  ]
+                },
+                "side_effects": [
+                  "paragraph body  -> the empty paragraph the story held was replaced by the new content",
+                  "paragraph body 1 empty paragraph(s) added: Word needs a paragraph between two tables and after a table that ends its container",
+                  "part word/footnotes.xml created",
+                  "part word/comments.xml created"
+                ]
+              },
+              "saved": "WORK/docx-tasks/create-review-ready-document/lumeo/app/evals/create-review-ready-document/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 12,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "e75c66fa3d366dca2d61dc12a40e47c7bc7162324159e8a1d52ff7de360be36f",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "cross-document-composition": {
+    "lumeo": {
+      "grade": {
+        "checks": 51,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "2b056a84df550dafae9b32a205c38da432e27eb85101d99b7e9c7a0da4a54c2a",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "content_control": [
+                    "body/p47 Northstar Services"
+                  ],
+                  "copied_from": [
+                    "body blocks=10 range=body/p71 to body/p88 of the source (the two ends left out) source=WORK/docx-tasks/cross-document-composition/lumeo/app/eval_fixtures/docx/eval_fixture_02_edit_surgery.docx"
+                  ],
+                  "paragraph": [
+                    "body/p40 The supplier will maintain the agreed service levels.",
+                    "body/p41 Provide monthly service reports.",
+                    "body/p42 Current supplier badge: ",
+                    "body/p43 Supplier portal: composition link",
+                    "body/p44 Defined service: managed support",
+                    "body/p45 managed support",
+                    "body/p46 Service definition: managed support"
+                  ],
+                  "table": [
+                    "body/p48-p51 SourceValueAlpha1",
+                    "body/p52-p55 AdjacentTableBeta2"
+                  ]
+                },
+                "shifted": [
+                  "paragraph_ids body/p57-p60 p40-p43 -> p57-p60",
+                  "table_ids body/t5 t3 -> t5"
+                ],
+                "side_effects": [
+                  "paragraph body 1 empty paragraph(s) added: Word needs a paragraph between two tables and after a table that ends its container",
+                  "style word/styles.xml SharedParent imported from the source as SharedParent (imported) (SharedParentImported): this document defines SharedParent differently",
+                  "style word/styles.xml SharedStyle imported from the source as SharedStyle (imported) (SharedStyleImported): this document defines SharedStyle differently",
+                  "numbering word/numbering.xml list 11 added for the source's list 10 (its definition was copied)",
+                  "part word/media/image1.png copied from the source (word/media/image1.png)",
+                  "bookmark word/document.xml SharedTerm copied as SharedTerm_1: this document already has a bookmark SharedTerm; references inside the copy follow"
+                ]
+              },
+              "saved": "WORK/docx-tasks/cross-document-composition/lumeo/app/evals/cross-document-composition/output.docx",
+              "verify": {
+                "passed": true,
+                "warnings": [
+                  "docx.comments: comment anchors are broken (present before the edit): 2 comments share the id of comment:0",
+                  "docx.comment_threads: comment thread records are stale (present before the edit): 2 comment paragraphs share the paragraph id 10000001"
+                ]
+              },
+              "warnings": [
+                "the two documents have different defaults (the font, size or spacing of text that has no style of its own): copied text without a style follows this document's defaults",
+                "Track Changes is switched on in this document, but this edit was written without a revision record. Add \"track\": {\"author\": \"Name\", \"date\": \"...Z\"} to record it as a tracked change"
+              ]
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 51,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "c085d8fd896702cf217dbc5160fcc5338edf0eeedbe497d61ef50bf224519e48",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "current-view-revision-edit": {
+    "lumeo": {
+      "grade": {
+        "checks": 8,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "bbc0edd1b1ad866dc66cc28309f7693d9088228a7c1a1e6d845aac6707d5e5bb",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "text": [
+                    "body/p17 advance payment terms current -> advance settlement terms current"
+                  ]
+                }
+              },
+              "saved": "WORK/docx-tasks/current-view-revision-edit/lumeo/app/evals/current-view-revision-edit/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 8,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "4b942cdd0d963853489a408ce5a385303b924f32c5d125981d2399851a4bbbf3",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "data-bound-control-sync": {
+    "lumeo": {
+      "grade": {
+        "checks": 16,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "9b355f3af8b7b4d4bbf5b866997ccdfdc3a4b6b9c7f282f78db54c91ae240006",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "control": [
+                    "body/p2 Old Company -> control=tag 'company-name' (rich_text) data=after=Northstar Holdings before=Old Company part=customXml/item2.xml text=Northstar Holdings",
+                    "body/p3 Old Company -> control=tag 'company-legal-name' (rich_text) data=after=Northstar Holdings before=Old Company part=customXml/item2.xml text=Northstar Holdings"
+                  ]
+                }
+              },
+              "saved": "WORK/docx-tasks/data-bound-control-sync/lumeo/app/evals/data-bound-control-sync/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 16,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "0174423e9deaa29f52031c0f7bf62f2bd342ca26626e36c228af9119aa2d9ada",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "field-safe-edit-and-authoring": {
+    "lumeo": {
+      "grade": {
+        "checks": 42,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "03014256d030cc639a0be3a8cbf3f66bc0d4ef071f9be9bb5fa0d60eb93274dd",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "cross_reference": [
+                    "body/p63 field=REF EvalDependent \\h result=dependent master term"
+                  ],
+                  "field": [
+                    "body/p60 field=PAGE result=1",
+                    "body/p61 field=NUMPAGES result=1",
+                    "body/p62 field=DATE \\@ \"MMMM d, yyyy\" result=",
+                    "body/p65 field=TOC \\o \"1-3\" \\h \\z \\u result=Update this field to build the table of contents."
+                  ],
+                  "text": [
+                    "body/p14 Field result: -> Cross-reference result:"
+                  ],
+                  "update_fields_on_open": [
+                    "settings/updateFields false -> true"
+                  ]
+                },
+                "shifted": [
+                  "paragraph_ids body/p66-p92 p65-p91 -> p66-p92"
+                ]
+              },
+              "saved": "WORK/docx-tasks/field-safe-edit-and-authoring/lumeo/app/evals/field-safe-edit-and-authoring/output.docx",
+              "verify": "passed",
+              "warnings": [
+                "Track Changes is switched on in this document, but this edit was written without a revision record. Add \"track\": {\"author\": \"Name\", \"date\": \"...Z\"} to record it as a tracked change",
+                "the DATE field has no stored result: it shows nothing until Word updates it (it is marked dirty). Pass \"result\" to store the text a reader should see before that",
+                "the table of contents holds a placeholder line until Word updates the field (it does when the document is opened, because the field is marked dirty; update_fields_on_open asks Word to update every field)",
+                "1 field(s) point at a bookmark that does not exist: f1 at body/p14 (REF BatchResult, now showing 'batch omega token'). When Word updates the fields it shows an error there in place of the stored text"
+              ]
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 42,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "acbb649ac878afc0c6ff4e6b4b8f4fdc83823e3ead93caf3e382b49b0cc345dc",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "filtered-revision-resolution": {
+    "lumeo": {
+      "grade": {
+        "checks": 90,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "70cd680e0404531ea23192b2118c2dfb7e9a4d15867a5f263165a6ec534efc47",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "revision_accepted": [
+                    "body/p6 author=Alice Editor id=12 kind=ins text=forty-seven -> accepted",
+                    "body/p8 author=Alice Editor id=62 kind=moveFrom move=move1 text=The indemnity clause relocated by tracked move. -> accepted",
+                    "body/p10 author=Alice Editor id=64 kind=moveTo move=move1 text=The indemnity clause relocated by tracked move. -> accepted",
+                    "body/p16 author=Alice Editor id=95 kind=paragraph_mark_ins -> accepted",
+                    "body/p20 (table row) author=Alice Editor id=4700 kind=row_ins text=Filing fee | $100 -> accepted",
+                    "body/p20 author=Alice Editor id=4701 kind=paragraph_mark_ins -> accepted",
+                    "body/p20 author=Alice Editor id=4702 kind=ins text=Filing fee -> accepted",
+                    "body/p21 author=Alice Editor id=4703 kind=paragraph_mark_ins -> accepted",
+                    "body/p21 author=Alice Editor id=4704 kind=ins text=$100 -> accepted",
+                    "body/p24 author=Alice Editor id=4801 kind=ins text=nested historical clause -> accepted"
+                  ]
+                }
+              },
+              "saved": "WORK/docx-tasks/filtered-revision-resolution/lumeo/app/evals/filtered-revision-resolution/output.docx",
+              "verify": {
+                "passed": true,
+                "warnings": [
+                  "docx.comments: comment anchors are broken (present before the edit): 2 comments share the id of comment:0",
+                  "docx.comment_threads: comment thread records are stale (present before the edit): 2 comment paragraphs share the paragraph id 10000001"
+                ]
+              }
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 90,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "da9015bd3d4f42d1f993eefffa7234a791662827ffc98806b298ba3bff702430",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "footnote-endnote-authoring": {
+    "lumeo": {
+      "grade": {
+        "checks": 11,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "8b00c73d2443aea0414bed170e233260cfb60bcb0725881de295da7c8acf07ba",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "endnote": [
+                    "body/p27 note=endnote:2 text=Source: the signed services agreement."
+                  ],
+                  "footnote": [
+                    "body/p69 note=footnote:2 text=Finance approved the renewal on July 10, 2026."
+                  ]
+                }
+              },
+              "saved": "WORK/docx-tasks/footnote-endnote-authoring/lumeo/app/evals/footnote-endnote-authoring/output.docx",
+              "verify": "passed",
+              "warnings": [
+                "Track Changes is switched on in this document, but this edit was written without a revision record. Add \"track\": {\"author\": \"Name\", \"date\": \"...Z\"} to record it as a tracked change"
+              ]
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 11,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "7e9404a0ea6b8f368ef692fddb88a31d5c5d7f94dc69bb814a9358c6f7aeba87",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "fragmented-target-replacement": {
+    "lumeo": {
+      "grade": {
+        "checks": 53,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "945b47d81eacf2c22ccccaa3e559fa71fd2f0424ad163c7266b8aa23511d0d09",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "text": [
+                    "body/p6 advance payment terms -> advance settlement terms"
+                  ]
+                }
+              },
+              "saved": "WORK/docx-tasks/fragmented-target-replacement/lumeo/app/evals/fragmented-target-replacement/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 53,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "00d06ccfbc0d5aa1ab24ec5a8758767421e80240950404a794b0bc2690bde7cb",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "hyperlink-lifecycle": {
+    "lumeo": {
+      "grade": {
+        "checks": 5,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "32cb456ab6b4dad3751fac8d10b2c15e0a9c0e9803ceebab9d96db6f1db50b07",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "hyperlink": [
+                    "body/p3 https://example.org/policies/travel-2025 -> https://example.org/policies/travel-2026"
+                  ]
+                },
+                "side_effects": [
+                  "relationship word/_rels/document.xml.rels rId10 added (other links keep the shared one)"
+                ]
+              },
+              "saved": "WORK/docx-tasks/hyperlink-lifecycle/lumeo/app/evals/hyperlink-lifecycle/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 5,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "c805143147695377d0bcdc8a114d30893c2f04f1ed03eea11b09f9b742c83148",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "isolated-picture-replacement": {
+    "lumeo": {
+      "grade": {
+        "checks": 8,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "ed1f09e9e3a472010b4d486e3ed74350e3579a047fda7b3ab23524bdafd55e05",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "image": [
+                    "body/p74 bytes=176 part=word/media/image1.png picture=img1 -> bytes=8324 format=jpeg part=word/media/image2.jpeg size=1.50in x 0.40in"
+                  ]
+                },
+                "side_effects": [
+                  "media_part word/media/image2.jpeg new media part and relationship for img1 only: word/media/image1.png is also used by img2, which keep it"
+                ]
+              },
+              "saved": "WORK/docx-tasks/isolated-picture-replacement/lumeo/app/evals/isolated-picture-replacement/output.docx",
+              "verify": "passed",
+              "warnings": [
+                "the picture keeps its size (1.50in x 0.40in), but the new image is 395x512 pixels, which has other proportions: it will look stretched. Give \"width\" or \"height\" to resize it in proportion",
+                "Track Changes is switched on in this document; this op cannot be recorded as a revision, so the change was written directly"
+              ]
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 8,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "c7287b54140f63e2fa9c998c90b61c48a133eb5682c6be657d47f3a07b2f01d4",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "live-story-terminology-update": {
+    "lumeo": {
+      "grade": {
+        "checks": 33,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "8628818e778123b1f61c4b3846e903f39f226d2ed2b8835516e00f387d8e7176",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "text": [
+                    "body/p6 advance payment terms -> advance settlement terms",
+                    "body/p7 advance payment terms -> advance settlement terms",
+                    "body/p12 advance payment terms -> advance settlement terms",
+                    "body/p17 advance payment terms -> advance settlement terms",
+                    "header1/p1 advance payment terms -> advance settlement terms",
+                    "header2/p1 advance payment terms -> advance settlement terms",
+                    "comment:0/p1 advance payment terms -> advance settlement terms",
+                    "textbox:1/p1 advance payment terms -> advance settlement terms"
+                  ]
+                }
+              },
+              "saved": "WORK/docx-tasks/live-story-terminology-update/lumeo/app/evals/live-story-terminology-update/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 33,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "be4566e4bcdb8b2d15f9063d91c0138b717e7c2fedf84c719c371afb800056e8",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "multi-edit-contract-amendment": {
+    "lumeo": {
+      "grade": {
+        "checks": 8,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "dd76412899ea81b437fff1290034dc8235c5c6c2c4dc9cdfb12fd7146210aa95",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "paragraph": [
+                    "body/p3 The first 60 days are a pilot period and either party may end the pilot without charge. -> removed",
+                    "body/p27 The agreement renews for one year unless either party gives written notice."
+                  ],
+                  "text": [
+                    "body/p44 30 days -> 45 days"
+                  ]
+                },
+                "shifted": [
+                  "paragraph_ids body/p3-p93 p4-p94 -> p3-p93",
+                  "paragraph_ids body/p28-p94 p27-p93 -> p28-p94"
+                ]
+              },
+              "saved": "WORK/docx-tasks/multi-edit-contract-amendment/lumeo/app/evals/multi-edit-contract-amendment/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 8,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "183226d8d1798069b4ab29406e5e6a06c9e59f0e2ce8c86d5cc59f84150b0912",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "normalized-context-targeting": {
+    "lumeo": {
+      "grade": {
+        "checks": 4,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "c89b6351dfb32602cf920272dc39045475502b0462bde02959ae9b1886a3c352",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "text": [
+                    "body/p3 NORTHSTAR\u00a0SERVICES\u2014UK -> Northstar Consulting UK"
+                  ]
+                }
+              },
+              "saved": "WORK/docx-tasks/normalized-context-targeting/lumeo/app/evals/normalized-context-targeting/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 4,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "243541a44d6b30cf1cfb9bbc09baa172999591a62f03076e3aa2a87f4d6a9c9b",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "numbering-restart": {
+    "lumeo": {
+      "grade": {
+        "checks": 14,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "34c0a074df8d0867a2ca176a29c315dae843e27fbbdde442a8ce3f09b8b93405",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "numbering_restart": [
+                    "body/p7 label=4. list=10 -> label=1. list=11 same_look_as_list=10 starts_at=1"
+                  ]
+                },
+                "side_effects": [
+                  "list_definition word/numbering.xml w:num 11 on w:abstractNum 9, level 0 starting at 1"
+                ]
+              },
+              "saved": "WORK/docx-tasks/numbering-restart/lumeo/app/evals/numbering-restart/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 14,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "5ce6c916cb0269c5bdc8487842864224fb1d115713c34622ab6b301c7cae4f8a",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "restrict-editing-authoring": {
+    "lumeo": {
+      "grade": {
+        "checks": 3,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "a774248c9b3cdb07b0467503f02f1cfaf95d845146d0c42426b75e70245d3dff",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "protection": [
+                    "settings/documentProtection trackedChanges (enforced)"
+                  ]
+                }
+              },
+              "saved": "WORK/docx-tasks/restrict-editing-authoring/lumeo/app/evals/restrict-editing-authoring/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 3,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "7a9da646bb7c679537a624c2f90193af941f80f0147726d4cc7ab56633727fdd",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "review-decisions-with-dependent-content": {
+    "lumeo": {
+      "grade": {
+        "checks": 14,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "faae61d74b2ffcecdbb42042c634ce340642198a58b95fa34e9362a8daebbff7",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "revision_accepted": [
+                    "body/p6 author=Alice Editor id=41 kind=paragraph_mark_del -> accepted",
+                    "body/p6 author=Alice Editor id=41 kind=del text=The pilot clause expires after the first 60 days. -> accepted"
+                  ],
+                  "revision_rejected": [
+                    "body/p4 author=Morgan Finance id=40 kind=ins text=An additional $500 surcharge applies to each weekend callout. -> rejected"
+                  ]
+                },
+                "shifted": [
+                  "paragraph_ids body/p6-p8 9 paragraphs -> 8 paragraphs; ids from p6 on name other paragraphs now"
+                ],
+                "side_effects": [
+                  "footnote:2 The proposed surcharge covers out-of-hours staffing. -> removed",
+                  "comment:0 author=Alice Editor text=Remove this clause after the pilot ends. -> removed",
+                  "comment:1 author=Morgan Finance text=Operations confirms that the pilot has ended. -> removed"
+                ]
+              },
+              "saved": "WORK/docx-tasks/review-decisions-with-dependent-content/lumeo/app/evals/review-decisions-with-dependent-content/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 14,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "3d97b7d3842e1d3447d2348f51451c7e2037847a6350b5ecde47f00973ca496a",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "rich-block-insertion": {
+    "lumeo": {
+      "grade": {
+        "checks": 9,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "cdc50389973f4ff6f78b7c009161183c8d6e5a63e7c0793dae603d75867fd6a4",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "bullet_item": [
+                    "body/p8 Legal review",
+                    "body/p9 Finance review"
+                  ],
+                  "heading": [
+                    "body/p5 Implementation overview"
+                  ],
+                  "numbered_item": [
+                    "body/p6 Confirm the scope",
+                    "body/p7 Assign the owners"
+                  ],
+                  "table": [
+                    "body/p10-p13 Metric | Value / Coverage | Complete"
+                  ]
+                },
+                "shifted": [
+                  "paragraph_ids body/p14 p5 -> p14"
+                ],
+                "side_effects": [
+                  "numbering word/numbering.xml list 11 added: a new numbered list on the document's own list definition 9",
+                  "numbering word/numbering.xml list 12 added with a new bulleted list definition (10)"
+                ]
+              },
+              "saved": "WORK/docx-tasks/rich-block-insertion/lumeo/app/evals/rich-block-insertion/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 9,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "8253470965fe046a039a6f2eafad3776b7b29252c753833a99ac3426ff53df5b",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "same-author-tracked-layering": {
+    "lumeo": {
+      "grade": {
+        "checks": 19,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "136da102bad497246769e7468c78f0f58bfaa50fe93e2d8bd411e39c383a50ab",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "tracked_text": [
+                    "body/p16 the renewal price is provisional -> revisions=521,522 text=the renewal price is final"
+                  ]
+                }
+              },
+              "saved": "WORK/docx-tasks/same-author-tracked-layering/lumeo/app/evals/same-author-tracked-layering/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 19,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "651bfc24d7addf0e513298af8cfaf16fea566d2d36695ddaac7150554da1bc2c",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "tracked-terminology-update": {
+    "lumeo": {
+      "grade": {
+        "checks": 17,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "01d4add9186dbcb657687cdfcd7098f0df5c891ff2a9695e16e1a2e61413b024",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "tracked_text": [
+                    "body/p2 Customer Portal -> revisions=43,44 text=Client Portal",
+                    "body/p2 Customer Portal -> revisions=45,46 text=Client Portal",
+                    "body/p3 Customer Portal -> revisions=47,48 text=Client Portal",
+                    "body/p4 Customer Portal -> revisions=49,50 text=Client Portal",
+                    "body/p7 Customer Portal -> revisions=51,52 text=Client Portal",
+                    "body/p9 Customer Portal -> revisions=53,54 text=Client Portal",
+                    "header1/p1 Customer Portal -> revisions=55,56 text=Client Portal"
+                  ]
+                }
+              },
+              "saved": "WORK/docx-tasks/tracked-terminology-update/lumeo/app/evals/tracked-terminology-update/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 17,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "6f2ebeee6081109c334b70c7a79bf787692549214cece4c5a0e840a00c2b4cfd",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "typed-content-control-fill": {
+    "lumeo": {
+      "grade": {
+        "checks": 69,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "19a9b842de6e3db4e844382090ca8f38e19b1cc949153e1aa90f162f5de99be9",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "control": [
+                    "body/p5 client-text -> control=tag 'client-text', title 'ClientText', id 3001 (text) text=Northwind Renewals",
+                    "body/p6 Click or tap here to enter text. -> control=tag 'client-placeholder', title 'ClientPlaceholder', id 3002 (text) placeholder_cleared=true text=Ready for signature",
+                    "body/p7 \u2610 -> control=tag 'accept-terms', id 3003 (checkbox) text=\u2611 value=true",
+                    "body/p8 state-choice -> control=tag 'state-choice', id 3004 (drop_down) text=California value=CA",
+                    "body/p9 city-combo -> control=tag 'city-combo', id 3005 (combo_box) text=Portland",
+                    "body/p10 sign-date -> control=tag 'sign-date', id 3006 (date) text=February 3, 2027 value=2027-02-03T00:00:00Z"
+                  ]
+                }
+              },
+              "saved": "WORK/docx-tasks/typed-content-control-fill/lumeo/app/evals/typed-content-control-fill/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 69,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "037faebb2b18a6f43e60946bd97c65f38a3486380a04d62ad34df6a55717bbb7",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "visual-grid-table-surgery": {
+    "lumeo": {
+      "grade": {
+        "checks": 58,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "89acd78f42033bc8ad2aef990cc4d2c76111aed5928ecf9f545a42419ba26f4a",
+      "solve": {
+        "status": "ran",
+        "steps": [
+          {
+            "cli": {
+              "changed": {
+                "requested": {
+                  "cell_text": [
+                    "t3/r2/c3 Pending approval -> Approved",
+                    "t4/r1/c1 Budget pending -> Budget approved"
+                  ],
+                  "table_row": [
+                    "t3/r4 cells=Support,20 hours,$2,000 like_row=2",
+                    "t3/r1 Discovery,10 hours,$1,000 -> removed"
+                  ],
+                  "text": [
+                    "body/p64 $1,000 -> $1,250"
+                  ]
+                },
+                "shifted": [
+                  "paragraph_ids body/p41-p69 p38-p66 -> p41-p69",
+                  "row_numbers t3/r1-r3 r2-r4 -> r1-r3",
+                  "paragraph_ids body/p29-p66 p32-p69 -> p29-p66"
+                ]
+              },
+              "saved": "WORK/docx-tasks/visual-grid-table-surgery/lumeo/app/evals/visual-grid-table-surgery/output.docx",
+              "verify": "passed"
+            },
+            "exit": 0,
+            "status": "ran"
+          }
+        ]
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 58,
+        "checks_failed": 0,
+        "failed": [],
+        "score": 1.0
+      },
+      "output_sha256": "dc9d68b9e534c99270e2c6ac1f5baa3dab21d1388e9d4aca7832a8a784ea59a3",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  }
+}

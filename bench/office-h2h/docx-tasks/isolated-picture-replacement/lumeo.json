@@ -1,0 +1,6 @@
+{
+  "note": "The path is relative to the runner's working directory (bench/office-h2h): it is the task's second input inside the fresh task root that run_docx_tasks.py creates. Both badges use word/media/image1.png, so replace_image gives the current badge a media part and a relationship of its own.",
+  "ops": [
+    {"op": "replace_image", "image": {"text": "Current supplier badge:"}, "path": "work/docx-tasks/isolated-picture-replacement/lumeo/app/eval_fixtures/docx/replacement.jpeg"}
+  ]
+}

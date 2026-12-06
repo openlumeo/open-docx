@@ -1,0 +1,15 @@
+{
+  "ops": [
+    {
+      "op": "replace_text",
+      "target": {
+        "text": "advance payment terms",
+        "in": [
+          "Payment clauses",
+          "Primary agreement:"
+        ]
+      },
+      "with": "advance settlement terms"
+    }
+  ]
+}

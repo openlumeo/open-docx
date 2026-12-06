@@ -1,0 +1,16 @@
+[package]
+name = "lumeo-docx"
+description = "Lossless Word (.docx) engine for agent edits"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+lumeo-core.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+zip.workspace = true

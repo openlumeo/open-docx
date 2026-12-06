@@ -1,0 +1,20 @@
+{
+  "ops": [
+    {
+      "op": "add_note",
+      "kind": "footnote",
+      "after": {
+        "text": "renewal approval"
+      },
+      "text": "Finance approved the renewal on July 10, 2026."
+    },
+    {
+      "op": "add_note",
+      "kind": "endnote",
+      "after": {
+        "text": "notice requirements"
+      },
+      "text": "Source: the signed services agreement."
+    }
+  ]
+}

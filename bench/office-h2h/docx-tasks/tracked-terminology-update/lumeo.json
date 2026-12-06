@@ -1,0 +1,16 @@
+{
+  "ops": [
+    {
+      "op": "replace_text",
+      "target": {
+        "text": "Customer Portal"
+      },
+      "with": "Client Portal",
+      "all": true,
+      "track": {
+        "author": "Casey Approver",
+        "date": "2026-07-13T09:00:00Z"
+      }
+    }
+  ]
+}

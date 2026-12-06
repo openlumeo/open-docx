@@ -1,0 +1,9 @@
+{
+  "ops": [
+    {
+      "op": "accept_revisions",
+      "author": "Alice Editor",
+      "acknowledge_protection": true
+    }
+  ]
+}

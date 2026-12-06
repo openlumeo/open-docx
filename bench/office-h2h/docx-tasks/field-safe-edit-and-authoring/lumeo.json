@@ -1,0 +1,55 @@
+{
+  "ops": [
+    {
+      "op": "replace_text",
+      "target": {
+        "text": "Field result:"
+      },
+      "with": "Cross-reference result:"
+    },
+    {
+      "op": "insert_field",
+      "after": {
+        "text": "Current page:"
+      },
+      "field": "PAGE",
+      "text_before": " "
+    },
+    {
+      "op": "insert_field",
+      "after": {
+        "text": "Total pages:"
+      },
+      "field": "NUMPAGES",
+      "text_before": " "
+    },
+    {
+      "op": "insert_field",
+      "after": {
+        "text": "Report date:"
+      },
+      "field": "DATE",
+      "format": "MMMM d, yyyy",
+      "text_before": " "
+    },
+    {
+      "op": "insert_cross_reference",
+      "after": {
+        "text": "Defined term reference:"
+      },
+      "to": "EvalDependent",
+      "text_before": " "
+    },
+    {
+      "op": "insert_field",
+      "after": {
+        "text": "Contents"
+      },
+      "field": "TOC",
+      "levels": "1-3"
+    },
+    {
+      "op": "update_fields_on_open"
+    }
+  ]
+}

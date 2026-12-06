@@ -1,0 +1,13 @@
+{
+  "ops": [
+    {
+      "op": "replace_text",
+      "target": {
+        "text": "Northstar Services-UK",
+        "in": "Current supplier",
+        "match": "normalized"
+      },
+      "with": "Northstar Consulting UK"
+    }
+  ]
+}

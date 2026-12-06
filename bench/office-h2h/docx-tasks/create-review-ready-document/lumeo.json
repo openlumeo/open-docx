@@ -1,0 +1,47 @@
+{
+  "steps": [
+    {
+      "args": ["new", "{output}", "--ops", "{ops}"],
+      "ops": [
+        {
+          "op": "insert_blocks",
+          "at": "end",
+          "blocks": [
+            {"type": "title", "text": "Quarterly Review Memo"},
+            {"type": "heading", "level": 1, "text": "Decision"},
+            {
+              "type": "paragraph",
+              "runs": [
+                {"text": "Approve", "bold": true},
+                {"text": " the "},
+                {"text": "renewal", "footnote": "Renewal subject to final approval."},
+                {"text": " on "},
+                {
+                  "text": "revised terms",
+                  "comment": {
+                    "text": "Confirm pricing before signature.",
+                    "author": "Review Lead",
+                    "initials": "RL",
+                    "date": "2026-07-13T09:00:00Z"
+                  }
+                },
+                {"text": "."}
+              ]
+            },
+            {
+              "type": "paragraph",
+              "runs": [{"text": "Policy portal", "link": "https://example.org/policies"}]
+            },
+            {"type": "table", "rows": [["Owner", "Status"], ["Legal", "Pending"]]}
+          ]
+        },
+        {
+          "op": "set_footer",
+          "runs": [{"text": "Page "}, {"field": "PAGE"}],
+          "align": "center"
+        },
+        {"op": "set_protection", "mode": "comments", "enforce": true}
+      ]
+    }
+  ]
+}

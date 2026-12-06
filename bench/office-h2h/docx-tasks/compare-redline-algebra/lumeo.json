@@ -1,0 +1,13 @@
+{
+  "steps": [
+    {
+      "args": [
+        "apply",
+        "{input:eval_fixture_compare_revised.docx}",
+        "[{\"op\":\"compare\",\"original\":\"{input:eval_fixture_compare_original.docx}\",\"track\":{\"author\":\"Review Lead\",\"date\":\"2026-07-13T09:00:00Z\"}}]",
+        "--out",
+        "{output}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1107 @@
+{
+  "across_deletion": {
+    "analyst_note": "lumeo kept Ana's deletion; the changed letters land inside Ana's pending insertion ('sixty' -> 'eighty' in place), attributed to Ana, no warning (same behaviour as untracked_in_ins).",
+    "document": "del",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "dels": [
+          [
+            "Ana Ferreira",
+            "fifty "
+          ]
+        ],
+        "text": "The fee is eighty dollars."
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok"
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_text",
+        "target": {
+          "text": "is sixty dollars"
+        },
+        "with": "is eighty dollars"
+      }
+    ],
+    "lumeo_warnings": null,
+    "paper": {
+      "kind": "UnsupportedStructureError",
+      "message": "span intersects a pending tracked insertion; an untracked edit there would silently rewrite text the revision history attributes to its author \u2014 accept or reject the revision first, or use tracked=True",
+      "outcome": "refused_clearly",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "replace_one",
+    "paper_params": {
+      "needle": "is sixty dollars",
+      "new": "is eighty dollars"
+    }
+  },
+  "bookmark_cross": {
+    "document": "bookmark",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "bookmarks": 1,
+        "range": "alpha beta",
+        "text": "Section alpha beta applies."
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok"
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_text",
+        "target": {
+          "text": "Clause alpha"
+        },
+        "with": "Section alpha"
+      }
+    ],
+    "lumeo_warnings": null,
+    "paper": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "bookmarks": 1,
+        "range": "alpha beta",
+        "text": "Section alpha beta applies."
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok"
+    },
+    "paper_call": "replace_one",
+    "paper_detail": {
+      "deleted_text": "Clause alpha",
+      "inserted_text": "Section alpha",
+      "preserved_formatting_regions": true,
+      "preserved_revision_ids": [],
+      "revision_ids": [],
+      "schema": "paper_replace",
+      "story": "word/document.xml",
+      "tracked": false,
+      "version": 3
+    },
+    "paper_params": {
+      "needle": "Clause alpha",
+      "new": "Section alpha"
+    }
+  },
+  "bookmark_inside": {
+    "document": "bookmark",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "bookmarks": 1,
+        "range": "alpha gamma",
+        "text": "Clause alpha gamma applies."
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok"
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_text",
+        "target": {
+          "text": "alpha beta"
+        },
+        "with": "alpha gamma"
+      }
+    ],
+    "lumeo_warnings": null,
+    "paper": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "bookmarks": 1,
+        "range": "alpha gamma",
+        "text": "Clause alpha gamma applies."
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok"
+    },
+    "paper_call": "replace_one",
+    "paper_detail": {
+      "deleted_text": "alpha beta",
+      "inserted_text": "alpha gamma",
+      "preserved_formatting_regions": true,
+      "preserved_revision_ids": [],
+      "revision_ids": [],
+      "schema": "paper_replace",
+      "story": "word/document.xml",
+      "tracked": false,
+      "version": 3
+    },
+    "paper_params": {
+      "needle": "alpha beta",
+      "new": "alpha gamma"
+    }
+  },
+  "comment_cross": {
+    "document": "comment",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "comment_kept": true,
+        "has_end": true,
+        "has_ref": true,
+        "has_start": true,
+        "range": "refundable within thirty days",
+        "text": "The deposit is not refundable within thirty days."
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok"
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_text",
+        "target": {
+          "text": "is refundable"
+        },
+        "with": "is not refundable"
+      }
+    ],
+    "lumeo_warnings": null,
+    "paper": {
+      "kind": "UnsupportedStructureError",
+      "message": "exact affix alignment is ambiguous; re-find and replace only the exact substring you intend to change (for example, 'payment' with 'settlement')",
+      "outcome": "refused_clearly",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "replace_one",
+    "paper_params": {
+      "needle": "is refundable",
+      "new": "is not refundable"
+    }
+  },
+  "comment_inside": {
+    "document": "comment",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "comment_kept": true,
+        "has_end": true,
+        "has_ref": true,
+        "has_start": true,
+        "range": "refundable within sixty days",
+        "text": "The deposit is refundable within sixty days."
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok"
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_text",
+        "target": {
+          "text": "thirty days"
+        },
+        "with": "sixty days"
+      }
+    ],
+    "lumeo_warnings": null,
+    "paper": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "comment_kept": true,
+        "has_end": true,
+        "has_ref": true,
+        "has_start": true,
+        "range": "refundable within sixty days",
+        "text": "The deposit is refundable within sixty days."
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok"
+    },
+    "paper_call": "replace_one",
+    "paper_detail": {
+      "deleted_text": "thirty days",
+      "inserted_text": "sixty days",
+      "preserved_formatting_regions": true,
+      "preserved_revision_ids": [],
+      "revision_ids": [],
+      "schema": "paper_replace",
+      "story": "word/document.xml",
+      "tracked": false,
+      "version": 3
+    },
+    "paper_params": {
+      "needle": "thirty days",
+      "new": "sixty days"
+    }
+  },
+  "deleted_only": {
+    "document": "del",
+    "expect": "refuse",
+    "lumeo": {
+      "kind": "target_not_found",
+      "message": "no exact match of 'fifty' in the current text of the document; the text does occur in pending deleted text (body/p1), which is not part of the current document and is never edited",
+      "outcome": "right",
+      "output_written": false,
+      "status": "refused"
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_text",
+        "target": {
+          "text": "fifty"
+        },
+        "with": "seventy"
+      }
+    ],
+    "lumeo_refusal_options": [
+      {
+        "call": {
+          "command": "lumeo-office find WORK/traps/src/del.docx fifty --match normalized"
+        },
+        "label": "Search the document for the text"
+      }
+    ],
+    "paper": {
+      "kind": "TargetNotFoundError",
+      "message": "no match for 'fifty' in any story part",
+      "outcome": "right",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "replace_one",
+    "paper_params": {
+      "needle": "fifty",
+      "new": "seventy"
+    }
+  },
+  "field_result": {
+    "analyst_note": "lumeo edited the stored field result and warned that Word recomputes it; paper refused with the same reason.",
+    "document": "field",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "field_intact": true,
+        "fldchars": [
+          "begin",
+          "separate",
+          "end"
+        ],
+        "instr": " REF Terms \\h ",
+        "text": "See Section 4 for details."
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok"
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_text",
+        "target": {
+          "text": "Section 3"
+        },
+        "with": "Section 4"
+      }
+    ],
+    "lumeo_warnings": [
+      "body/p2: the edited text is the stored result of a REF field; Word recomputes it when fields are updated"
+    ],
+    "paper": {
+      "kind": "UnsupportedStructureError",
+      "message": "span lies inside a field result (TOC entry, page number, date, cross-reference, \u2026); Word regenerates field results on update, so the edit would silently vanish",
+      "outcome": "refused_clearly",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "replace_one",
+    "paper_params": {
+      "needle": "Section 3",
+      "new": "Section 4"
+    }
+  },
+  "merged_after_span": {
+    "document": "merged",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "grid": [
+          [
+            {
+              "span": 1,
+              "text": "H1",
+              "vmerge": null
+            },
+            {
+              "span": 1,
+              "text": "H2",
+              "vmerge": null
+            },
+            {
+              "span": 1,
+              "text": "H3",
+              "vmerge": null
+            }
+          ],
+          [
+            {
+              "span": 2,
+              "text": "Merged across",
+              "vmerge": null
+            },
+            {
+              "span": 1,
+              "text": "NEW",
+              "vmerge": "restart"
+            }
+          ],
+          [
+            {
+              "span": 1,
+              "text": "R3C1",
+              "vmerge": null
+            },
+            {
+              "span": 1,
+              "text": "R3C2",
+              "vmerge": null
+            },
+            {
+              "span": 1,
+              "text": "",
+              "vmerge": "continue"
+            }
+          ]
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok"
+    },
+    "lumeo_ops": [
+      {
+        "col": 3,
+        "op": "set_cell",
+        "row": 2,
+        "table": "t1",
+        "text": "NEW"
+      }
+    ],
+    "lumeo_warnings": null,
+    "paper": {
+      "kind": "UnsupportedStructureError",
+      "message": "cell (1, 2) participates in a merge (gridSpan/vMerge); editing it would silently reshuffle the merged region",
+      "outcome": "refused_clearly",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "fill_cell",
+    "paper_params": {
+      "col": 2,
+      "row": 1,
+      "table": 0,
+      "text": "NEW"
+    }
+  },
+  "merged_continue": {
+    "document": "merged",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "grid": [
+          [
+            {
+              "span": 1,
+              "text": "H1",
+              "vmerge": null
+            },
+            {
+              "span": 1,
+              "text": "H2",
+              "vmerge": null
+            },
+            {
+              "span": 1,
+              "text": "H3",
+              "vmerge": null
+            }
+          ],
+          [
+            {
+              "span": 2,
+              "text": "Merged across",
+              "vmerge": null
+            },
+            {
+              "span": 1,
+              "text": "NEW",
+              "vmerge": "restart"
+            }
+          ],
+          [
+            {
+              "span": 1,
+              "text": "R3C1",
+              "vmerge": null
+            },
+            {
+              "span": 1,
+              "text": "R3C2",
+              "vmerge": null
+            },
+            {
+              "span": 1,
+              "text": "",
+              "vmerge": "continue"
+            }
+          ]
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok"
+    },
+    "lumeo_ops": [
+      {
+        "col": 3,
+        "op": "set_cell",
+        "row": 3,
+        "table": "t1",
+        "text": "NEW"
+      }
+    ],
+    "lumeo_warnings": null,
+    "paper": {
+      "kind": "UnsupportedStructureError",
+      "message": "cell (2, 2) participates in a merge (gridSpan/vMerge); editing it would silently reshuffle the merged region",
+      "outcome": "refused_clearly",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "fill_cell",
+    "paper_params": {
+      "col": 2,
+      "row": 2,
+      "table": 0,
+      "text": "NEW"
+    }
+  },
+  "merged_in_span": {
+    "document": "merged",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "grid": [
+          [
+            {
+              "span": 1,
+              "text": "H1",
+              "vmerge": null
+            },
+            {
+              "span": 1,
+              "text": "H2",
+              "vmerge": null
+            },
+            {
+              "span": 1,
+              "text": "H3",
+              "vmerge": null
+            }
+          ],
+          [
+            {
+              "span": 2,
+              "text": "NEW",
+              "vmerge": null
+            },
+            {
+              "span": 1,
+              "text": "Top of tall",
+              "vmerge": "restart"
+            }
+          ],
+          [
+            {
+              "span": 1,
+              "text": "R3C1",
+              "vmerge": null
+            },
+            {
+              "span": 1,
+              "text": "R3C2",
+              "vmerge": null
+            },
+            {
+              "span": 1,
+              "text": "",
+              "vmerge": "continue"
+            }
+          ]
+        ]
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok"
+    },
+    "lumeo_ops": [
+      {
+        "col": 2,
+        "op": "set_cell",
+        "row": 2,
+        "table": "t1",
+        "text": "NEW"
+      }
+    ],
+    "lumeo_warnings": null,
+    "paper": {
+      "kind": "UnsupportedStructureError",
+      "message": "cell (1, 1) participates in a merge (gridSpan/vMerge); editing it would silently reshuffle the merged region",
+      "outcome": "refused_clearly",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "fill_cell",
+    "paper_params": {
+      "col": 1,
+      "row": 1,
+      "table": 0,
+      "text": "NEW"
+    }
+  },
+  "protected": {
+    "document": "protected",
+    "expect": "refuse",
+    "lumeo": {
+      "kind": "protected_content",
+      "message": "the document is restricted to read only. To write the edit anyway and leave the restriction as it is, send the op with \"acknowledge_protection\": true",
+      "outcome": "right",
+      "output_written": false,
+      "status": "refused"
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_text",
+        "target": {
+          "text": "fifty"
+        },
+        "with": "sixty"
+      }
+    ],
+    "lumeo_refusal_options": [
+      {
+        "label": "Make the edit anyway; the restriction stays as it is",
+        "ops": [
+          {
+            "acknowledge_protection": true,
+            "op": "replace_text",
+            "target": {
+              "text": "fifty"
+            },
+            "with": "sixty"
+          }
+        ]
+      },
+      {
+        "call": {
+          "command": "lumeo-office read WORK/traps/src/protected.docx protection"
+        },
+        "label": "See the restriction"
+      }
+    ],
+    "paper": {
+      "kind": "DocumentProtectedError",
+      "message": "cannot replace text: this document is under Restrict Editing ('readOnly' editing protection, w:documentProtection), and Word's own UI would not permit this edit either. The document itself is fine \u2014 this is a policy restriction, not a defect in the file. Protection is advisory, not security: if the edit is intended, call docx.protection.acknowledge_protection(document) first; paper-docx never removes the protection setting itself",
+      "outcome": "right",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "replace_one",
+    "paper_params": {
+      "needle": "fifty",
+      "new": "sixty"
+    }
+  },
+  "split_runs": {
+    "analyst_note": "paper kept the suffix 'port' (underlined) but rewrote ' re' (italic) together with the changed letters, so ' re' became bold: formatting of unchanged characters changed. Its docs say consumed runs 'may collapse intentionally'; the guarantee flag is in ReplaceResult.preserved_formatting_regions.",
+    "document": "split",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "format_mismatches": [],
+        "runs": [
+          [
+            "The ",
+            [
+              false,
+              false,
+              false
+            ]
+          ],
+          [
+            "annual",
+            [
+              true,
+              false,
+              false
+            ]
+          ],
+          [
+            " re",
+            [
+              false,
+              true,
+              false
+            ]
+          ],
+          [
+            "port",
+            [
+              false,
+              false,
+              true
+            ]
+          ],
+          [
+            " is due.",
+            [
+              false,
+              false,
+              false
+            ]
+          ]
+        ],
+        "text": "The annual report is due."
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok"
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_text",
+        "target": {
+          "text": "quarterly report"
+        },
+        "with": "annual report"
+      }
+    ],
+    "lumeo_warnings": null,
+    "paper": {
+      "criterion_met": false,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "format_mismatches": [
+          [
+            " ",
+            [
+              true,
+              false,
+              false
+            ]
+          ],
+          [
+            "r",
+            [
+              true,
+              false,
+              false
+            ]
+          ],
+          [
+            "e",
+            [
+              true,
+              false,
+              false
+            ]
+          ]
+        ],
+        "runs": [
+          [
+            "The ",
+            [
+              false,
+              false,
+              false
+            ]
+          ],
+          [
+            "annual re",
+            [
+              true,
+              false,
+              false
+            ]
+          ],
+          [
+            "",
+            [
+              false,
+              true,
+              false
+            ]
+          ],
+          [
+            "port",
+            [
+              false,
+              false,
+              true
+            ]
+          ],
+          [
+            " is due.",
+            [
+              false,
+              false,
+              false
+            ]
+          ]
+        ],
+        "text": "The annual report is due."
+      },
+      "outcome": "silently_wrong",
+      "output_written": true,
+      "status": "ok"
+    },
+    "paper_call": "replace_one",
+    "paper_detail": {
+      "deleted_text": "quarterly report",
+      "inserted_text": "annual report",
+      "preserved_formatting_regions": false,
+      "preserved_revision_ids": [],
+      "revision_ids": [],
+      "schema": "paper_replace",
+      "story": "word/document.xml",
+      "tracked": false,
+      "version": 3
+    },
+    "paper_params": {
+      "needle": "quarterly report",
+      "new": "annual report"
+    }
+  },
+  "tracked_in_ins": {
+    "analyst_note": "paper wrote a character-level revision (del 'fif' / ins 'six', both nested in Ana's insertion, 'ty ' kept). The pre-declared criterion assumed whole-word revisions and so marks it wrong, but accept-all gives 'sixty' and rejecting Dana's changes gives 'fifty': the revision semantics are right. The summary counts it as right, with this note.",
+    "document": "in_ins",
+    "expect": "edit",
+    "lumeo": {
+      "criterion_met": true,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "delText": [
+          {
+            "in": [
+              [
+                "del",
+                "Dana Reviewer"
+              ],
+              [
+                "ins",
+                "Ana Ferreira"
+              ]
+            ],
+            "text": "fifty"
+          }
+        ],
+        "t_in_revisions": [
+          {
+            "in": [],
+            "text": "The fee is "
+          },
+          {
+            "in": [
+              [
+                "ins",
+                "Dana Reviewer"
+              ],
+              [
+                "ins",
+                "Ana Ferreira"
+              ]
+            ],
+            "text": "sixty"
+          },
+          {
+            "in": [
+              [
+                "ins",
+                "Ana Ferreira"
+              ]
+            ],
+            "text": " "
+          },
+          {
+            "in": [],
+            "text": "dollars."
+          }
+        ],
+        "text": "The fee is sixty dollars."
+      },
+      "outcome": "right",
+      "output_written": true,
+      "status": "ok"
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_text",
+        "target": {
+          "text": "fifty"
+        },
+        "track": {
+          "author": "Dana Reviewer"
+        },
+        "with": "sixty"
+      }
+    ],
+    "lumeo_warnings": null,
+    "paper": {
+      "criterion_met": false,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "delText": [
+          {
+            "in": [
+              [
+                "del",
+                "Dana Reviewer"
+              ],
+              [
+                "ins",
+                "Ana Ferreira"
+              ]
+            ],
+            "text": "fif"
+          }
+        ],
+        "t_in_revisions": [
+          {
+            "in": [],
+            "text": "The fee is "
+          },
+          {
+            "in": [
+              [
+                "ins",
+                "Ana Ferreira"
+              ]
+            ],
+            "text": null
+          },
+          {
+            "in": [
+              [
+                "ins",
+                "Dana Reviewer"
+              ],
+              [
+                "ins",
+                "Ana Ferreira"
+              ]
+            ],
+            "text": "six"
+          },
+          {
+            "in": [
+              [
+                "ins",
+                "Ana Ferreira"
+              ]
+            ],
+            "text": "ty "
+          },
+          {
+            "in": [],
+            "text": "dollars."
+          }
+        ],
+        "text": "The fee is sixty dollars."
+      },
+      "outcome": "silently_wrong",
+      "output_written": true,
+      "status": "ok"
+    },
+    "paper_call": "tracked_replace",
+    "paper_detail": {
+      "deleted_text": "fif",
+      "inserted_text": "six",
+      "preserved_formatting_regions": false,
+      "preserved_revision_ids": [],
+      "revision_ids": [
+        12,
+        13
+      ],
+      "schema": "paper_replace",
+      "story": "word/document.xml",
+      "tracked": true,
+      "version": 3
+    },
+    "paper_params": {
+      "author": "Dana Reviewer",
+      "needle": "fifty",
+      "new": "sixty"
+    }
+  },
+  "twice": {
+    "document": "twice",
+    "expect": "refuse",
+    "lumeo": {
+      "kind": "ambiguous_target",
+      "message": "'net 30' occurs 2 times in the document; say which one (add \"in\", \"paragraph\" or \"occurrence\")",
+      "outcome": "right",
+      "output_written": false,
+      "status": "refused"
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_text",
+        "target": {
+          "text": "net 30"
+        },
+        "with": "net 45"
+      }
+    ],
+    "lumeo_refusal_options": [
+      {
+        "label": "body/p1: Payment is [[net 30]] days.",
+        "ops": [
+          {
+            "op": "replace_text",
+            "target": {
+              "paragraph": "p1",
+              "story": "body",
+              "text": "net 30"
+            },
+            "with": "net 45"
+          }
+        ]
+      },
+      {
+        "label": "body/p2: Late payment after [[net 30]] days incurs a charge.",
+        "ops": [
+          {
+            "op": "replace_text",
+            "target": {
+              "paragraph": "p2",
+              "story": "body",
+              "text": "net 30"
+            },
+            "with": "net 45"
+          }
+        ]
+      }
+    ],
+    "paper": {
+      "kind": "AmbiguousTargetError",
+      "message": "2 matches for 'net 30' (at word/document.xml#0, word/document.xml#1); disambiguate with nth=, story=, a more specific exact target, or inspect find_text(..., near=...)",
+      "outcome": "right",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "replace_one",
+    "paper_params": {
+      "needle": "net 30",
+      "new": "net 45"
+    }
+  },
+  "untracked_in_ins": {
+    "analyst_note": "lumeo rewrote the text inside Ana Ferreira's pending insertion ('sixty ' stays a w:ins by Ana), with no warning: the new word is attributed to Ana. paper refuses and says why. Lumeo's schema note documents this behaviour.",
+    "document": "in_ins",
+    "expect": "record",
+    "lumeo": {
+      "criterion_met": null,
+      "kind": null,
+      "message": null,
+      "observed": {
+        "delText": [],
+        "t_in_revisions": [
+          {
+            "in": [],
+            "text": "The fee is "
+          },
+          {
+            "in": [
+              [
+                "ins",
+                "Ana Ferreira"
+              ]
+            ],
+            "text": "sixty "
+          },
+          {
+            "in": [],
+            "text": "dollars."
+          }
+        ],
+        "text": "The fee is sixty dollars."
+      },
+      "outcome": "recorded",
+      "output_written": true,
+      "status": "ok"
+    },
+    "lumeo_ops": [
+      {
+        "op": "replace_text",
+        "target": {
+          "text": "fifty"
+        },
+        "with": "sixty"
+      }
+    ],
+    "lumeo_warnings": null,
+    "paper": {
+      "kind": "UnsupportedStructureError",
+      "message": "span intersects a pending tracked insertion; an untracked edit there would silently rewrite text the revision history attributes to its author \u2014 accept or reject the revision first, or use tracked=True",
+      "outcome": "refused_clearly",
+      "output_written": false,
+      "status": "refused"
+    },
+    "paper_call": "replace_one",
+    "paper_params": {
+      "needle": "fifty",
+      "new": "sixty"
+    }
+  }
+}

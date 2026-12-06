@@ -1,0 +1,7 @@
+{
+  "note": "read controls shows two controls that hold the company name, each bound to its own node of customXml/item2.xml: company-name (/ns0:root/ns0:name) and company-legal-name (/ns0:root/ns0:client/@name). Filling a bound control writes its XML node too.",
+  "ops": [
+    {"op": "fill_control", "tag": "company-name", "value": "Northstar Holdings"},
+    {"op": "fill_control", "tag": "company-legal-name", "value": "Northstar Holdings"}
+  ]
+}

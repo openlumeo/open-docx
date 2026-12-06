@@ -1,0 +1,11 @@
+{
+  "note": "read controls lists the form's controls with their tags and types. The document is restricted to filling in forms; fill_control is a form fill, so the restriction is not in the way and stays as it is.",
+  "ops": [
+    {"op": "fill_control", "tag": "client-text", "value": "Northwind Renewals"},
+    {"op": "fill_control", "tag": "client-placeholder", "value": "Ready for signature"},
+    {"op": "fill_control", "tag": "accept-terms", "value": true},
+    {"op": "fill_control", "tag": "state-choice", "value": "California"},
+    {"op": "fill_control", "tag": "city-combo", "value": "Portland"},
+    {"op": "fill_control", "tag": "sign-date", "value": "2027-02-03"}
+  ]
+}

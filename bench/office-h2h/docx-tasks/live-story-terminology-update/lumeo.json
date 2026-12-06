@@ -1,0 +1,12 @@
+{
+  "ops": [
+    {
+      "op": "replace_text",
+      "target": {
+        "text": "advance payment terms"
+      },
+      "with": "advance settlement terms",
+      "all": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "ops": [
+    {
+      "op": "delete_paragraph",
+      "target": {
+        "text": "The first 60 days are a pilot period",
+        "in": "2. Pilot period"
+      }
+    },
+    {
+      "op": "insert_paragraph",
+      "after": {
+        "text": "Notice: Send renewal notices to the account manager.",
+        "in": "6. Renewal"
+      },
+      "text": "The agreement renews for one year unless either party gives written notice."
+    },
+    {
+      "op": "replace_text",
+      "target": {
+        "text": "30 days",
+        "in": "9. Service changes"
+      },
+      "with": "45 days"
+    }
+  ]
+}

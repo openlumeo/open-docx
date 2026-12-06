@@ -1,0 +1,19 @@
+"""Lumeo Office for Word (open-docx): let agents edit existing .docx files safely.
+
+    import open_docx
+    doc = open_docx.open("report.docx")   # or open_docx.create("memo.docx")
+    doc.outline(budget=2000)
+    receipt = doc.commit(ops, expect=doc.revision)
+    assert doc.verify()["passed"]
+    doc.save()
+
+Every failure raises :class:`Refusal` with ``kind``, ``where_``, ``why``,
+``retryable`` and ``options``. ``FORMATS`` lists the formats this build edits.
+"""
+
+from ._native import FORMATS, Document, __version__, create, open
+from ._refusal import Refusal
+
+FORMATS = tuple(FORMATS)
+
+__all__ = ["Document", "FORMATS", "Refusal", "create", "open", "__version__"]

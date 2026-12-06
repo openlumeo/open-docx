@@ -1,0 +1,10 @@
+{
+  "note": "read tables lists the staffing table as t3, the abbreviated one (its row starts at grid column 2) as t4 and the recurring charges table as t11. Rows and columns are counted on the visual grid, so the cell of t4 is col 2 although it is the first stored cell.",
+  "ops": [
+    {"op": "set_cell", "table": "t3", "row": 2, "col": 3, "text": "Approved"},
+    {"op": "insert_table_row", "table": "t3", "like": 2, "cells": ["Support", "20 hours", "$2,000"]},
+    {"op": "delete_table_row", "table": "t3", "row": 1},
+    {"op": "set_cell", "table": "t4", "row": 1, "col": 2, "text": "Budget approved"},
+    {"op": "replace_text", "target": {"text": "$1,000", "paragraph": "t11/r1/c2"}, "with": "$1,250"}
+  ]
+}

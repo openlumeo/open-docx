@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "args": [
+        "apply",
+        "{input:eval_fixture_04_review_and_hygiene.docx}",
+        "--ops",
+        "[{\"op\":\"insert_from\",\"source\":\"{input:eval_fixture_02_edit_surgery.docx}\",\"range\":{\"from\":{\"text\":\"Supplier appendix\"},\"to\":{\"text\":\"End of supplier appendix\"},\"inclusive\":false},\"after\":{\"text\":\"Supplier schedule follows\"},\"styles\":\"source\",\"acknowledge_protection\":true}]",
+        "--out",
+        "{output}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,835 @@
+{
+  "append-source-letterhead--letterhead-destination.docx": {
+    "file": "tests/corpus/paper-evals/append-source-letterhead--letterhead-destination.docx",
+    "lumeo": {
+      "bytes_changed": 6,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 18,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 6,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 18,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "Renewal"
+  },
+  "append-source-letterhead--letterhead-source.docx": {
+    "file": "tests/corpus/paper-evals/append-source-letterhead--letterhead-source.docx",
+    "lumeo": {
+      "bytes_changed": 7,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 26,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 7,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 26,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "SOURCE"
+  },
+  "atomic-block-track-delete--eval_fixture_02_edit_surgery.docx": {
+    "file": "tests/corpus/paper-evals/atomic-block-track-delete--eval_fixture_02_edit_surgery.docx",
+    "lumeo": {
+      "bytes_changed": 9,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 24,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 9,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 24,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "agreement"
+  },
+  "comment-thread-deletion--eval_fixture_02_edit_surgery.docx": {
+    "file": "tests/corpus/paper-evals/comment-thread-deletion--eval_fixture_02_edit_surgery.docx",
+    "lumeo": {
+      "bytes_changed": 6,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 21,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 6,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 21,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "Renewal"
+  },
+  "comment-thread-lifecycle--eval_fixture_02_edit_surgery.docx": {
+    "file": "tests/corpus/paper-evals/comment-thread-lifecycle--eval_fixture_02_edit_surgery.docx",
+    "lumeo": {
+      "message": "protected_content: the document is restricted to comments: its content cannot be edited. To write the edit anyway and leave the restriction as it is, send the op with \"acknowledge_protection\": true",
+      "status": "refused"
+    },
+    "paper": {
+      "message": "cannot replace text: this document is under Restrict Editing ('comments' editing protection, w:documentProtection), and Word's own UI would not permit this edit either. The document itself is fine \u2014 this is a policy restriction, not a defect in the file. Protection is advisory, not security: if the edit is intended, call docx.protection.acknowledge_protection(document) first; paper-docx never removes the protection setting itself",
+      "status": "refused"
+    },
+    "word": "Renewal"
+  },
+  "compare-redline-algebra--eval_fixture_compare_original.docx": {
+    "file": "tests/corpus/paper-evals/compare-redline-algebra--eval_fixture_compare_original.docx",
+    "lumeo": {
+      "bytes_changed": 8,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 21,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 8,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 21,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "Services"
+  },
+  "compare-redline-algebra--eval_fixture_compare_revised.docx": {
+    "file": "tests/corpus/paper-evals/compare-redline-algebra--eval_fixture_compare_revised.docx",
+    "lumeo": {
+      "bytes_changed": 8,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 21,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 8,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 21,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "Services"
+  },
+  "cross-document-composition--eval_fixture_04_review_and_hygiene.docx": {
+    "file": "tests/corpus/paper-evals/cross-document-composition--eval_fixture_04_review_and_hygiene.docx",
+    "lumeo": {
+      "message": "protected_content: the document enforces tracked changes (Restrict Editing): an edit must be recorded as a revision. Add \"track\": {\"author\": \"Name\", \"date\": \"2026-07-13T09:00:00Z\"} to the op. To write the edit anyway and leave the restriction as it is, send the op with \"acknowledge_protection\": true",
+      "status": "refused"
+    },
+    "paper": {
+      "bytes_changed": 7,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 24,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [
+        "[Content_Types].xml"
+      ],
+      "verbatim_copy": false
+    },
+    "word": "Review"
+  },
+  "data-bound-control-sync--bound-control-source.docx": {
+    "file": "tests/corpus/paper-evals/data-bound-control-sync--bound-control-source.docx",
+    "lumeo": {
+      "bytes_changed": 7,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 20,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 7,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 20,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "Client"
+  },
+  "filtered-revision-resolution--eval_fixture_04_review_and_hygiene.docx": {
+    "file": "tests/corpus/paper-evals/filtered-revision-resolution--eval_fixture_04_review_and_hygiene.docx",
+    "lumeo": {
+      "message": "protected_content: the document enforces tracked changes (Restrict Editing): an edit must be recorded as a revision. Add \"track\": {\"author\": \"Name\", \"date\": \"2026-07-13T09:00:00Z\"} to the op. To write the edit anyway and leave the restriction as it is, send the op with \"acknowledge_protection\": true",
+      "status": "refused"
+    },
+    "paper": {
+      "bytes_changed": 7,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 24,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [
+        "[Content_Types].xml"
+      ],
+      "verbatim_copy": false
+    },
+    "word": "Review"
+  },
+  "footnote-endnote-authoring--eval_fixture_02_edit_surgery.docx": {
+    "file": "tests/corpus/paper-evals/footnote-endnote-authoring--eval_fixture_02_edit_surgery.docx",
+    "lumeo": {
+      "bytes_changed": 9,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 26,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 9,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 26,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "Commercial"
+  },
+  "fragmented-target-replacement--eval_fixture_01_perception_gauntlet.docx": {
+    "file": "tests/corpus/paper-evals/fragmented-target-replacement--eval_fixture_01_perception_gauntlet.docx",
+    "lumeo": {
+      "bytes_changed": 7,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 25,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 7,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 25,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [
+        "[Content_Types].xml",
+        "word/endnotes.xml",
+        "word/footnotes.xml"
+      ],
+      "verbatim_copy": false
+    },
+    "word": "Search"
+  },
+  "hyperlink-lifecycle--eval_fixture_02_edit_surgery.docx": {
+    "file": "tests/corpus/paper-evals/hyperlink-lifecycle--eval_fixture_02_edit_surgery.docx",
+    "lumeo": {
+      "bytes_changed": 7,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 17,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 7,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 17,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "Staff"
+  },
+  "isolated-picture-replacement--eval_fixture_02_edit_surgery.docx": {
+    "file": "tests/corpus/paper-evals/isolated-picture-replacement--eval_fixture_02_edit_surgery.docx",
+    "lumeo": {
+      "bytes_changed": 9,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 24,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 9,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 24,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "agreement"
+  },
+  "multi-edit-contract-amendment--services-agreement.docx": {
+    "file": "tests/corpus/paper-evals/multi-edit-contract-amendment--services-agreement.docx",
+    "lumeo": {
+      "bytes_changed": 7,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 17,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 7,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 17,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "Pilot"
+  },
+  "normalized-context-targeting--eval_fixture_01_perception_gauntlet.docx": {
+    "file": "tests/corpus/paper-evals/normalized-context-targeting--eval_fixture_01_perception_gauntlet.docx",
+    "lumeo": {
+      "bytes_changed": 8,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 17,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 8,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 17,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "register"
+  },
+  "numbering-restart--eval_fixture_03_structured_surfaces.docx": {
+    "file": "tests/corpus/paper-evals/numbering-restart--eval_fixture_03_structured_surfaces.docx",
+    "lumeo": {
+      "bytes_changed": 8,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 17,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 8,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 17,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "Supplier"
+  },
+  "review-decisions-with-dependent-content--review-decisions.docx": {
+    "file": "tests/corpus/paper-evals/review-decisions-with-dependent-content--review-decisions.docx",
+    "lumeo": {
+      "bytes_changed": 8,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 22,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 8,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 22,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "Services"
+  },
+  "rich-block-insertion--eval_fixture_03_structured_surfaces.docx": {
+    "file": "tests/corpus/paper-evals/rich-block-insertion--eval_fixture_03_structured_surfaces.docx",
+    "lumeo": {
+      "bytes_changed": 9,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 17,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 9,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 17,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "Quarterly"
+  },
+  "same-author-tracked-layering--eval_fixture_02_edit_surgery.docx": {
+    "file": "tests/corpus/paper-evals/same-author-tracked-layering--eval_fixture_02_edit_surgery.docx",
+    "lumeo": {
+      "bytes_changed": 9,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 24,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 9,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 24,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "agreement"
+  },
+  "tracked-terminology-update--portal-agreement.docx": {
+    "file": "tests/corpus/paper-evals/tracked-terminology-update--portal-agreement.docx",
+    "lumeo": {
+      "bytes_changed": 7,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 18,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 7,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 18,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "access"
+  },
+  "typed-content-control-fill--eval_fixture_03_structured_surfaces.docx": {
+    "file": "tests/corpus/paper-evals/typed-content-control-fill--eval_fixture_03_structured_surfaces.docx",
+    "lumeo": {
+      "message": "protected_content: the document is restricted to filling in forms: only form fields and content controls can be changed. To write the edit anyway and leave the restriction as it is, send the op with \"acknowledge_protection\": true",
+      "status": "refused"
+    },
+    "paper": {
+      "message": "cannot replace text: this document is under Restrict Editing ('forms' editing protection, w:documentProtection), and Word's own UI would not permit this edit either. The document itself is fine \u2014 this is a policy restriction, not a defect in the file. Protection is advisory, not security: if the edit is intended, call docx.protection.acknowledge_protection(document) first; paper-docx never removes the protection setting itself",
+      "status": "refused"
+    },
+    "word": "onboarding"
+  },
+  "visual-grid-table-surgery--eval_fixture_03_structured_surfaces.docx": {
+    "file": "tests/corpus/paper-evals/visual-grid-table-surgery--eval_fixture_03_structured_surfaces.docx",
+    "lumeo": {
+      "bytes_changed": 10,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 21,
+      "status": "ok"
+    },
+    "paper": {
+      "bytes_changed": 10,
+      "edit_present": true,
+      "message": null,
+      "only_document_xml_changed": true,
+      "parts_added": [],
+      "parts_changed": [
+        "word/document.xml"
+      ],
+      "parts_removed": [],
+      "parts_total_in": 21,
+      "status": "ok"
+    },
+    "paper_patch_save": {
+      "added_parts": [],
+      "changed_parts": [
+        "word/document.xml"
+      ],
+      "removed_parts": [],
+      "restored_parts": [],
+      "verbatim_copy": false
+    },
+    "word": "onboarding"
+  }
+}

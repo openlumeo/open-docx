@@ -1,0 +1,986 @@
+{
+  "image": "lumeo-lo-writer:1",
+  "libreoffice": "LibreOffice 25.2.3.2 520(Build:2)",
+  "perf": {
+    "comments.add_comment.lumeo.docx": {
+      "chars": 191969,
+      "doc": "comments",
+      "lib": "lumeo",
+      "observed": {},
+      "op": "add_comment",
+      "opens": true,
+      "shows_edit": true
+    },
+    "comments.add_comment.paper.docx": {
+      "chars": 191969,
+      "doc": "comments",
+      "lib": "paper",
+      "observed": {},
+      "op": "add_comment",
+      "opens": true,
+      "shows_edit": true
+    },
+    "comments.insert_after.lumeo.docx": {
+      "chars": 192007,
+      "doc": "comments",
+      "lib": "lumeo",
+      "observed": {
+        "next_line": "Inserted paragraph for the benchmark."
+      },
+      "op": "insert_after",
+      "opens": true,
+      "shows_edit": true
+    },
+    "comments.insert_after.paper.docx": {
+      "chars": 192007,
+      "doc": "comments",
+      "lib": "paper",
+      "observed": {
+        "next_line": "Inserted paragraph for the benchmark."
+      },
+      "op": "insert_after",
+      "opens": true,
+      "shows_edit": true
+    },
+    "comments.replace_all.lumeo.docx": {
+      "chars": 192781,
+      "doc": "comments",
+      "lib": "lumeo",
+      "observed": {
+        "before": 203,
+        "left": 0,
+        "new": 203
+      },
+      "op": "replace_all",
+      "opens": true,
+      "shows_edit": true
+    },
+    "comments.replace_all.paper.docx": {
+      "chars": 192781,
+      "doc": "comments",
+      "lib": "paper",
+      "observed": {
+        "before": 203,
+        "left": 0,
+        "new": 203
+      },
+      "op": "replace_all",
+      "opens": true,
+      "shows_edit": true
+    },
+    "comments.replace_one.lumeo.docx": {
+      "chars": 191967,
+      "doc": "comments",
+      "lib": "lumeo",
+      "observed": {},
+      "op": "replace_one",
+      "opens": true,
+      "shows_edit": true
+    },
+    "comments.replace_one.paper.docx": {
+      "chars": 191967,
+      "doc": "comments",
+      "lib": "paper",
+      "observed": {},
+      "op": "replace_one",
+      "opens": true,
+      "shows_edit": true
+    },
+    "comments.tracked_replace.lumeo.docx": {
+      "chars": 191976,
+      "doc": "comments",
+      "lib": "lumeo",
+      "observed": {
+        "dana_revisions": [
+          [
+            "del",
+            "<w:r><w:rPr></w:rPr><w:delText>Halvorsen</w:delText></w:r>"
+          ],
+          [
+            "ins",
+            "<w:r><w:rPr></w:rPr><w:t>Marlowe</w:t></w:r>"
+          ]
+        ]
+      },
+      "op": "tracked_replace",
+      "opens": true,
+      "shows_edit": true
+    },
+    "comments.tracked_replace.paper.docx": {
+      "chars": 191976,
+      "doc": "comments",
+      "lib": "paper",
+      "observed": {
+        "dana_revisions": [
+          [
+            "del",
+            "<w:r><w:rPr></w:rPr><w:delText>Halvorsen</w:delText></w:r>"
+          ],
+          [
+            "ins",
+            "<w:r><w:rPr></w:rPr><w:t>Marlowe</w:t></w:r>"
+          ]
+        ]
+      },
+      "op": "tracked_replace",
+      "opens": true,
+      "shows_edit": true
+    },
+    "control:comments.docx": {
+      "chars": 191969,
+      "opens": true
+    },
+    "control:paras.docx": {
+      "chars": 378531,
+      "opens": true
+    },
+    "control:revisions.docx": {
+      "chars": 206351,
+      "opens": true
+    },
+    "control:tables.docx": {
+      "chars": 313473,
+      "opens": true
+    },
+    "paras.add_comment.lumeo.docx": {
+      "chars": 378531,
+      "doc": "paras",
+      "lib": "lumeo",
+      "observed": {},
+      "op": "add_comment",
+      "opens": true,
+      "shows_edit": true
+    },
+    "paras.add_comment.paper.docx": {
+      "chars": 378531,
+      "doc": "paras",
+      "lib": "paper",
+      "observed": {},
+      "op": "add_comment",
+      "opens": true,
+      "shows_edit": true
+    },
+    "paras.insert_after.lumeo.docx": {
+      "chars": 378569,
+      "doc": "paras",
+      "lib": "lumeo",
+      "observed": {
+        "next_line": "Inserted paragraph for the benchmark."
+      },
+      "op": "insert_after",
+      "opens": true,
+      "shows_edit": true
+    },
+    "paras.insert_after.paper.docx": {
+      "chars": 378569,
+      "doc": "paras",
+      "lib": "paper",
+      "observed": {
+        "next_line": "Inserted paragraph for the benchmark."
+      },
+      "op": "insert_after",
+      "opens": true,
+      "shows_edit": true
+    },
+    "paras.replace_all.lumeo.docx": {
+      "chars": 379643,
+      "doc": "paras",
+      "lib": "lumeo",
+      "observed": {
+        "before": 278,
+        "left": 0,
+        "new": 278
+      },
+      "op": "replace_all",
+      "opens": true,
+      "shows_edit": true
+    },
+    "paras.replace_all.paper.docx": {
+      "chars": 379643,
+      "doc": "paras",
+      "lib": "paper",
+      "observed": {
+        "before": 278,
+        "left": 0,
+        "new": 278
+      },
+      "op": "replace_all",
+      "opens": true,
+      "shows_edit": true
+    },
+    "paras.replace_one.lumeo.docx": {
+      "chars": 378529,
+      "doc": "paras",
+      "lib": "lumeo",
+      "observed": {},
+      "op": "replace_one",
+      "opens": true,
+      "shows_edit": true
+    },
+    "paras.replace_one.paper.docx": {
+      "chars": 378529,
+      "doc": "paras",
+      "lib": "paper",
+      "observed": {},
+      "op": "replace_one",
+      "opens": true,
+      "shows_edit": true
+    },
+    "paras.tracked_replace.lumeo.docx": {
+      "chars": 378538,
+      "doc": "paras",
+      "lib": "lumeo",
+      "observed": {
+        "dana_revisions": [
+          [
+            "del",
+            "<w:r><w:rPr></w:rPr><w:delText>Halvorsen</w:delText></w:r>"
+          ],
+          [
+            "ins",
+            "<w:r><w:rPr></w:rPr><w:t>Marlowe</w:t></w:r>"
+          ]
+        ]
+      },
+      "op": "tracked_replace",
+      "opens": true,
+      "shows_edit": true
+    },
+    "paras.tracked_replace.paper.docx": {
+      "chars": 378538,
+      "doc": "paras",
+      "lib": "paper",
+      "observed": {
+        "dana_revisions": [
+          [
+            "del",
+            "<w:r><w:rPr></w:rPr><w:delText>Halvorsen</w:delText></w:r>"
+          ],
+          [
+            "ins",
+            "<w:r><w:rPr></w:rPr><w:t>Marlowe</w:t></w:r>"
+          ]
+        ]
+      },
+      "op": "tracked_replace",
+      "opens": true,
+      "shows_edit": true
+    },
+    "revisions.accept_author.lumeo.docx": {
+      "chars": 195821,
+      "doc": "revisions",
+      "lib": "lumeo",
+      "observed": {
+        "authors_left": [
+          "Ana Ferreira",
+          "Chidi Okafor"
+        ]
+      },
+      "op": "accept_author",
+      "opens": true,
+      "shows_edit": true
+    },
+    "revisions.accept_author.paper.docx": {
+      "chars": 195821,
+      "doc": "revisions",
+      "lib": "paper",
+      "observed": {
+        "authors_left": [
+          "Ana Ferreira",
+          "Chidi Okafor"
+        ]
+      },
+      "op": "accept_author",
+      "opens": true,
+      "shows_edit": true
+    },
+    "revisions.add_comment.lumeo.docx": {
+      "chars": 206351,
+      "doc": "revisions",
+      "lib": "lumeo",
+      "observed": {},
+      "op": "add_comment",
+      "opens": true,
+      "shows_edit": true
+    },
+    "revisions.add_comment.paper.docx": {
+      "chars": 206351,
+      "doc": "revisions",
+      "lib": "paper",
+      "observed": {},
+      "op": "add_comment",
+      "opens": true,
+      "shows_edit": true
+    },
+    "revisions.insert_after.lumeo.docx": {
+      "chars": 206389,
+      "doc": "revisions",
+      "lib": "lumeo",
+      "observed": {
+        "next_line": "Inserted paragraph for the benchmark."
+      },
+      "op": "insert_after",
+      "opens": true,
+      "shows_edit": true
+    },
+    "revisions.insert_after.paper.docx": {
+      "chars": 206389,
+      "doc": "revisions",
+      "lib": "paper",
+      "observed": {
+        "next_line": "Inserted paragraph for the benchmark."
+      },
+      "op": "insert_after",
+      "opens": true,
+      "shows_edit": true
+    },
+    "revisions.replace_all.lumeo.docx": {
+      "chars": 206963,
+      "doc": "revisions",
+      "lib": "lumeo",
+      "observed": {
+        "before": 153,
+        "left": 0,
+        "new": 153
+      },
+      "op": "replace_all",
+      "opens": true,
+      "shows_edit": true
+    },
+    "revisions.replace_all.paper.docx": {
+      "chars": 206963,
+      "doc": "revisions",
+      "lib": "paper",
+      "observed": {
+        "before": 153,
+        "left": 0,
+        "new": 153
+      },
+      "op": "replace_all",
+      "opens": true,
+      "shows_edit": true
+    },
+    "revisions.replace_one.lumeo.docx": {
+      "chars": 206349,
+      "doc": "revisions",
+      "lib": "lumeo",
+      "observed": {},
+      "op": "replace_one",
+      "opens": true,
+      "shows_edit": true
+    },
+    "revisions.replace_one.paper.docx": {
+      "chars": 206349,
+      "doc": "revisions",
+      "lib": "paper",
+      "observed": {},
+      "op": "replace_one",
+      "opens": true,
+      "shows_edit": true
+    },
+    "revisions.tracked_replace.lumeo.docx": {
+      "chars": 206358,
+      "doc": "revisions",
+      "lib": "lumeo",
+      "observed": {
+        "dana_revisions": [
+          [
+            "del",
+            "<w:r><w:rPr></w:rPr><w:delText>Halvorsen</w:delText></w:r>"
+          ],
+          [
+            "ins",
+            "<w:r><w:rPr></w:rPr><w:t>Marlowe</w:t></w:r>"
+          ]
+        ]
+      },
+      "op": "tracked_replace",
+      "opens": true,
+      "shows_edit": true
+    },
+    "revisions.tracked_replace.paper.docx": {
+      "chars": 206358,
+      "doc": "revisions",
+      "lib": "paper",
+      "observed": {
+        "dana_revisions": [
+          [
+            "del",
+            "<w:r><w:rPr></w:rPr><w:delText>Halvorsen</w:delText></w:r>"
+          ],
+          [
+            "ins",
+            "<w:r><w:rPr></w:rPr><w:t>Marlowe</w:t></w:r>"
+          ]
+        ]
+      },
+      "op": "tracked_replace",
+      "opens": true,
+      "shows_edit": true
+    },
+    "tables.add_comment.lumeo.docx": {
+      "chars": 313473,
+      "doc": "tables",
+      "lib": "lumeo",
+      "observed": {},
+      "op": "add_comment",
+      "opens": true,
+      "shows_edit": true
+    },
+    "tables.add_comment.paper.docx": {
+      "chars": 313473,
+      "doc": "tables",
+      "lib": "paper",
+      "observed": {},
+      "op": "add_comment",
+      "opens": true,
+      "shows_edit": true
+    },
+    "tables.fill_cell.lumeo.docx": {
+      "chars": 313472,
+      "doc": "tables",
+      "lib": "lumeo",
+      "observed": {},
+      "op": "fill_cell",
+      "opens": true,
+      "shows_edit": true
+    },
+    "tables.fill_cell.paper.docx": {
+      "chars": 313472,
+      "doc": "tables",
+      "lib": "paper",
+      "observed": {},
+      "op": "fill_cell",
+      "opens": true,
+      "shows_edit": true
+    },
+    "tables.insert_after.lumeo.docx": {
+      "chars": 313511,
+      "doc": "tables",
+      "lib": "lumeo",
+      "observed": {
+        "next_line": "Inserted paragraph for the benchmark."
+      },
+      "op": "insert_after",
+      "opens": true,
+      "shows_edit": true
+    },
+    "tables.insert_after.paper.docx": {
+      "chars": 313511,
+      "doc": "tables",
+      "lib": "paper",
+      "observed": {
+        "next_line": "Inserted paragraph for the benchmark."
+      },
+      "op": "insert_after",
+      "opens": true,
+      "shows_edit": true
+    },
+    "tables.replace_all.lumeo.docx": {
+      "chars": 314273,
+      "doc": "tables",
+      "lib": "lumeo",
+      "observed": {
+        "before": 200,
+        "left": 0,
+        "new": 200
+      },
+      "op": "replace_all",
+      "opens": true,
+      "shows_edit": true
+    },
+    "tables.replace_all.paper.docx": {
+      "chars": 314273,
+      "doc": "tables",
+      "lib": "paper",
+      "observed": {
+        "before": 200,
+        "left": 0,
+        "new": 200
+      },
+      "op": "replace_all",
+      "opens": true,
+      "shows_edit": true
+    },
+    "tables.replace_one.lumeo.docx": {
+      "chars": 313471,
+      "doc": "tables",
+      "lib": "lumeo",
+      "observed": {},
+      "op": "replace_one",
+      "opens": true,
+      "shows_edit": true
+    },
+    "tables.replace_one.paper.docx": {
+      "chars": 313471,
+      "doc": "tables",
+      "lib": "paper",
+      "observed": {},
+      "op": "replace_one",
+      "opens": true,
+      "shows_edit": true
+    },
+    "tables.tracked_replace.lumeo.docx": {
+      "chars": 313480,
+      "doc": "tables",
+      "lib": "lumeo",
+      "observed": {
+        "dana_revisions": [
+          [
+            "del",
+            "<w:r><w:rPr></w:rPr><w:delText>Halvorsen</w:delText></w:r>"
+          ],
+          [
+            "ins",
+            "<w:r><w:rPr></w:rPr><w:t>Marlowe</w:t></w:r>"
+          ]
+        ]
+      },
+      "op": "tracked_replace",
+      "opens": true,
+      "shows_edit": true
+    },
+    "tables.tracked_replace.paper.docx": {
+      "chars": 313480,
+      "doc": "tables",
+      "lib": "paper",
+      "observed": {
+        "dana_revisions": [
+          [
+            "del",
+            "<w:r><w:rPr></w:rPr><w:delText>Halvorsen</w:delText></w:r>"
+          ],
+          [
+            "ins",
+            "<w:r><w:rPr></w:rPr><w:t>Marlowe</w:t></w:r>"
+          ]
+        ]
+      },
+      "op": "tracked_replace",
+      "opens": true,
+      "shows_edit": true
+    }
+  },
+  "perf_convert": {
+    "docx_log": "Writer document -> /w/lodocx/revisions.tracked_replace.lumeo.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/revisions.tracked_replace.paper.docx as a Writer document -> /w/lodocx/revisions.tracked_replace.paper.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.add_comment.lumeo.docx as a Writer document -> /w/lodocx/tables.add_comment.lumeo.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.add_comment.paper.docx as a Writer document -> /w/lodocx/tables.add_comment.paper.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.docx as a Writer document -> /w/lodocx/tables.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.fill_cell.lumeo.docx as a Writer document -> /w/lodocx/tables.fill_cell.lumeo.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.fill_cell.paper.docx as a Writer document -> /w/lodocx/tables.fill_cell.paper.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.insert_after.lumeo.docx as a Writer document -> /w/lodocx/tables.insert_after.lumeo.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.insert_after.paper.docx as a Writer document -> /w/lodocx/tables.insert_after.paper.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.replace_all.lumeo.docx as a Writer document -> /w/lodocx/tables.replace_all.lumeo.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.replace_all.paper.docx as a Writer document -> /w/lodocx/tables.replace_all.paper.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.replace_one.lumeo.docx as a Writer document -> /w/lodocx/tables.replace_one.lumeo.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.replace_one.paper.docx as a Writer document -> /w/lodocx/tables.replace_one.paper.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.tracked_replace.lumeo.docx as a Writer document -> /w/lodocx/tables.tracked_replace.lumeo.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.tracked_replace.paper.docx as a Writer document -> /w/lodocx/tables.tracked_replace.paper.docx using filter : MS Word 2007 XML\n",
+    "exit": 0,
+    "stderr": "",
+    "txt_log": "umeo.docx as a Writer document -> /w/txt/revisions.tracked_replace.lumeo.txt using filter : Text (encoded):UTF8\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/revisions.tracked_replace.paper.docx as a Writer document -> /w/txt/revisions.tracked_replace.paper.txt using filter : Text (encoded):UTF8\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.add_comment.lumeo.docx as a Writer document -> /w/txt/tables.add_comment.lumeo.txt using filter : Text (encoded):UTF8\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.add_comment.paper.docx as a Writer document -> /w/txt/tables.add_comment.paper.txt using filter : Text (encoded):UTF8\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.docx as a Writer document -> /w/txt/tables.txt using filter : Text (encoded):UTF8\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.fill_cell.lumeo.docx as a Writer document -> /w/txt/tables.fill_cell.lumeo.txt using filter : Text (encoded):UTF8\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.fill_cell.paper.docx as a Writer document -> /w/txt/tables.fill_cell.paper.txt using filter : Text (encoded):UTF8\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.insert_after.lumeo.docx as a Writer document -> /w/txt/tables.insert_after.lumeo.txt using filter : Text (encoded):UTF8\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.insert_after.paper.docx as a Writer document -> /w/txt/tables.insert_after.paper.txt using filter : Text (encoded):UTF8\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.replace_all.lumeo.docx as a Writer document -> /w/txt/tables.replace_all.lumeo.txt using filter : Text (encoded):UTF8\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.replace_all.paper.docx as a Writer document -> /w/txt/tables.replace_all.paper.txt using filter : Text (encoded):UTF8\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.replace_one.lumeo.docx as a Writer document -> /w/txt/tables.replace_one.lumeo.txt using filter : Text (encoded):UTF8\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.replace_one.paper.docx as a Writer document -> /w/txt/tables.replace_one.paper.txt using filter : Text (encoded):UTF8\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.tracked_replace.lumeo.docx as a Writer document -> /w/txt/tables.tracked_replace.lumeo.txt using filter : Text (encoded):UTF8\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tables.tracked_replace.paper.docx as a Writer document -> /w/txt/tables.tracked_replace.paper.txt using filter : Text (encoded):UTF8\n"
+  },
+  "preserve": {
+    "append-source-letterhead--letterhead-destination.lumeo.docx": {
+      "chars": 36,
+      "file": "append-source-letterhead--letterhead-destination",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Renewal"
+    },
+    "append-source-letterhead--letterhead-destination.paper.docx": {
+      "chars": 36,
+      "file": "append-source-letterhead--letterhead-destination",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Renewal"
+    },
+    "append-source-letterhead--letterhead-source.lumeo.docx": {
+      "chars": 258,
+      "file": "append-source-letterhead--letterhead-source",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "SOURCE"
+    },
+    "append-source-letterhead--letterhead-source.paper.docx": {
+      "chars": 258,
+      "file": "append-source-letterhead--letterhead-source",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "SOURCE"
+    },
+    "atomic-block-track-delete--eval_fixture_02_edit_surgery.lumeo.docx": {
+      "chars": 2205,
+      "file": "atomic-block-track-delete--eval_fixture_02_edit_surgery",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "agreement"
+    },
+    "atomic-block-track-delete--eval_fixture_02_edit_surgery.paper.docx": {
+      "chars": 2205,
+      "file": "atomic-block-track-delete--eval_fixture_02_edit_surgery",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "agreement"
+    },
+    "comment-thread-deletion--eval_fixture_02_edit_surgery.lumeo.docx": {
+      "chars": 90,
+      "file": "comment-thread-deletion--eval_fixture_02_edit_surgery",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Renewal"
+    },
+    "comment-thread-deletion--eval_fixture_02_edit_surgery.paper.docx": {
+      "chars": 90,
+      "file": "comment-thread-deletion--eval_fixture_02_edit_surgery",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Renewal"
+    },
+    "compare-redline-algebra--eval_fixture_compare_original.lumeo.docx": {
+      "chars": 501,
+      "file": "compare-redline-algebra--eval_fixture_compare_original",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Services"
+    },
+    "compare-redline-algebra--eval_fixture_compare_original.paper.docx": {
+      "chars": 501,
+      "file": "compare-redline-algebra--eval_fixture_compare_original",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Services"
+    },
+    "compare-redline-algebra--eval_fixture_compare_revised.lumeo.docx": {
+      "chars": 525,
+      "file": "compare-redline-algebra--eval_fixture_compare_revised",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Services"
+    },
+    "compare-redline-algebra--eval_fixture_compare_revised.paper.docx": {
+      "chars": 525,
+      "file": "compare-redline-algebra--eval_fixture_compare_revised",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Services"
+    },
+    "control:append-source-letterhead--letterhead-destination.docx": {
+      "chars": 36,
+      "opens": true
+    },
+    "control:append-source-letterhead--letterhead-source.docx": {
+      "chars": 257,
+      "opens": true
+    },
+    "control:atomic-block-track-delete--eval_fixture_02_edit_surgery.docx": {
+      "chars": 2207,
+      "opens": true
+    },
+    "control:comment-thread-deletion--eval_fixture_02_edit_surgery.docx": {
+      "chars": 90,
+      "opens": true
+    },
+    "control:comment-thread-lifecycle--eval_fixture_02_edit_surgery.docx": {
+      "chars": 118,
+      "opens": true
+    },
+    "control:compare-redline-algebra--eval_fixture_compare_original.docx": {
+      "chars": 502,
+      "opens": true
+    },
+    "control:compare-redline-algebra--eval_fixture_compare_revised.docx": {
+      "chars": 526,
+      "opens": true
+    },
+    "control:cross-document-composition--eval_fixture_04_review_and_hygiene.docx": {
+      "chars": 0,
+      "opens": false
+    },
+    "control:data-bound-control-sync--bound-control-source.docx": {
+      "chars": 52,
+      "opens": true
+    },
+    "control:filtered-revision-resolution--eval_fixture_04_review_and_hygiene.docx": {
+      "chars": 0,
+      "opens": false
+    },
+    "control:footnote-endnote-authoring--eval_fixture_02_edit_surgery.docx": {
+      "chars": 2248,
+      "opens": true
+    },
+    "control:fragmented-target-replacement--eval_fixture_01_perception_gauntlet.docx": {
+      "chars": 1257,
+      "opens": true
+    },
+    "control:hyperlink-lifecycle--eval_fixture_02_edit_surgery.docx": {
+      "chars": 158,
+      "opens": true
+    },
+    "control:isolated-picture-replacement--eval_fixture_02_edit_surgery.docx": {
+      "chars": 2233,
+      "opens": true
+    },
+    "control:multi-edit-contract-amendment--services-agreement.docx": {
+      "chars": 19593,
+      "opens": true
+    },
+    "control:normalized-context-targeting--eval_fixture_01_perception_gauntlet.docx": {
+      "chars": 246,
+      "opens": true
+    },
+    "control:numbering-restart--eval_fixture_03_structured_surfaces.docx": {
+      "chars": 193,
+      "opens": true
+    },
+    "control:review-decisions-with-dependent-content--review-decisions.docx": {
+      "chars": 303,
+      "opens": true
+    },
+    "control:rich-block-insertion--eval_fixture_03_structured_surfaces.docx": {
+      "chars": 142,
+      "opens": true
+    },
+    "control:same-author-tracked-layering--eval_fixture_02_edit_surgery.docx": {
+      "chars": 2207,
+      "opens": true
+    },
+    "control:tracked-terminology-update--portal-agreement.docx": {
+      "chars": 436,
+      "opens": true
+    },
+    "control:typed-content-control-fill--eval_fixture_03_structured_surfaces.docx": {
+      "chars": 1725,
+      "opens": true
+    },
+    "control:visual-grid-table-surgery--eval_fixture_03_structured_surfaces.docx": {
+      "chars": 0,
+      "opens": false
+    },
+    "cross-document-composition--eval_fixture_04_review_and_hygiene.paper.docx": {
+      "chars": 0,
+      "file": "cross-document-composition--eval_fixture_04_review_and_hygiene",
+      "lib": "paper",
+      "opens": false,
+      "word": "Review"
+    },
+    "data-bound-control-sync--bound-control-source.lumeo.docx": {
+      "chars": 53,
+      "file": "data-bound-control-sync--bound-control-source",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Client"
+    },
+    "data-bound-control-sync--bound-control-source.paper.docx": {
+      "chars": 53,
+      "file": "data-bound-control-sync--bound-control-source",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Client"
+    },
+    "filtered-revision-resolution--eval_fixture_04_review_and_hygiene.paper.docx": {
+      "chars": 0,
+      "file": "filtered-revision-resolution--eval_fixture_04_review_and_hygiene",
+      "lib": "paper",
+      "opens": false,
+      "word": "Review"
+    },
+    "footnote-endnote-authoring--eval_fixture_02_edit_surgery.lumeo.docx": {
+      "chars": 2245,
+      "file": "footnote-endnote-authoring--eval_fixture_02_edit_surgery",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Commercial"
+    },
+    "footnote-endnote-authoring--eval_fixture_02_edit_surgery.paper.docx": {
+      "chars": 2245,
+      "file": "footnote-endnote-authoring--eval_fixture_02_edit_surgery",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Commercial"
+    },
+    "fragmented-target-replacement--eval_fixture_01_perception_gauntlet.lumeo.docx": {
+      "chars": 1258,
+      "file": "fragmented-target-replacement--eval_fixture_01_perception_gauntlet",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Search"
+    },
+    "fragmented-target-replacement--eval_fixture_01_perception_gauntlet.paper.docx": {
+      "chars": 1258,
+      "file": "fragmented-target-replacement--eval_fixture_01_perception_gauntlet",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Search"
+    },
+    "hyperlink-lifecycle--eval_fixture_02_edit_surgery.lumeo.docx": {
+      "chars": 160,
+      "file": "hyperlink-lifecycle--eval_fixture_02_edit_surgery",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Staff"
+    },
+    "hyperlink-lifecycle--eval_fixture_02_edit_surgery.paper.docx": {
+      "chars": 160,
+      "file": "hyperlink-lifecycle--eval_fixture_02_edit_surgery",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Staff"
+    },
+    "isolated-picture-replacement--eval_fixture_02_edit_surgery.lumeo.docx": {
+      "chars": 2231,
+      "file": "isolated-picture-replacement--eval_fixture_02_edit_surgery",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "agreement"
+    },
+    "isolated-picture-replacement--eval_fixture_02_edit_surgery.paper.docx": {
+      "chars": 2231,
+      "file": "isolated-picture-replacement--eval_fixture_02_edit_surgery",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "agreement"
+    },
+    "multi-edit-contract-amendment--services-agreement.lumeo.docx": {
+      "chars": 19595,
+      "file": "multi-edit-contract-amendment--services-agreement",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Pilot"
+    },
+    "multi-edit-contract-amendment--services-agreement.paper.docx": {
+      "chars": 19595,
+      "file": "multi-edit-contract-amendment--services-agreement",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Pilot"
+    },
+    "normalized-context-targeting--eval_fixture_01_perception_gauntlet.lumeo.docx": {
+      "chars": 245,
+      "file": "normalized-context-targeting--eval_fixture_01_perception_gauntlet",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "register"
+    },
+    "normalized-context-targeting--eval_fixture_01_perception_gauntlet.paper.docx": {
+      "chars": 245,
+      "file": "normalized-context-targeting--eval_fixture_01_perception_gauntlet",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "register"
+    },
+    "numbering-restart--eval_fixture_03_structured_surfaces.lumeo.docx": {
+      "chars": 192,
+      "file": "numbering-restart--eval_fixture_03_structured_surfaces",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Supplier"
+    },
+    "numbering-restart--eval_fixture_03_structured_surfaces.paper.docx": {
+      "chars": 192,
+      "file": "numbering-restart--eval_fixture_03_structured_surfaces",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Supplier"
+    },
+    "review-decisions-with-dependent-content--review-decisions.lumeo.docx": {
+      "chars": 302,
+      "file": "review-decisions-with-dependent-content--review-decisions",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Services"
+    },
+    "review-decisions-with-dependent-content--review-decisions.paper.docx": {
+      "chars": 302,
+      "file": "review-decisions-with-dependent-content--review-decisions",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Services"
+    },
+    "rich-block-insertion--eval_fixture_03_structured_surfaces.lumeo.docx": {
+      "chars": 140,
+      "file": "rich-block-insertion--eval_fixture_03_structured_surfaces",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Quarterly"
+    },
+    "rich-block-insertion--eval_fixture_03_structured_surfaces.paper.docx": {
+      "chars": 140,
+      "file": "rich-block-insertion--eval_fixture_03_structured_surfaces",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "Quarterly"
+    },
+    "same-author-tracked-layering--eval_fixture_02_edit_surgery.lumeo.docx": {
+      "chars": 2205,
+      "file": "same-author-tracked-layering--eval_fixture_02_edit_surgery",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "agreement"
+    },
+    "same-author-tracked-layering--eval_fixture_02_edit_surgery.paper.docx": {
+      "chars": 2205,
+      "file": "same-author-tracked-layering--eval_fixture_02_edit_surgery",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "agreement"
+    },
+    "tracked-terminology-update--portal-agreement.lumeo.docx": {
+      "chars": 437,
+      "file": "tracked-terminology-update--portal-agreement",
+      "lib": "lumeo",
+      "opens": true,
+      "shows_edit": true,
+      "word": "access"
+    },
+    "tracked-terminology-update--portal-agreement.paper.docx": {
+      "chars": 437,
+      "file": "tracked-terminology-update--portal-agreement",
+      "lib": "paper",
+      "opens": true,
+      "shows_edit": true,
+      "word": "access"
+    },
+    "visual-grid-table-surgery--eval_fixture_03_structured_surfaces.lumeo.docx": {
+      "chars": 0,
+      "file": "visual-grid-table-surgery--eval_fixture_03_structured_surfaces",
+      "lib": "lumeo",
+      "opens": false,
+      "word": "onboarding"
+    },
+    "visual-grid-table-surgery--eval_fixture_03_structured_surfaces.paper.docx": {
+      "chars": 0,
+      "file": "visual-grid-table-surgery--eval_fixture_03_structured_surfaces",
+      "lib": "paper",
+      "opens": false,
+      "word": "onboarding"
+    }
+  },
+  "preserve_convert": {
+    "docx_log": "convert /w/in/rich-block-insertion--eval_fixture_03_structured_surfaces.paper.docx as a Writer document -> /w/lodocx/rich-block-insertion--eval_fixture_03_structured_surfaces.paper.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/same-author-tracked-layering--eval_fixture_02_edit_surgery.docx as a Writer document -> /w/lodocx/same-author-tracked-layering--eval_fixture_02_edit_surgery.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/same-author-tracked-layering--eval_fixture_02_edit_surgery.lumeo.docx as a Writer document -> /w/lodocx/same-author-tracked-layering--eval_fixture_02_edit_surgery.lumeo.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/same-author-tracked-layering--eval_fixture_02_edit_surgery.paper.docx as a Writer document -> /w/lodocx/same-author-tracked-layering--eval_fixture_02_edit_surgery.paper.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tracked-terminology-update--portal-agreement.docx as a Writer document -> /w/lodocx/tracked-terminology-update--portal-agreement.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tracked-terminology-update--portal-agreement.lumeo.docx as a Writer document -> /w/lodocx/tracked-terminology-update--portal-agreement.lumeo.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/tracked-terminology-update--portal-agreement.paper.docx as a Writer document -> /w/lodocx/tracked-terminology-update--portal-agreement.paper.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/typed-content-control-fill--eval_fixture_03_structured_surfaces.docx as a Writer document -> /w/lodocx/typed-content-control-fill--eval_fixture_03_structured_surfaces.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/visual-grid-table-surgery--eval_fixture_03_structured_surfaces.docx as a Writer document -> /w/lodocx/visual-grid-table-surgery--eval_fixture_03_structured_surfaces.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/visual-grid-table-surgery--eval_fixture_03_structured_surfaces.lumeo.docx as a Writer document -> /w/lodocx/visual-grid-table-surgery--eval_fixture_03_structured_surfaces.lumeo.docx using filter : MS Word 2007 XML\nWarning: failed to launch javaldx - java may not function correctly\nconvert /w/in/visual-grid-table-surgery--eval_fixture_03_structured_surfaces.paper.docx as a Writer document -> /w/lodocx/visual-grid-table-surgery--eval_fixture_03_structured_surfaces.paper.docx using filter : MS Word 2007 XML\n",
+    "exit": 0,
+    "stderr": "",
+    "txt_log": "tream7PutDataEPKvm+0x78) [0xffff9a195cb8]\n#11 /usr/lib/libreoffice/program/libmergedlo.so(_ZN8SvStream11FlushBufferEv+0x50) [0xffff9a196730]\n#12 /usr/lib/libreoffice/program/libmergedlo.so(_ZN8SvStream10WriteBytesEPKvm+0xb0) [0xffff9a196edc]\n#13 /usr/lib/libreoffice/program/libmergedlo.so(_ZN8SvStream22WriteUnicodeOrByteTextESt17basic_string_viewIDsSt11char_traitsIDsEEtb+0x74) [0xffff9a1af764]\n#14 /usr/lib/libreoffice/program/libswlo.so(+0xa88ea0) [0xffff8d888ea0]\n#15 /usr/lib/libreoffice/program/libswlo.so(+0xe6b29c) [0xffff8dc6b29c]\n#16 /usr/lib/libreoffice/program/libswlo.so(+0xa89c98) [0xffff8d889c98]\n#17 /usr/lib/libreoffice/program/libswlo.so(_ZN6Writer5WriteER5SwPaMR8SvStreamPKN3rtl8OUStringE+0x280) [0xffff8d9213a0]\n#18 /usr/lib/libreoffice/program/libswlo.so(_ZN6Writer5WriteER5SwPaMR9SfxMediumPKN3rtl8OUStringE+0x74) [0xffff8d921554]\n#19 /usr/lib/libreoffice/program/libswlo.so(_ZN8SwWriter5WriteERKN5tools5SvRefI6WriterEEPKN3rtl8OUStringE+0x204) [0xffff8d896c04]\n#20 /usr/lib/libreoffice/program/libswlo.so(+0xb7b044) [0xffff8d97b044]\n#21 /usr/lib/libreoffice/program/libmergedlo.so(+0x23eb624) [0xffff995eb624]\n#22 /usr/lib/libreoffice/program/libmergedlo.so(+0x23ef7c0) [0xffff995ef7c0]\n#23 /usr/lib/libreoffice/program/libmergedlo.so(+0x23fcecc) [0xffff995fcecc]\n#24 /usr/lib/libreoffice/program/libmergedlo.so(_ZN12SfxBaseModel10storeToURLERKN3rtl8OUStringERKN3com3sun4star3uno8SequenceINS6_5beans13PropertyValueEEE+0x21c) [0xffff995febe8]\n#25 /usr/lib/libreoffice/program/libmergedlo.so(+0x24f2324) [0xffff996f2324]\n#26 /usr/lib/libreoffice/program/libmergedlo.so(+0x24f3424) [0xffff996f3424]\n#27 /usr/lib/libreoffice/program/libmergedlo.so(+0x24f466c) [0xffff996f466c]\n#28 /usr/lib/libreoffice/program/libmergedlo.so(+0x24f6024) [0xffff996f6024]\n#29 /usr/lib/libreoffice/program/libmergedlo.so(+0x3317914) [0xffff9a517914]\n#30 /usr/lib/libreoffice/program/libmergedlo.so(_ZN14SvpSalInstance12ProcessEventEN16SalUserEventList12SalUserEventE+0x54) [0xffff9a944300]\n#31 /usr/lib/libreoffice/program/libmergedlo.so(_ZN16SalUserEventList18DispatchUserEventsEb+0x1c0) [0xffff9a7342a0]\n#32 /usr/lib/libreoffice/program/libmergedlo.so(+0x3744628) [0xffff9a944628]\n#33 /usr/lib/libreoffice/program/libmergedlo.so(_ZN11Application5YieldEv+0x68) [0xffff9a7b2354]\n#34 /usr/lib/libreoffice/program/libmergedlo.so(_ZN11Application7ExecuteEv+0x84) [0xffff9a7b3228]\n#35 /usr/lib/libreoffice/program/libmergedlo.so(+0x24fb1f0) [0xffff996fb1f0]\n#36 /usr/lib/libreoffice/program/libmergedlo.so(_Z10ImplSVMainv+0x5c) [0xffff9a7bcd00]\n#37 /usr/lib/libreoffice/program/libmergedlo.so(soffice_main+0xfc) [0xffff996ed4dc]\n#38 /usr/lib/libreoffice/program/soffice.bin(+0x8d8) [0xaaaad07e08d8]\n#39 /lib/aarch64-linux-gnu/libc.so.6(+0x2225c) [0xffff9706225c]\n#40 /lib/aarch64-linux-gnu/libc.so.6(__libc_start_main+0x9c) [0xffff9706233c]\n#41 /usr/lib/libreoffice/program/soffice.bin(+0x930) [0xaaaad07e0930]\nFAILED txt visual-grid-table-surgery--eval_fixture_03_structured_surfaces.paper.docx exit 134\n"
+  }
+}

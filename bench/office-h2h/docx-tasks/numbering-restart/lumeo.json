@@ -1,0 +1,5 @@
+{
+  "ops": [
+    {"op": "restart_numbering", "target": {"text": "Confirm supplier details."}, "start": 1}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "args": [
+        "apply",
+        "{input:letterhead-destination.docx}",
+        "--ops",
+        "[{\"op\":\"insert_from\",\"source\":\"{input:letterhead-source.docx}\",\"at\":\"end\",\"break\":\"page\"},{\"op\":\"copy_headers_footers\",\"source\":\"{input:letterhead-source.docx}\"}]",
+        "--out",
+        "{output}"
+      ]
+    }
+  ]
+}

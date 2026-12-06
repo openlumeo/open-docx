@@ -1,0 +1,18 @@
+{
+  "ops": [
+    {
+      "op": "delete_paragraph",
+      "from": {
+        "text": "Pilot provisions"
+      },
+      "to": {
+        "text": "Ongoing services"
+      },
+      "inclusive": false,
+      "track": {
+        "author": "Alice Editor",
+        "date": "2026-07-13T09:00:00Z"
+      }
+    }
+  ]
+}

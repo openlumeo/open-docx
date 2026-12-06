@@ -1,0 +1,9 @@
+{
+  "ops": [
+    {
+      "op": "set_protection",
+      "mode": "trackedChanges",
+      "enforce": true
+    }
+  ]
+}
