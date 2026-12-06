@@ -9,7 +9,7 @@ in `results/docx-*.json`; the tables come from `python3 -I docx_report.py`.
 Re-run (about 25 minutes, most of it LibreOffice):
 
 ```
-cargo build --release -p open-docx
+cargo build --release -p lumeo-docx-cli
 cd bench/office-h2h && export DOCX_WORK=/some/scratch
 python3 -I docx_env.py; python3 -I docx_hostile.py; python3 -I docx_preserve.py
 python3 -I docx_perf.py 5; python3 -I docx_traps.py; python3 -I docx_readsize.py

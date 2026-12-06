@@ -9,4 +9,4 @@ REPO=$(cd ../.. && pwd)
 uv venv --python 3.13 venvs/paper-docx
 uv pip install --python venvs/paper-docx/bin/python paper-docx==0.2.1
 
-(cd "$REPO" && cargo build --release -p open-docx)
+(cd "$REPO" && cargo build --release -p lumeo-docx-cli)

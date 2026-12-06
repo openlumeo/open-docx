@@ -43,7 +43,7 @@ fn has_part(s: &Session, name: &str) -> bool {
     s.engine().package().has_part(name)
 }
 
-/// A new, empty document as `open-docx new FILE.docx` makes it.
+/// A new, empty document as `lumeo-docx new FILE.docx` makes it.
 fn blank() -> Session {
     let mut w = zip::ZipWriter::new(Cursor::new(Vec::new()));
     let opts =

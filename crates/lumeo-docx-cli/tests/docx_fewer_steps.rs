@@ -12,7 +12,7 @@ use std::path::Path;
 use std::process::{Command, Stdio};
 
 fn run(args: &[&str], stdin: Option<&str>) -> (i32, Value) {
-    let mut child = Command::new(env!("CARGO_BIN_EXE_open-docx"))
+    let mut child = Command::new(env!("CARGO_BIN_EXE_lumeo-docx"))
         .args(args)
         .stdin(Stdio::piped())
         .stdout(Stdio::piped())
@@ -403,7 +403,7 @@ fn hidden_characters_are_written_as_visible_escapes() {
     let ops = json!([{"op": "insert_blocks", "at": "end", "blocks": ["Ring Main\u{a0}Office or the soft\u{ad}ware desk."]}]);
     let (code, v) = run(&["new", &doc, "-"], Some(&ops.to_string()));
     assert_eq!(code, 0, "{v}");
-    let out = Command::new(env!("CARGO_BIN_EXE_open-docx"))
+    let out = Command::new(env!("CARGO_BIN_EXE_lumeo-docx"))
         .args(["read", &doc, "p1"])
         .output()
         .unwrap();

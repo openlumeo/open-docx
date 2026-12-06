@@ -19,7 +19,7 @@
 //! - `pkg.rs`       relationships, new parts, content types
 //! - `xmlcopy.rs`   copying XML between trees with their namespaces
 //!
-//! A new, empty document is `crate::blank` (used by `open-docx new`).
+//! A new, empty document is `crate::blank` (used by `lumeo-docx new`).
 
 mod build;
 mod headers;

@@ -1,22 +1,22 @@
 ---
-name: open-docx
-description: "Work with Microsoft Word `.docx` files using the installed `open-docx` command line: read, edit, create and combine documents, including tracked changes, comments, footnotes, fields, tables, lists, form fields, pictures, headers and footers. Use it for any Word task instead of installing or scripting another library."
+name: lumeo-docx
+description: "Work with Microsoft Word `.docx` files using the installed `lumeo-docx` command line: read, edit, create and combine documents, including tracked changes, comments, footnotes, fields, tables, lists, form fields, pictures, headers and footers. Use it for any Word task instead of installing or scripting another library."
 ---
 
-# open-docx for Word
+# lumeo-docx for Word
 
-Edit Word files only with `open-docx`: never unzip the XML or rebuild the file with another library. Output: one line of JSON.
+Edit Word files only with `lumeo-docx`: never unzip the XML or rebuild the file with another library. Output: one line of JSON.
 
 ## Commands
 
 ```sh
-open-docx outline report.docx                  # stories, headings, counts
-open-docx read report.docx p12                 # also p3-p9, section:Heading, t2, t2/r1/c3, header1, footnote:2
-open-docx read report.docx revisions           # lists: comments notes fields bookmarks links tables controls data images numbering styles sections protection
-open-docx find report.docx "late returns"      # --story S, --match exact, --view original
-open-docx apply report.docx ops.json --out out/report.docx
-open-docx new out/memo.docx ops.json           # a blank document, then the ops
-open-docx schema docx insert_blocks set_footer # ops' fields, example, rules (several in one call)
+lumeo-docx outline report.docx                  # stories, headings, counts
+lumeo-docx read report.docx p12                 # also p3-p9, section:Heading, t2, t2/r1/c3, header1, footnote:2
+lumeo-docx read report.docx revisions           # lists: comments notes fields bookmarks links tables controls data images numbering styles sections protection
+lumeo-docx find report.docx "late returns"      # --story S, --match exact, --view original
+lumeo-docx apply report.docx ops.json --out out/report.docx
+lumeo-docx new out/memo.docx ops.json           # a blank document, then the ops
+lumeo-docx schema docx insert_blocks set_footer # ops' fields, example, rules (several in one call)
 ```
 
 `apply` runs all ops or none, verifies and saves to `--out` (or `--in-place`). Put every edit in one `apply`.
@@ -30,7 +30,7 @@ open-docx schema docx insert_blocks set_footer # ops' fields, example, rules (se
 
 ## Ops
 
-`?` = optional. Every op also takes `acknowledge_protection?` (only when the user authorised editing a document under Restrict Editing). `open-docx schema docx OP [OP ...]` prints ops with an example: ask for all you need at once.
+`?` = optional. Every op also takes `acknowledge_protection?` (only when the user authorised editing a document under Restrict Editing). `lumeo-docx schema docx OP [OP ...]` prints ops with an example: ask for all you need at once.
 
 - Text: `replace_text {target, with, all?, track?}` rewrites only the characters that differ and keeps formatting. `insert_paragraph {before?|after?, text?|runs?, style?, like?, track?}`, `delete_paragraph {target? | from, to, inclusive, track?}`.
 - Tracked changes: add `"track": {"author": "Rowan Hale", "date"?: "2031-03-02T09:00:00Z"}` to an edit to record it as a revision. `accept_revisions` / `reject_revisions {all? | author?, kind?, ids?, in?}`: the filter parts are ANDed and everything else stays pending. `compare {original, track}` applied to the revised file writes every difference as a tracked change.

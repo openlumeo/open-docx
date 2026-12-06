@@ -1,7 +1,7 @@
-"""Lumeo Office for Word (open-docx): let agents edit existing .docx files safely.
+"""Lumeo Office for Word (lumeo-docx): let agents edit existing .docx files safely.
 
-    import open_docx
-    doc = open_docx.open("report.docx")   # or open_docx.create("memo.docx")
+    import lumeo_docx
+    doc = lumeo_docx.open("report.docx")   # or lumeo_docx.create("memo.docx")
     doc.outline(budget=2000)
     receipt = doc.commit(ops, expect=doc.revision)
     assert doc.verify()["passed"]

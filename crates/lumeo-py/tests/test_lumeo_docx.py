@@ -8,8 +8,8 @@ import pytest
 # The package name is defined once, in pyproject.toml (module-name).
 PYPROJECT = Path(__file__).resolve().parents[1] / "pyproject.toml"
 PACKAGE = re.search(r'module-name\s*=\s*"(\w+)\._native"', PYPROJECT.read_text()).group(1)
-open_docx = importlib.import_module(PACKAGE)
-Refusal = open_docx.Refusal
+lumeo_docx = importlib.import_module(PACKAGE)
+Refusal = lumeo_docx.Refusal
 
 CORPUS = Path(__file__).resolve().parents[3] / "tests" / "corpus"
 XLSX = CORPUS / "paper-evals" / "revenue-plan-row-insertion--revenue-plan.xlsx"
@@ -19,26 +19,26 @@ PPTX = CORPUS / "paper-evals" / "freeze-autofit-with-explicit-sizing--eval_fixtu
 
 def needs(fmt):
     """Skip unless this build has the `fmt` engine (single-format builds)."""
-    return pytest.mark.skipif(fmt not in open_docx.FORMATS, reason=f"built without {fmt}")
+    return pytest.mark.skipif(fmt not in lumeo_docx.FORMATS, reason=f"built without {fmt}")
 
 
 def test_formats_and_create_follow_the_build(tmp_path):
-    assert set(open_docx.FORMATS) <= {"xlsx", "docx", "pptx"} and open_docx.FORMATS
-    assert open_docx.__name__ == PACKAGE
-    assert open_docx.Document.__module__ == PACKAGE
-    if "docx" in open_docx.FORMATS:
-        doc = open_docx.create(tmp_path / "memo.docx")
+    assert set(lumeo_docx.FORMATS) <= {"xlsx", "docx", "pptx"} and lumeo_docx.FORMATS
+    assert lumeo_docx.__name__ == PACKAGE
+    assert lumeo_docx.Document.__module__ == PACKAGE
+    if "docx" in lumeo_docx.FORMATS:
+        doc = lumeo_docx.create(tmp_path / "memo.docx")
         assert doc.format == "docx" and doc.verify()["passed"] is True
         assert repr(doc).startswith(f"<{PACKAGE}.Document docx ")
-    if not {"xlsx", "docx"} & set(open_docx.FORMATS):
+    if not {"xlsx", "docx"} & set(lumeo_docx.FORMATS):
         with pytest.raises(Refusal) as e:
-            open_docx.create(tmp_path / "deck.pptx")
+            lumeo_docx.create(tmp_path / "deck.pptx")
         assert e.value.kind == "unsupported_structure"
 
 
 @needs("xlsx")
 def test_open_outline_and_revision():
-    doc = open_docx.open(str(XLSX))
+    doc = lumeo_docx.open(str(XLSX))
     assert doc.format == "xlsx"
     assert doc.revision.endswith("-r0")
     out = doc.outline(budget=500)
@@ -49,19 +49,19 @@ def test_open_outline_and_revision():
 
 
 def test_read_find_explain_return_python_values():
-    doc = open_docx.open(DOCX)  # PathLike works too
+    doc = lumeo_docx.open(DOCX)  # PathLike works too
     page = doc.read("word/document.xml", offset=0, limit=50)
     assert page["returned_chars"] == 50
     assert page["next_offset"] == 50
-    if "docx" in open_docx.FORMATS:
+    if "docx" in lumeo_docx.FORMATS:
         hits = doc.find("review meeting")
         assert hits["count"] >= 1
         assert hits["matches"][0]["at"].startswith("body/p")
     x = doc.explain("word/document.xml")
     assert x["relationships_in"][0]["type"] == "officeDocument"
-    deck = open_docx.open(PPTX)
+    deck = lumeo_docx.open(PPTX)
     hits = deck.find("MERIDIAN")
-    if "pptx" in open_docx.FORMATS:
+    if "pptx" in lumeo_docx.FORMATS:
         # the deck's engine answers with slide addresses
         assert hits["count"] >= 1
         assert hits["matches"][0]["at"].startswith("s1/shape:")
@@ -70,15 +70,15 @@ def test_read_find_explain_return_python_values():
         assert hits["total"] >= 1
         assert hits["matches"][0]["part"].startswith("ppt/")
 
-    if "xlsx" in open_docx.FORMATS:
-        xl = open_docx.open(XLSX)
+    if "xlsx" in lumeo_docx.FORMATS:
+        xl = lumeo_docx.open(XLSX)
         assert xl.find("SUM(", in_="formulas")["count"] == 2
         assert xl.find("SUM(", **{"in": "values"})["count"] == 0
 
 
 @needs("xlsx")
 def test_refusals_raise_structured_exception():
-    doc = open_docx.open(XLSX)
+    doc = lumeo_docx.open(XLSX)
     rev = doc.revision
     ops = [{"op": "set_value", "target": "Sheet1!B5", "value": 5}]
     with pytest.raises(Refusal) as e:
@@ -106,7 +106,7 @@ def test_refusals_raise_structured_exception():
     assert e.value.kind == "nothing_to_undo"
 
     with pytest.raises(Refusal) as e:
-        open_docx.open(CORPUS / "hostile" / "not_a_zip.zip")
+        lumeo_docx.open(CORPUS / "hostile" / "not_a_zip.zip")
     assert e.value.kind == "not_a_zip"
     assert isinstance(e.value, Exception)
 
@@ -115,7 +115,7 @@ def test_refusals_raise_structured_exception():
 def test_verify_schema_and_save_copy(tmp_path):
     src = tmp_path / "deck.pptx"
     shutil.copy(PPTX, src)
-    doc = open_docx.open(src)
+    doc = lumeo_docx.open(src)
     report = doc.verify()
     assert report["passed"] is True
     assert doc.op_schema()["editable"] is True
@@ -138,7 +138,7 @@ def test_verify_schema_and_save_copy(tmp_path):
 @needs("xlsx")
 def test_edit_recalculates_dependents_for_readers_without_excel(tmp_path):
     openpyxl = pytest.importorskip("openpyxl")
-    doc = open_docx.open(XLSX)
+    doc = lumeo_docx.open(XLSX)
     receipt = doc.commit(
         [{"id": "u1", "op": "set", "target": "'Revenue Plan'!B5", "value": 1100}],
         expect=doc.revision,
@@ -159,7 +159,7 @@ def test_edit_recalculates_dependents_for_readers_without_excel(tmp_path):
 @needs("xlsx")
 def test_create_new_workbook_and_author_it(tmp_path):
     out = tmp_path / "new.xlsx"
-    doc = open_docx.create(out, sheets=["Summary"])
+    doc = lumeo_docx.create(out, sheets=["Summary"])
     assert out.exists() and doc.format == "xlsx" and doc.path == str(out)
     assert doc.outline()["sheets"][0]["name"] == "Summary"
     doc.commit(
@@ -178,7 +178,7 @@ def test_create_new_workbook_and_author_it(tmp_path):
     assert doc.verify()["passed"] is True
     doc.save()
     with pytest.raises(Refusal) as e:
-        open_docx.create(out)
+        lumeo_docx.create(out)
     assert e.value.kind == "invalid_op"
     assert any(o.get("call", {}).get("tool") == "open" for o in e.value.options)
     openpyxl = pytest.importorskip("openpyxl")
@@ -189,13 +189,13 @@ def test_create_new_workbook_and_author_it(tmp_path):
     assert openpyxl.load_workbook(out, data_only=True)["Summary"]["C2"].value == 250
     assert len(ws._charts) == 1
     # overwrite gives a fresh, empty workbook
-    fresh = open_docx.create(out, sheets=["A", "B"], overwrite=True)
+    fresh = lumeo_docx.create(out, sheets=["A", "B"], overwrite=True)
     assert [s["name"] for s in fresh.outline()["sheets"]] == ["A", "B"]
 
 
 @needs("docx")
 def test_edit_a_word_document_and_save_a_copy(tmp_path):
-    doc = open_docx.open(DOCX)
+    doc = lumeo_docx.open(DOCX)
     assert doc.op_schema()["editable"] is True
     receipt = doc.commit(
         [{"op": "replace_text", "target": {"text": "review meeting"}, "all": True, "with": "review call"}],
@@ -204,6 +204,6 @@ def test_edit_a_word_document_and_save_a_copy(tmp_path):
     assert receipt["items"] and doc.verify()["passed"] is True
     out = tmp_path / "copy.docx"
     doc.save(out)
-    again = open_docx.open(out)
+    again = lumeo_docx.open(out)
     assert again.find("review call")["count"] >= 1
     assert again.find("review meeting").get("count", 0) == 0

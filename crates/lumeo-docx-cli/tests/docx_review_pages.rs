@@ -10,7 +10,7 @@ use std::path::Path;
 use std::process::Command;
 
 fn run(dir: &Path, args: &[&str]) -> (i32, Value) {
-    let out = Command::new(env!("CARGO_BIN_EXE_open-docx"))
+    let out = Command::new(env!("CARGO_BIN_EXE_lumeo-docx"))
         .args(args)
         .current_dir(dir)
         .output()
@@ -22,7 +22,7 @@ fn run(dir: &Path, args: &[&str]) -> (i32, Value) {
 
 /// The printed line, keys in the order they were written.
 fn stdout(dir: &Path, args: &[&str]) -> String {
-    let out = Command::new(env!("CARGO_BIN_EXE_open-docx"))
+    let out = Command::new(env!("CARGO_BIN_EXE_lumeo-docx"))
         .args(args)
         .current_dir(dir)
         .output()

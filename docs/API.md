@@ -1,4 +1,4 @@
-# Lumeo Office for Word (open-docx): MCP, Python and Rust reference
+# Lumeo Office for Word (lumeo-docx): MCP, Python and Rust reference
 
 The command line has its own guide, [`SKILL.md`](docx/SKILL.md). This page is the reference for
 the other three surfaces. They share the engine, the ops and the refusals with the CLI, and
@@ -9,7 +9,7 @@ they return the complete report (what the CLI prints with `--full`), not the com
 - revision: opaque token `<fingerprint12>-r<n>`; pass it as `expect` to commit. It belongs to
   the open session: a saved copy, reopened, starts again at `<its fingerprint>-r0`.
 - op: `{"id"?: str, "op": str, ...params}`. Unknown fields -> `invalid_op`. Names and fields
-  per format: `op_schema` (CLI: `open-docx schema`, one line per op).
+  per format: `op_schema` (CLI: `lumeo-docx schema`, one line per op).
 - receipt (`lumeo.receipt/v1`): `{format, dry_run, fingerprint_before, op_ids[],
   parts[{part,kind,bytes_before,bytes_after}], items[{location,what,before?,after?,cause,op?}],
   warnings[], skipped_duplicate_ops[], refused[]}`
@@ -28,7 +28,7 @@ they return the complete report (what the CLI prints with `--full`), not the com
   takes the options `story`, `section`, `match`, `view` (`current`|`original`) and `limit`;
   a read target `original:TARGET` shows the text before the pending revisions.
 
-## MCP (binary `open-docx-mcp`, stdio; `claude mcp add open-docx -- open-docx-mcp`)
+## MCP (binary `lumeo-docx-mcp`, stdio; `claude mcp add lumeo-docx -- lumeo-docx-mcp`)
 
 Tool results are JSON text. Refusals are tool errors with text `{"refusal": {...}}`. The
 server's instructions and tool descriptions carry the editing loop, how to read a receipt and
@@ -48,14 +48,14 @@ how to act on each refusal; a client needs nothing else.
 - `close {doc_id}`
 - `op_schema {doc_id}`
 
-## Python (package `open-docx`, module `open_docx`)
+## Python (package `lumeo-docx`, module `lumeo_docx`)
 
-- `open_docx.open(path, trusted=False) -> Document`
-- `open_docx.create(path, overwrite=False, created=None) -> Document` (new empty .docx, written at once)
+- `lumeo_docx.open(path, trusted=False) -> Document`
+- `lumeo_docx.create(path, overwrite=False, created=None) -> Document` (new empty .docx, written at once)
 - `Document`: `outline(budget=2000)`, `read(target, offset=0, limit=200)`, `find(query, **options; in_=...)`,
   `explain(target)`, `plan(ops)`, `commit(ops, expect=None)`, `verify()`, `undo(steps=1) -> revision`,
   `save(path=None)`, `op_schema()`; properties `revision`, `format`, `path`. Returns dicts/lists.
-- `open_docx.Refusal(Exception)`: `kind`, `where_`, `why`, `retryable`, `options`, `to_dict()`
+- `lumeo_docx.Refusal(Exception)`: `kind`, `where_`, `why`, `retryable`, `options`, `to_dict()`
 
 ## Rust (crate `lumeo-office`, the facade; internal, not on crates.io)
 

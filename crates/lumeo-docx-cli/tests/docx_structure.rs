@@ -26,7 +26,7 @@ const BADGES: &str = "isolated-picture-replacement--eval_fixture_02_edit_surgery
 
 /// Run the binary; returns (exit code, stdout, parsed stdout JSON or Null).
 fn run(args: &[&str], stdin: Option<&str>) -> (i32, String, Value) {
-    let mut child = Command::new(env!("CARGO_BIN_EXE_open-docx"))
+    let mut child = Command::new(env!("CARGO_BIN_EXE_lumeo-docx"))
         .args(args)
         .stdin(Stdio::piped())
         .stdout(Stdio::piped())

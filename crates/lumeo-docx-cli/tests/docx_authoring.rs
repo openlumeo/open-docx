@@ -25,7 +25,7 @@ const PACKET: &str = "append-source-letterhead--letterhead-destination.docx";
 
 /// Run the binary in `dir`; returns (exit code, parsed stdout JSON or Null).
 fn run_in(dir: &Path, args: &[&str], stdin: Option<&str>) -> (i32, Value) {
-    let mut child = Command::new(env!("CARGO_BIN_EXE_open-docx"))
+    let mut child = Command::new(env!("CARGO_BIN_EXE_lumeo-docx"))
         .args(args)
         .current_dir(dir)
         .stdin(Stdio::piped())
@@ -510,7 +510,7 @@ fn the_authoring_ops_are_in_the_schema_and_the_help() {
         let (code, same) = run_in(d, &["schema", name], None);
         assert_eq!((code, &same["op"]), (0, &json!(name)));
     }
-    let out = Command::new(env!("CARGO_BIN_EXE_open-docx"))
+    let out = Command::new(env!("CARGO_BIN_EXE_lumeo-docx"))
         .arg("--help")
         .output()
         .unwrap();

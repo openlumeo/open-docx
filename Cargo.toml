@@ -4,7 +4,7 @@ members = [
     "crates/lumeo-core",
     "crates/lumeo-docx",
     "crates/lumeo-office",
-    "crates/open-docx",
+    "crates/lumeo-docx-cli",
     "crates/lumeo-mcp",
     "crates/lumeo-py",
 ]
@@ -13,7 +13,7 @@ members = [
 version = "0.1.0"
 edition = "2021"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/openlumeo/open-docx"
+repository = "https://github.com/openlumeo/lumeo-docx"
 
 [workspace.dependencies]
 lumeo-core = { path = "crates/lumeo-core" }

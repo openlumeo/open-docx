@@ -9,7 +9,7 @@ unmodified grader scores the output. Lumeo was added to that harness as one more
 the guide swapped. Each of Paper's five models ran each of Paper's 27 docx tasks once per setup,
 as in Paper's post.
 
-| | Paper (paper-docx) | Lumeo (open-docx) |
+| | Paper (paper-docx) | Lumeo (lumeo-docx) |
 |---|---|---|
 | Passed (5 models x 27 tasks x 1 trial) | 129/135 (95.6%) | 132/135 (97.8%) |
 | Tokens, all graded trials | 45.1M | 15.9M (-65%) |
@@ -44,12 +44,12 @@ are not in this repository.
 ## The same tasks without a model
 
 `office-h2h/run_docx_tasks.py` applies a fixed list of Lumeo ops to each of Paper's 27 docx tasks and grades the
-output with the task's own grader, copied unmodified. With this repository's `open-docx`, Lumeo passes 27/27.
+output with the task's own grader, copied unmodified. With this repository's `lumeo-docx`, Lumeo passes 27/27.
 The op lists were written by the engine's developers, with Paper's graders available
 to them: they test what the engine can express, not what a model does with it.
 
 ```sh
-cargo build --release -p open-docx
+cargo build --release -p lumeo-docx-cli
 PAPER_EVALS=/path/to/paper-office-evals python3 -I bench/office-h2h/run_docx_tasks.py
 ```
 

@@ -336,8 +336,8 @@ mod tests {
     fn the_default_build_keeps_its_hints() {
         assert_eq!(
             ops_hint(),
-            "Usage: open-docx apply FILE OPS --out OUT.xlsx (or plan FILE OPS), where OPS is a JSON file, inline JSON such as '[{\"op\":\"set\",\"target\":\"Sheet1!B4\",\"value\":1}]', or - for stdin. Ops of a .docx: open-docx schema docx; of a .pptx: open-docx schema pptx"
-                .replace("open-docx", program())
+            "Usage: lumeo-docx apply FILE OPS --out OUT.xlsx (or plan FILE OPS), where OPS is a JSON file, inline JSON such as '[{\"op\":\"set\",\"target\":\"Sheet1!B4\",\"value\":1}]', or - for stdin. Ops of a .docx: lumeo-docx schema docx; of a .pptx: lumeo-docx schema pptx"
+                .replace("lumeo-docx", program())
         );
         assert!(target_hint().contains(". In a .docx: body, p12,"));
         assert!(target_hint().contains(". In a .pptx: s3, s3/shape:7,"));
